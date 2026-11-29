@@ -4,14 +4,14 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-11-29安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sun, 29 Nov 2026 00:57:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:15:59 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-99362 - CVE-2026-99362 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Anhydrite/nfs2root'&gt;nfs2root&lt;/a&gt;: NFS2ROOT — CVE-2026-99362</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99362</link>
-      <guid isPermaLink="false">CVE-2026-99362</guid>
-      <pubDate>2026-11-29T00:57:00.666134</pubDate>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/djakh564/LIO-AL00-Proot'&gt;LIO-AL00-Proot&lt;/a&gt;: HUAWEI Mate 30 Pro 4G (LIO-AL00) one-click root toolkit - CVE-2026-43499 kernel exploit + Magisk live install + Zygisk/LSPosed, HarmonyOS 4.2 / Linux 5.10.43</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-11-29T08:15:59.574658</pubDate>
     </item>
   </channel>
 </rss>
