@@ -2,58 +2,30 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-11-30安全漏洞信息</description>
+    <description>2026-12-01安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Mon, 30 Nov 2026 05:17:22 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:10:52 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-138445 - CVE-2026-138445 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-138445'&gt;CVE-2026-138445&lt;/a&gt;: umami up to 3.5.0 Reports API SQL injection (CVE-2026-138445, CVSS 9.9): filtersObjectToArray spread client filter fields so a crafted prefix reached unquoted PostgreSQL WHERE text. Differential: vulnerable SQL carries the injection, fixed strips it. Includes lab, PoC, standalone exploit and evidence.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138445</link>
-      <guid isPermaLink="false">CVE-2026-138445</guid>
-      <pubDate>2026-11-30T05:17:22.052316</pubDate>
+      <title>CVE-2026-120213 - CVE-2026-120213 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-120213'&gt;CVE-2026-120213&lt;/a&gt;: @fastify/http-proxy 9.0-11.6.5 prefix escape (CVE-2026-120213, CVSS 9.1): decoded route params injected into rewritePrefix strip the mandatory suffix, reaching arbitrary upstream paths. Differential: vulnerable forwards /admin/master-keys, fixed preserves the suffix. Includes lab, PoC, standalone exploit and evidence.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120213</link>
+      <guid isPermaLink="false">CVE-2026-120213</guid>
+      <pubDate>2026-12-01T08:10:52.629067</pubDate>
     </item>
     <item>
-      <title>CVE-2026-98171 - CVE-2026-98171 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/woshigenm/CVE-2026-98171'&gt;CVE-2026-98171&lt;/a&gt;: CVE-2026-98171 chain for the cifs SMB2/3 encrypted-compound next_buffer double free: page-table alias, self-mapped PTE page, arbitrary physical read, own-cred patch and KernelSU bootstrap on Android.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98171</link>
-      <guid isPermaLink="false">CVE-2026-98171</guid>
-      <pubDate>2026-11-30T05:17:22.052325</pubDate>
+      <title>CVE-2026-133445 - CVE-2026-133445 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/piratemoo/CVE-2026-133445-nday-gdmoo'&gt;CVE-2026-133445-nday-gdmoo&lt;/a&gt;: gdmoo - CVE-2026-133445 (gdm3 &lt; 51.2)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133445</link>
+      <guid isPermaLink="false">CVE-2026-133445</guid>
+      <pubDate>2026-12-01T08:10:52.629075</pubDate>
     </item>
     <item>
-      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zjns/CVE-2026-98260'&gt;CVE-2026-98260&lt;/a&gt;: 6.6.118-android15-8-g9bc34d5b0c79</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
-      <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-11-30T05:17:22.052331</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138444 - CVE-2026-138444 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-138444'&gt;CVE-2026-138444&lt;/a&gt;: CHGNet up to 0.4.2 unsafe checkpoint deserialization (CVE-2026-138444, CVSS 7.8): CHGNet.from_file used torch.load(weights_only=False), so a pickle __reduce__ gadget in a crafted checkpoint executes arbitrary commands. Differential: unsafe executes and creates a marker file, fixed rejects the global. Includes lab, PoC and standalone exploit.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138444</link>
-      <guid isPermaLink="false">CVE-2026-138444</guid>
-      <pubDate>2026-11-30T05:17:22.052338</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-138163 - CVE-2026-138163 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-138163'&gt;CVE-2026-138163&lt;/a&gt;: Gammu before 1.45.2 heap buffer overflow (CVE-2026-138163, CVSS 7.8): ReadWAPSettingsEntry writes Title/HomePage into a fixed four-entry array with no count check, so a crafted backup overflows it. ASan differential: vulnerable aborts with a 256-byte OOB write, fixed rejects. Includes lab, PoC, standalone exploit and evidence.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138163</link>
-      <guid isPermaLink="false">CVE-2026-138163</guid>
-      <pubDate>2026-11-30T05:17:22.052343</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-48908 - CVE-2026-48908 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/xksd/CVE-2026-48908'&gt;CVE-2026-48908&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-48908</link>
-      <guid isPermaLink="false">CVE-2026-48908</guid>
-      <pubDate>2026-11-30T05:17:22.052350</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-97152 - CVE-2026-97152 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-97152'&gt;CVE-2026-97152&lt;/a&gt;: nanomsg before 1.2.3 WebSocket handshake buffer overflow (CVE-2026-97152, CVSS 8.6): an attacker-controlled Sec-WebSocket-Version header is formatted into a fixed response buffer with sprintf. ASan differential: 1.2.2 aborts with an 8056-byte overflow, 1.2.3 is clean. Includes lab, PoC, standalone exploit and evidence.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97152</link>
-      <guid isPermaLink="false">CVE-2026-97152</guid>
-      <pubDate>2026-11-30T05:17:22.052354</pubDate>
+      <title>CVE-2026-120439 - CVE-2026-120439 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-120439'&gt;CVE-2026-120439&lt;/a&gt;: QuickJS-NG up to 0.15.1 TypedArray sort heap overflow (CVE-2026-120439, CVSS 8.3): a 32-bit allocation product wraps near 2**30 elements while the loop writes all indices. 32-bit ASan differential: vulnerable aborts with an OOB write, fixed uses checked calloc. Includes lab, PoC, standalone exploit and evidence.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120439</link>
+      <guid isPermaLink="false">CVE-2026-120439</guid>
+      <pubDate>2026-12-01T08:10:52.629079</pubDate>
     </item>
   </channel>
 </rss>

