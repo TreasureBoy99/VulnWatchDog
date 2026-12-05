@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-05安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Sat, 05 Dec 2026 03:59:57 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-31431 - CVE-2026-31431 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/momokii/shirudo-poc'&gt;shirudo-poc&lt;/a&gt;: Reproducible Docker + QEMU lab for Shirudo: boot a bpf-next target, load a signed upatch, demonstrate the CVE-2026-31431 shield, and verify TPM evidence.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-31431</link>
+      <guid isPermaLink="false">CVE-2026-31431</guid>
+      <pubDate>2026-12-05T03:59:57.778440</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Ywbjxk/iQOO-Neo3-temp-root'&gt;iQOO-Neo3-temp-root&lt;/a&gt;: vivo iQOO Neo3 (V1981A) 临时 root：不刷机不解 BL，CVE-2026-43499 原语落地 + 模块 overlay + 一键包</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-05T03:59:57.778448</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-21858 - CVE-2026-21858 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/spleyapp/n8n-hardened-railway'&gt;n8n-hardened-railway&lt;/a&gt;: Production-hardened 1-click Railway &amp; Docker template for n8n (patched post-CVE-2026-21858, webhook auth, rate limits &amp; queue-ready config).</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-21858</link>
+      <guid isPermaLink="false">CVE-2026-21858</guid>
+      <pubDate>2026-12-05T03:59:57.778452</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-46728 - CVE-2026-46728 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ZarQ00/echo-dot-4-brownie'&gt;echo-dot-4-brownie&lt;/a&gt;: Research log: bootloader unlock for the Amazon Echo Dot 4th gen (brownie, B7W64E, MT8512). Firmware diff vs Dot 5, CVE-2026-46728 analysis, UART and fastboot findings. Blocked: no preloader in the OTA. Contributions welcome.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-46728</link>
+      <guid isPermaLink="false">CVE-2026-46728</guid>
+      <pubDate>2026-12-05T03:59:57.778456</pubDate>
+    </item>
+  </channel>
+</rss>
