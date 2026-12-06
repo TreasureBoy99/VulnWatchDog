@@ -4,49 +4,42 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-06安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sun, 06 Dec 2026 02:54:20 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:12:49 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
       <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/laobinggunzhao-lab/TimerRoot-Next'&gt;TimerRoot-Next&lt;/a&gt;: TimerRoot Next · CVE-2026-98260 POSIX timer UAF · 完整源码（native exploit + Android app）· 提权 10 秒内完成</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/MocLG/Time-My-Galaxy'&gt;Time-My-Galaxy&lt;/a&gt;: CVE-2026-98260 timerfd exploit and Shizuku launcher for the Samsung</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
       <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-06T02:54:20.410061</pubDate>
+      <pubDate>2026-12-06T11:12:49.330275</pubDate>
     </item>
     <item>
-      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Misaka-Zhao/CVE-2026-43499-NOP'&gt;CVE-2026-43499-NOP&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
-      <guid isPermaLink="false">CVE-2026-43499</guid>
-      <pubDate>2026-12-06T02:54:20.410068</pubDate>
+      <title>CVE-2026-125742 - CVE-2026-125742 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ThomasAtlantis/CVE-2026-125742'&gt;CVE-2026-125742&lt;/a&gt;: 7-Zip &lt; 26.06 CAB + LZX heap out-of-bounds write (CWE-787). Verified PoC: `7zz x` on a crafted CAB executes an arbitrary command — generator, samples and heap-analysis tooling</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125742</link>
+      <guid isPermaLink="false">CVE-2026-125742</guid>
+      <pubDate>2026-12-06T11:12:49.330283</pubDate>
     </item>
     <item>
-      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/odin1024/jianwei-pinpoint'&gt;jianwei-pinpoint&lt;/a&gt;: PHP2Shell（CVE-2026-109618 / CVE-2026-109619）暴露面评估与加固平台 —— 查清哪些 PHP 实例真的受影响，并给出可执行、可回滚、可复核的处置方案</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
-      <guid isPermaLink="false">CVE-2026-109619</guid>
-      <pubDate>2026-12-06T02:54:20.410072</pubDate>
+      <title>CVE-2026-93834 - CVE-2026-93834 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/CVE-2026-93834'&gt;CVE-2026-93834&lt;/a&gt;: Tracking the QEMU CVE-2026-93834 9pfs fid-path use-after-free guest-to-host escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-93834</link>
+      <guid isPermaLink="false">CVE-2026-93834</guid>
+      <pubDate>2026-12-06T11:12:49.330288</pubDate>
     </item>
     <item>
-      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/odin1024/jianwei-pinpoint'&gt;jianwei-pinpoint&lt;/a&gt;: PHP2Shell（CVE-2026-109618 / CVE-2026-109619）暴露面评估与加固平台 —— 查清哪些 PHP 实例真的受影响，并给出可执行、可回滚、可复核的处置方案</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
-      <guid isPermaLink="false">CVE-2026-109618</guid>
-      <pubDate>2026-12-06T02:54:20.410075</pubDate>
+      <title>CVE-2026-133323 - CVE-2026-133323 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mehmet-emir-eroglu/CVE-2026-133323'&gt;CVE-2026-133323&lt;/a&gt;: Offline inventory assessor for Mitel MiCollab AWV patch state and CVE-2026-133323.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-133323</link>
+      <guid isPermaLink="false">CVE-2026-133323</guid>
+      <pubDate>2026-12-06T11:12:49.330292</pubDate>
     </item>
     <item>
-      <title>CVE-2025-24813 - CVE-2025-24813 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/wazuhuserwazuh-afk/CVE-2025-24813'&gt;CVE-2025-24813&lt;/a&gt;: Es una version modificada a la original, espero sea util, me sirvio para resolver un laboratorio de hackviser.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-24813</link>
-      <guid isPermaLink="false">CVE-2025-24813</guid>
-      <pubDate>2026-12-06T02:54:20.410079</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-31431 - CVE-2026-31431 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/momokii/shirudo-poc'&gt;shirudo-poc&lt;/a&gt;: Reproducible Docker + QEMU lab for Shirudo: boot a bpf-next target, load a signed upatch, demonstrate the CVE-2026-31431 shield, and verify TPM evidence.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-31431</link>
-      <guid isPermaLink="false">CVE-2026-31431</guid>
-      <pubDate>2026-12-06T02:54:20.410082</pubDate>
+      <title>CVE-2026-123488 - CVE-2026-123488 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-123488'&gt;CVE-2026-123488&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-123488</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-123488</link>
+      <guid isPermaLink="false">CVE-2026-123488</guid>
+      <pubDate>2026-12-06T11:12:49.330296</pubDate>
     </item>
   </channel>
 </rss>
