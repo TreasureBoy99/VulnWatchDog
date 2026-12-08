@@ -4,21 +4,35 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-08安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Tue, 08 Dec 2026 00:12:54 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:30:43 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-53753 - CVE-2026-53753 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-53753'&gt;CVE-2026-53753&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-53753</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-53753</link>
-      <guid isPermaLink="false">CVE-2026-53753</guid>
-      <pubDate>2026-12-08T00:12:54.457953</pubDate>
+      <title>CVE-2026-145535 - CVE-2026-145535 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/D7EAD/CVE-2026-145535'&gt;CVE-2026-145535&lt;/a&gt;: A heap-based buffer overflow exists in the ElGamal encryption of RNP, used in Mozilla Thunderbird, when it is built with the OpenSSL backend.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145535</link>
+      <guid isPermaLink="false">CVE-2026-145535</guid>
+      <pubDate>2026-12-08T11:30:43.288006</pubDate>
     </item>
     <item>
-      <title>CVE-2026-53787 - CVE-2026-53787 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-53787'&gt;CVE-2026-53787&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-53787</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-53787</link>
-      <guid isPermaLink="false">CVE-2026-53787</guid>
-      <pubDate>2026-12-08T00:12:54.457960</pubDate>
+      <title>CVE-2026-135626 - CVE-2026-135626 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/5ilver-bullet/cve-2026-135626-lab'&gt;cve-2026-135626-lab&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135626</link>
+      <guid isPermaLink="false">CVE-2026-135626</guid>
+      <pubDate>2026-12-08T11:30:43.288016</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-144503 - CVE-2026-144503 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau'&gt;CVE-2026-144503-Jirafeau&lt;/a&gt;: CVE-2026-144503 proof of concept and technical analysis of an unauthenticated async-upload reference manipulation in Jirafeau &lt; 4.8.0: attacker-controlled data is written outside VAR_ASYNC and finalized as a real file/link object.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144503</link>
+      <guid isPermaLink="false">CVE-2026-144503</guid>
+      <pubDate>2026-12-08T11:30:43.288022</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-147017 - CVE-2026-147017 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed'&gt;CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147017</link>
+      <guid isPermaLink="false">CVE-2026-147017</guid>
+      <pubDate>2026-12-08T11:30:43.288028</pubDate>
     </item>
   </channel>
 </rss>
