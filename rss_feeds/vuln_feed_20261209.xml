@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-09安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Wed, 09 Dec 2026 07:22:52 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-32475 - CVE-2026-32475 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/iratusnet/rvg-poc'&gt;rvg-poc&lt;/a&gt;: CVE-2026-32475 PoC - lane celular</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-32475</link>
+      <guid isPermaLink="false">CVE-2026-32475</guid>
+      <pubDate>2026-12-09T07:22:52.054003</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mouyase/ghostlock-cve-2026-43499-4.19-alioth'&gt;ghostlock-cve-2026-43499-4.19-alioth&lt;/a&gt;: GhostLock CVE-2026-43499 — unprivileged root on Redmi K40 (alioth) 4.19.157-perf, bootloader locked</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-09T07:22:52.054010</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/arnsec/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: A PowerShell-based security assessment toolkit for NemesIIS (CVE-2026-142748), designed to audit Windows Server environments, detect IIS and .NET Framework exposure, verify security updates, and generate detailed audit logs with automatic privilege elevation and read-only execution.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-09T07:22:52.054015</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-27971 - CVE-2026-27971 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-27971'&gt;CVE-2026-27971&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-27971</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-27971</link>
+      <guid isPermaLink="false">CVE-2026-27971</guid>
+      <pubDate>2026-12-09T07:22:52.054019</pubDate>
+    </item>
+  </channel>
+</rss>

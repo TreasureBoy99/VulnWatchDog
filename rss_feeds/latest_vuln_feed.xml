@@ -2,37 +2,37 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-08安全漏洞信息</description>
+    <description>2026-12-09安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Tue, 08 Dec 2026 11:30:43 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:22:52 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-145535 - CVE-2026-145535 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/D7EAD/CVE-2026-145535'&gt;CVE-2026-145535&lt;/a&gt;: A heap-based buffer overflow exists in the ElGamal encryption of RNP, used in Mozilla Thunderbird, when it is built with the OpenSSL backend.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145535</link>
-      <guid isPermaLink="false">CVE-2026-145535</guid>
-      <pubDate>2026-12-08T11:30:43.288006</pubDate>
+      <title>CVE-2026-32475 - CVE-2026-32475 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/iratusnet/rvg-poc'&gt;rvg-poc&lt;/a&gt;: CVE-2026-32475 PoC - lane celular</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-32475</link>
+      <guid isPermaLink="false">CVE-2026-32475</guid>
+      <pubDate>2026-12-09T07:22:52.054003</pubDate>
     </item>
     <item>
-      <title>CVE-2026-135626 - CVE-2026-135626 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/5ilver-bullet/cve-2026-135626-lab'&gt;cve-2026-135626-lab&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-135626</link>
-      <guid isPermaLink="false">CVE-2026-135626</guid>
-      <pubDate>2026-12-08T11:30:43.288016</pubDate>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mouyase/ghostlock-cve-2026-43499-4.19-alioth'&gt;ghostlock-cve-2026-43499-4.19-alioth&lt;/a&gt;: GhostLock CVE-2026-43499 — unprivileged root on Redmi K40 (alioth) 4.19.157-perf, bootloader locked</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-09T07:22:52.054010</pubDate>
     </item>
     <item>
-      <title>CVE-2026-144503 - CVE-2026-144503 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau'&gt;CVE-2026-144503-Jirafeau&lt;/a&gt;: CVE-2026-144503 proof of concept and technical analysis of an unauthenticated async-upload reference manipulation in Jirafeau &lt; 4.8.0: attacker-controlled data is written outside VAR_ASYNC and finalized as a real file/link object.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-144503</link>
-      <guid isPermaLink="false">CVE-2026-144503</guid>
-      <pubDate>2026-12-08T11:30:43.288022</pubDate>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/arnsec/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: A PowerShell-based security assessment toolkit for NemesIIS (CVE-2026-142748), designed to audit Windows Server environments, detect IIS and .NET Framework exposure, verify security updates, and generate detailed audit logs with automatic privilege elevation and read-only execution.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-09T07:22:52.054015</pubDate>
     </item>
     <item>
-      <title>CVE-2026-147017 - CVE-2026-147017 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mbanyamer/CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed'&gt;CVE-2026-147017-MISP-Protected-Event-Integrity-Bypass-via-Feed&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-147017</link>
-      <guid isPermaLink="false">CVE-2026-147017</guid>
-      <pubDate>2026-12-08T11:30:43.288028</pubDate>
+      <title>CVE-2026-27971 - CVE-2026-27971 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-27971'&gt;CVE-2026-27971&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-27971</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-27971</link>
+      <guid isPermaLink="false">CVE-2026-27971</guid>
+      <pubDate>2026-12-09T07:22:52.054019</pubDate>
     </item>
   </channel>
 </rss>
