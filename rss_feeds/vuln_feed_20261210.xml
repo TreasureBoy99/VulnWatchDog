@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-10安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Thu, 10 Dec 2026 11:01:05 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/peterschmidtdk/Check-IIS-and-NemesIISP'&gt;Check-IIS-and-NemesIISP&lt;/a&gt;: PowerShell to check a server or scan all servers in AD for if they have IIS or have been patched for the NemesIIS vulnerbility (CVE-2026-142748).&lt;br&gt;&lt;a href='https://github.com/Tunc34/nemesiis-check'&gt;nemesiis-check&lt;/a&gt;: Safe local patch checker for NemesIIS (CVE-2026-142748) — IIS/ASP.NET RCE&lt;br&gt;&lt;a href='https://github.com/cleverg0d/NemesIIS-CVE-2026-142748'&gt;NemesIIS-CVE-2026-142748&lt;/a&gt;: Interactive PoC for IIS (CVE-2026-142748)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-10T11:01:05.751689</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-1357 - CVE-2026-1357 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-1357'&gt;CVE-2026-1357&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-1357</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-1357</link>
+      <guid isPermaLink="false">CVE-2026-1357</guid>
+      <pubDate>2026-12-10T11:01:05.751696</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-1581 - CVE-2026-1581 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jonathan1010/CVE-2026-1581'&gt;CVE-2026-1581&lt;/a&gt;: RCE POC: scanner + exploit for CVE-2026-1581</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-1581</link>
+      <guid isPermaLink="false">CVE-2026-1581</guid>
+      <pubDate>2026-12-10T11:01:05.751700</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-131530 - CVE-2026-131530 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/slabbdev/cisco-esa-cve-2026-131530'&gt;cisco-esa-cve-2026-131530&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131530</link>
+      <guid isPermaLink="false">CVE-2026-131530</guid>
+      <pubDate>2026-12-10T11:01:05.751705</pubDate>
+    </item>
+  </channel>
+</rss>
