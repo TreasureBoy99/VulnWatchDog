@@ -2,37 +2,23 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-11安全漏洞信息</description>
+    <description>2026-12-12安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 11 Dec 2026 05:01:34 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:38:19 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
+      <title>CVE-2026-105519 - CVE-2026-105519 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/bilkil53/DotNet_Zafiyetleri_2026'&gt;DotNet_Zafiyetleri_2026&lt;/a&gt;: Windows/IIS sunucularında CVE-2026-142748 (NemesIIS) ve CVE-2026-105519 zafiyetlerini tek taramada kontrol eden, eksik yamaları 445/SMB üzerinden kuran PowerShell aracı</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-105519</link>
+      <guid isPermaLink="false">CVE-2026-105519</guid>
+      <pubDate>2026-12-12T11:38:19.670739</pubDate>
+    </item>
+    <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/virbr0/microwavedhotdog'&gt;microwavedhotdog&lt;/a&gt;: some IR claude slop for CVE-2026-142748&lt;br&gt;&lt;a href='https://github.com/grisutheguru/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Consolidated public indicators of compromise for NemesIIS (CVE-2026-142748), with source attribution&lt;br&gt;&lt;a href='https://github.com/godylockz/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: NemesIIS (CVE-2026-142748) proof of concept for IIS and ASP.NET Framework&lt;br&gt;&lt;a href='https://github.com/weilung/nemesiis-check'&gt;nemesiis-check&lt;/a&gt;: Windows IIS 主機的 NemesIIS（CVE-2026-142748）修補狀態與入侵跡象檢查（唯讀 PowerShell 腳本）&lt;br&gt;&lt;a href='https://github.com/zake1god/nemesiis-cve-2026-142748-lab'&gt;nemesiis-cve-2026-142748-lab&lt;/a&gt;: Safe, beginner-friendly conceptual lab for NemesIIS (CVE-2026-142748) with vulnerable and fixed modes.</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/bilkil53/DotNet_Zafiyetleri_2026'&gt;DotNet_Zafiyetleri_2026&lt;/a&gt;: Windows/IIS sunucularında CVE-2026-142748 (NemesIIS) ve CVE-2026-105519 zafiyetlerini tek taramada kontrol eden, eksik yamaları 445/SMB üzerinden kuran PowerShell aracı&lt;br&gt;&lt;a href='https://github.com/owais2003/iishell-CVE-2026-142748'&gt;iishell-CVE-2026-142748&lt;/a&gt;: None&lt;br&gt;&lt;a href='https://github.com/ParsaSmahmoudi/BAHMAN'&gt;BAHMAN&lt;/a&gt;: ???? | BAHMAN - one-request unauthenticated RCE toolkit for CVE-2026-142748 (IIS/ASP.NET): batch scanning, proxy support, one-shot exec, reverse shell, local demo target</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-11T05:01:34.280342</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-32475 - CVE-2026-32475 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/iratusnet/rvg-poc'&gt;rvg-poc&lt;/a&gt;: CVE-2026-32475 PoC - lane celular</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-32475</link>
-      <guid isPermaLink="false">CVE-2026-32475</guid>
-      <pubDate>2026-12-11T05:01:34.280348</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/foxcornlab/vite-scanner'&gt;vite-scanner&lt;/a&gt;: Detection-only triage for Vite CVE-2026-140097 (CVSS 4.0 9.1, actively exploited): grades vite/vite-plus versions in lockfiles, flags exposed dev servers, hunts access logs for Unit 42 IOCs. No payloads.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
-      <guid isPermaLink="false">CVE-2026-140097</guid>
-      <pubDate>2026-12-11T05:01:34.280353</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-109113 - CVE-2026-109113 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ex-cal1bur/CVE-2026-109113'&gt;CVE-2026-109113&lt;/a&gt;: Working PoC for CVE-2026-109113. GitLab MR pipelines protected-variable leak. n-day, lab only.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109113</link>
-      <guid isPermaLink="false">CVE-2026-109113</guid>
-      <pubDate>2026-12-11T05:01:34.280357</pubDate>
+      <pubDate>2026-12-12T11:38:19.670751</pubDate>
     </item>
   </channel>
 </rss>
