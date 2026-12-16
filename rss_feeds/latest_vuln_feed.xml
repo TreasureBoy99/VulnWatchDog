@@ -2,30 +2,37 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-14安全漏洞信息</description>
+    <description>2026-12-16安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Mon, 14 Dec 2026 08:25:06 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:47:40 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-16T01:47:40.309292</pubDate>
+    </item>
+    <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/valystrum/Valystrum-NemesIIS-Hunt'&gt;Valystrum-NemesIIS-Hunt&lt;/a&gt;: Read-only PowerShell hunt script for CVE-2026-142748 &quot;NemesIIS&quot;, the pre-auth RCE in classic ASP.NET on IIS. It checks Windows servers for exploitation, persistence, web shells and stolen machine keys, and writes a CSV report.&lt;br&gt;&lt;a href='https://github.com/nemo1991/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: None&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-142748-nemesiis-check'&gt;cve-2026-142748-nemesiis-check&lt;/a&gt;: CVE-2026-142748 (NemesIIS ASP.NET pre-auth RCE) checker — MCP server + key check</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-14T08:25:06.352330</pubDate>
+      <pubDate>2026-12-16T01:47:40.309298</pubDate>
     </item>
     <item>
-      <title>CVE-2026-148833 - CVE-2026-148833 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mansurmavlankulov/CVE-2026-148833'&gt;CVE-2026-148833&lt;/a&gt;: Proof-of-concept (PoC) for CVE-2026-148833 — Many Notes before 0.19.0 Improper Authorization via Vault Rename.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-148833</link>
-      <guid isPermaLink="false">CVE-2026-148833</guid>
-      <pubDate>2026-12-14T08:25:06.352337</pubDate>
+      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-140097-vite-check'&gt;cve-2026-140097-vite-check&lt;/a&gt;: CVE-2026-140097 (Vite dev server RCE) vulnerability checker — MCP server + key check</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
+      <guid isPermaLink="false">CVE-2026-140097</guid>
+      <pubDate>2026-12-16T01:47:40.309301</pubDate>
     </item>
     <item>
-      <title>CVE-2026-151154 - CVE-2026-151154 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/hashgraph-online/fusionpbx-151154-caller-id-injection'&gt;fusionpbx-151154-caller-id-injection&lt;/a&gt;: Defensive notes for CVE-2026-151154 (FusionPBX fax hook caller ID command injection). Full writeup on hol.org.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151154</link>
-      <guid isPermaLink="false">CVE-2026-151154</guid>
-      <pubDate>2026-12-14T08:25:06.352341</pubDate>
+      <title>CVE-2026-111182 - CVE-2026-111182 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-111182-orjson-check'&gt;cve-2026-111182-orjson-check&lt;/a&gt;: CVE-2026-111182 (orjson) vulnerability checker — MCP server + key check</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-111182</link>
+      <guid isPermaLink="false">CVE-2026-111182</guid>
+      <pubDate>2026-12-16T01:47:40.309305</pubDate>
     </item>
   </channel>
 </rss>
