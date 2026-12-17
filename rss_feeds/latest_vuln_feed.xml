@@ -4,28 +4,112 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-17安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Thu, 17 Dec 2026 01:59:55 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:11:20 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
-      <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-17T01:59:55.219316</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
-      <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-17T01:59:55.219325</pubDate>
-    </item>
-    <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jinxia62/NemesIIS-Detector'&gt;NemesIIS-Detector&lt;/a&gt;: CVE-2026-142748 IIS + ASP.NET pre-auth RCE detection console || 预认证 RCE 检测与验证台 · 作者：金夏安全</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-17T01:59:55.219331</pubDate>
+      <pubDate>2026-12-17T08:11:20.635781</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142142 - CVE-2026-142142 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/im0xfay/CVE-2026-142142'&gt;CVE-2026-142142&lt;/a&gt;: CVE-2026-142142 Fabrik &lt;=5.5 unauth placeholder code injection -&gt; RCE. PoC (menu-first), lab recipe, full sink audit 5.5 vs 5.6, live 944-host negative result.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142142</link>
+      <guid isPermaLink="false">CVE-2026-142142</guid>
+      <pubDate>2026-12-17T08:11:20.635790</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-31431 - CVE-2026-31431 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/B1a0k/pcx'&gt;pcx&lt;/a&gt;: Docker 容器横向移动利用工具（EXP/PoC）：仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-31431</link>
+      <guid isPermaLink="false">CVE-2026-31431</guid>
+      <pubDate>2026-12-17T08:11:20.635796</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43284 - CVE-2026-43284 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/B1a0k/pcx'&gt;pcx&lt;/a&gt;: Docker 容器横向移动利用工具（EXP/PoC）：仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43284</link>
+      <guid isPermaLink="false">CVE-2026-43284</guid>
+      <pubDate>2026-12-17T08:11:20.635801</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-145930 - CVE-2026-145930 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/B1a0k/pcx'&gt;pcx&lt;/a&gt;: Docker 容器横向移动利用工具（EXP/PoC）：仅需普通容器权限（默认配置，无挂载/无特权），通过 Dirty Wrap (CVE-2026-145930)、Copy Fail (CVE-2026-31431) 或 Dirty Frag (CVE-2026-43284) 页缓存注入横向到同镜像层的其他容器，包括 --privileged 特权容器。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145930</link>
+      <guid isPermaLink="false">CVE-2026-145930</guid>
+      <pubDate>2026-12-17T08:11:20.635806</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136716 - CVE-2026-136716 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136716</link>
+      <guid isPermaLink="false">CVE-2026-136716</guid>
+      <pubDate>2026-12-17T08:11:20.635811</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-125615 - CVE-2026-125615 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125615</link>
+      <guid isPermaLink="false">CVE-2026-125615</guid>
+      <pubDate>2026-12-17T08:11:20.635816</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
+      <guid isPermaLink="false">CVE-2026-140097</guid>
+      <pubDate>2026-12-17T08:11:20.635820</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-97631 - CVE-2026-97631 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97631</link>
+      <guid isPermaLink="false">CVE-2026-97631</guid>
+      <pubDate>2026-12-17T08:11:20.635825</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-61500 - CVE-2026-61500 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-61500</link>
+      <guid isPermaLink="false">CVE-2026-61500</guid>
+      <pubDate>2026-12-17T08:11:20.635829</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130526 - CVE-2026-130526 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130526</link>
+      <guid isPermaLink="false">CVE-2026-130526</guid>
+      <pubDate>2026-12-17T08:11:20.635834</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134815 - CVE-2026-134815 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134815</link>
+      <guid isPermaLink="false">CVE-2026-134815</guid>
+      <pubDate>2026-12-17T08:11:20.635838</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120506 - CVE-2026-120506 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120506</link>
+      <guid isPermaLink="false">CVE-2026-120506</guid>
+      <pubDate>2026-12-17T08:11:20.635843</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-2026 - CVE-2025-2026 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/sweetpotatohack/iis-cve-2025-2026'&gt;iis-cve-2025-2026&lt;/a&gt;: IIS/HTTP.sys CVE 2025-2026: lab emulator, scanner, PoC, infra-safe production checks (no DoS)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-2026</link>
+      <guid isPermaLink="false">CVE-2025-2026</guid>
+      <pubDate>2026-12-17T08:11:20.635848</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-112445 - CVE-2026-112445 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/andrewschreiber/uscwoap'&gt;uscwoap&lt;/a&gt;: Check + SIP-off mitigation for CVE-2026-112445 (com.apple.xpc.uscwoap)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-112445</link>
+      <guid isPermaLink="false">CVE-2026-112445</guid>
+      <pubDate>2026-12-17T08:11:20.635852</pubDate>
     </item>
   </channel>
 </rss>
