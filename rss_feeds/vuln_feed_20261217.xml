@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-17安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Thu, 17 Dec 2026 01:59:55 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-17T01:59:55.219316</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-17T01:59:55.219325</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jinxia62/NemesIIS-Detector'&gt;NemesIIS-Detector&lt;/a&gt;: CVE-2026-142748 IIS + ASP.NET pre-auth RCE detection console || 预认证 RCE 检测与验证台 · 作者：金夏安全</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-17T01:59:55.219331</pubDate>
+    </item>
+  </channel>
+</rss>

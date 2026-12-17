@@ -2,72 +2,30 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-16安全漏洞信息</description>
+    <description>2026-12-17安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Wed, 16 Dec 2026 13:01:35 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:59:55 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
-    <item>
-      <title>CVE-2026-127507 - CVE-2026-127507 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/achrafzaryouh/CVE-2026-127507'&gt;CVE-2026-127507&lt;/a&gt;: CVE-2026-127507</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127507</link>
-      <guid isPermaLink="false">CVE-2026-127507</guid>
-      <pubDate>2026-12-16T13:01:35.181372</pubDate>
-    </item>
     <item>
       <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
       <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
       <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-16T13:01:35.181377</pubDate>
+      <pubDate>2026-12-17T01:59:55.219316</pubDate>
     </item>
     <item>
       <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
       <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-16T13:01:35.181380</pubDate>
+      <pubDate>2026-12-17T01:59:55.219325</pubDate>
     </item>
     <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-142748-nemesiis-check'&gt;cve-2026-142748-nemesiis-check&lt;/a&gt;: CVE-2026-142748 (NemesIIS ASP.NET pre-auth RCE) checker — MCP server + key check</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jinxia62/NemesIIS-Detector'&gt;NemesIIS-Detector&lt;/a&gt;: CVE-2026-142748 IIS + ASP.NET pre-auth RCE detection console || 预认证 RCE 检测与验证台 · 作者：金夏安全</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-16T13:01:35.181384</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-140097-vite-check'&gt;cve-2026-140097-vite-check&lt;/a&gt;: CVE-2026-140097 (Vite dev server RCE) vulnerability checker — MCP server + key check</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
-      <guid isPermaLink="false">CVE-2026-140097</guid>
-      <pubDate>2026-12-16T13:01:35.181387</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-111182 - CVE-2026-111182 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/elmatador27/cve-2026-111182-orjson-check'&gt;cve-2026-111182-orjson-check&lt;/a&gt;: CVE-2026-111182 (orjson) vulnerability checker — MCP server + key check</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-111182</link>
-      <guid isPermaLink="false">CVE-2026-111182</guid>
-      <pubDate>2026-12-16T13:01:35.181390</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-59287 - CVE-2025-59287 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/BegdeBekir/WSUSAudit'&gt;WSUSAudit&lt;/a&gt;: Moved to PentestToolkit (tools/WSUSAudit) — Audit Windows Server Update Services: servers that serve updates over HTTP, the Group Policy that points clients at http:// (SYSTEM code execution for anyone who can intercept the traffic), user-proxy detection, disabled certificate pinning — and the WSUS web services that CVE-2025-59287 targets.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-59287</link>
-      <guid isPermaLink="false">CVE-2025-59287</guid>
-      <pubDate>2026-12-16T13:01:35.181393</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-83529 - CVE-2026-83529 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/theopaid/Front-End-Users-CVE-2026-83529-Scanner-Exploit'&gt;Front-End-Users-CVE-2026-83529-Scanner-Exploit&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-83529</link>
-      <guid isPermaLink="false">CVE-2026-83529</guid>
-      <pubDate>2026-12-16T13:01:35.181397</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-125690 - CVE-2026-125690 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/BLuef0x27/teamviewer-RCE'&gt;teamviewer-RCE&lt;/a&gt;: Blue-team triage &amp; hunting kit for critical TeamViewer client CVEs first: CVE-2026-125690 (CVSS 10.0 unauthenticated RCE chain). Version-exposure triage, behavioral hunting, and compensating controls; cited to primary sources, no fabricated IOCs.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125690</link>
-      <guid isPermaLink="false">CVE-2026-125690</guid>
-      <pubDate>2026-12-16T13:01:35.181400</pubDate>
+      <pubDate>2026-12-17T01:59:55.219331</pubDate>
     </item>
   </channel>
 </rss>
