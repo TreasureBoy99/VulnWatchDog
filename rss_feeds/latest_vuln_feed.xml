@@ -2,51 +2,23 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-17安全漏洞信息</description>
+    <description>2026-12-18安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Thu, 17 Dec 2026 15:32:52 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:03:57 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-151113 - CVE-2026-151113 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/TheGoauld/php-errdoc-check'&gt;php-errdoc-check&lt;/a&gt;: Harmless precondition check for CVE-2026-151113 (PHP mod_php use-after-free): does PHP answer Apache 400 errors?</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151113</link>
-      <guid isPermaLink="false">CVE-2026-151113</guid>
-      <pubDate>2026-12-17T15:32:52.664282</pubDate>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-18T00:03:57.245137</pubDate>
     </item>
     <item>
-      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot'&gt;cve-2026-99491-vivo-x100s-temproot&lt;/a&gt;: vivo X100s (17.3.5.8 / 6.1.172) temporary root — CVE-2026-99491 + KernelSU 3.3.2&lt;br&gt;&lt;a href='https://github.com/Denisboi/CVE-2026-99491-PD2403-port'&gt;CVE-2026-99491-PD2403-port&lt;/a&gt;: iQOO Neo 9S Pro Plus (PD2403) 17.3.10.5 &amp; 17.3.11.10 / kernel 6.1.172 TimerRoot port</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
-      <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-17T15:32:52.664289</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-111497 - CVE-2026-111497 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/matt-masl/node2shell-cve-2026-111497-lab'&gt;node2shell-cve-2026-111497-lab&lt;/a&gt;: Isolated security lab for CVE-2026-111497: Node.js Brotli vulnerability assessment, RCE evidence, Suricata detection, and patched-runtime validation.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-111497</link>
-      <guid isPermaLink="false">CVE-2026-111497</guid>
-      <pubDate>2026-12-17T15:32:52.664292</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/xccb666/tb322fc-kernel'&gt;tb322fc-kernel&lt;/a&gt;: Lenovo TB322FC 6.6.139 SukiSU-Nova built-in build (KPM + SUSFS + NoMount + CVE-2026-43499)</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
-      <guid isPermaLink="false">CVE-2026-43499</guid>
-      <pubDate>2026-12-17T15:32:52.664296</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-51994 - CVE-2026-51994 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/playb0t/mcp-remote-oauth-security'&gt;mcp-remote-oauth-security&lt;/a&gt;: Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-51994</link>
-      <guid isPermaLink="false">CVE-2026-51994</guid>
-      <pubDate>2026-12-17T15:32:52.664300</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-125526 - CVE-2026-125526 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mallo-m/Lock2Win_CVE-2026-125526'&gt;Lock2Win_CVE-2026-125526&lt;/a&gt;: Proof-of-concept exploit for Lock2Win LPE vulnerability</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-125526</link>
-      <guid isPermaLink="false">CVE-2026-125526</guid>
-      <pubDate>2026-12-17T15:32:52.664302</pubDate>
+      <title>CVE-2025-30156 - CVE-2025-30156 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/gengwg/rookguard'&gt;rookguard&lt;/a&gt;: Gated, self-service Rook and Ceph upgrades and cephx key rotation (CVE-2025-30156) for Kubernetes</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-30156</link>
+      <guid isPermaLink="false">CVE-2025-30156</guid>
+      <pubDate>2026-12-18T00:03:57.245143</pubDate>
     </item>
   </channel>
 </rss>
