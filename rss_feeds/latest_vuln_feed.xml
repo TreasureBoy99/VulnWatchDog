@@ -4,21 +4,42 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-18安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 18 Dec 2026 00:03:57 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:04:11 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-143204 - CVE-2026-143204 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ChaYeWuu/XRING-CVE-2026-143204'&gt;XRING-CVE-2026-143204&lt;/a&gt;: CVE-2026-143204 一键 root | 玄戒 O1 家族：Xiaomi Pad 7S Pro 12.5 (violin) / Pad 7 Ultra (jinghu) / 15S Pro (dijun)，内核 6.18.21 | 可选加载 KernelSU / SukiSU Nova/ KernelSU Next / 7kimisu&lt;br&gt;&lt;a href='https://github.com/Type010/CVE-2026-143204-vivo'&gt;CVE-2026-143204-vivo&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143204</link>
+      <guid isPermaLink="false">CVE-2026-143204</guid>
+      <pubDate>2026-12-18T06:04:11.123866</pubDate>
+    </item>
     <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
       <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-18T00:03:57.245137</pubDate>
+      <pubDate>2026-12-18T06:04:11.123871</pubDate>
     </item>
     <item>
-      <title>CVE-2025-30156 - CVE-2025-30156 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/gengwg/rookguard'&gt;rookguard&lt;/a&gt;: Gated, self-service Rook and Ceph upgrades and cephx key rotation (CVE-2025-30156) for Kubernetes</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-30156</link>
-      <guid isPermaLink="false">CVE-2025-30156</guid>
-      <pubDate>2026-12-18T00:03:57.245143</pubDate>
+      <title>CVE-2026-116492 - CVE-2026-116492 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/0xDracarys/CVE-Writeups'&gt;CVE-Writeups&lt;/a&gt;: Public write-ups for published CVEs by Shubham Bhasker (0xDracarys) — CVE-2026-116492 (Frappe CRM) and CVE-2026-118755 (Volmarg PMS)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-116492</link>
+      <guid isPermaLink="false">CVE-2026-116492</guid>
+      <pubDate>2026-12-18T06:04:11.123875</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-118755 - CVE-2026-118755 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/0xDracarys/CVE-Writeups'&gt;CVE-Writeups&lt;/a&gt;: Public write-ups for published CVEs by Shubham Bhasker (0xDracarys) — CVE-2026-116492 (Frappe CRM) and CVE-2026-118755 (Volmarg PMS)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-118755</link>
+      <guid isPermaLink="false">CVE-2026-118755</guid>
+      <pubDate>2026-12-18T06:04:11.123878</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-152976 - CVE-2026-152976 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ManoelVictorD/jira-sem-injecao-mcp'&gt;jira-sem-injecao-mcp&lt;/a&gt;: Servidor MCP de consulta Jira/Confluence segura por construção: intenção estruturada vira JQL/CQL montada pelo servidor com escape por contexto e allowlist em código antes da API (CVE-2026-152976, mcp-atlassian, 15/12/2026).</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152976</link>
+      <guid isPermaLink="false">CVE-2026-152976</guid>
+      <pubDate>2026-12-18T06:04:11.123881</pubDate>
     </item>
   </channel>
 </rss>
