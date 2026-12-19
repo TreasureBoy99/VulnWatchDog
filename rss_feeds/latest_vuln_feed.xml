@@ -2,65 +2,44 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-18安全漏洞信息</description>
+    <description>2026-12-19安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 18 Dec 2026 13:32:06 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:49:01 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-108122 - CVE-2026-108122 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/sweetpotatohack/CVE-2026-108122'&gt;CVE-2026-108122&lt;/a&gt;: CVE-2026-108122 — FreeIPA: predictable all-zero ipaNTHash when NT hash generation is disabled, accepted by Samba ipa-sam for NTLM pass-the-hash. Docker lab (FreeIPA 4.13.1) and verified PoC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-108122</link>
-      <guid isPermaLink="false">CVE-2026-108122</guid>
-      <pubDate>2026-12-18T13:32:06.704183</pubDate>
+      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Quaerendir/cve-2026-140097-vite-audit'&gt;cve-2026-140097-vite-audit&lt;/a&gt;: Read-only audit for CVE-2026-140097: Vite dev server virtual-module code injection (affected installs, exposed dev servers)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
+      <guid isPermaLink="false">CVE-2026-140097</guid>
+      <pubDate>2026-12-19T01:49:01.081896</pubDate>
     </item>
     <item>
-      <title>CVE-2026-145930 - CVE-2026-145930 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/gracecondition/CVE-2026-145930-POC'&gt;CVE-2026-145930-POC&lt;/a&gt;: Proof of concept for a Linux LPE I disclosed</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145930</link>
-      <guid isPermaLink="false">CVE-2026-145930</guid>
-      <pubDate>2026-12-18T13:32:06.704191</pubDate>
+      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/AlbertoJAMA/albertojama.github.io'&gt;albertojama.github.io&lt;/a&gt;: Detect PHP2Shell RCE exposure (CVE-2026-109618/109619) via URL, local host, or remote SSH scans without exploitation.&lt;br&gt;&lt;a href='https://github.com/Nancyk57/nancyk57.github.io'&gt;nancyk57.github.io&lt;/a&gt;: Detect PHP2Shell compromise with a read-only triage script checking indicators of compromise for CVE-2026-109618 and CVE-2026-109619 PHP RCE flaws.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>2026-12-19T01:49:01.081903</pubDate>
     </item>
     <item>
-      <title>CVE-2026-112477 - CVE-2026-112477 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Szymon120000/ISRace'&gt;ISRace&lt;/a&gt;: ISRace - CVE-2026-112477 IOSurfaceRootUserClient registry UAF research and diagnostic app for iOS 27.0.1</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-112477</link>
-      <guid isPermaLink="false">CVE-2026-112477</guid>
-      <pubDate>2026-12-18T13:32:06.704195</pubDate>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-19T01:49:01.081907</pubDate>
     </item>
     <item>
-      <title>CVE-2026-105519 - CVE-2026-105519 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/BDSuspiciouS/IIS-Check'&gt;IIS-Check&lt;/a&gt;: Find vulnerable and breached IIS servers across all your customers: NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and CVE-2026-105519. Read-only PowerShell scanner, one result file per customer for the SOC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-105519</link>
-      <guid isPermaLink="false">CVE-2026-105519</guid>
-      <pubDate>2026-12-18T13:32:06.704200</pubDate>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-19T01:49:01.081910</pubDate>
     </item>
     <item>
-      <title>CVE-2026-145705 - CVE-2026-145705 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/BDSuspiciouS/IIS-Check'&gt;IIS-Check&lt;/a&gt;: Find vulnerable and breached IIS servers across all your customers: NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and CVE-2026-105519. Read-only PowerShell scanner, one result file per customer for the SOC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145705</link>
-      <guid isPermaLink="false">CVE-2026-145705</guid>
-      <pubDate>2026-12-18T13:32:06.704205</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/BDSuspiciouS/IIS-Check'&gt;IIS-Check&lt;/a&gt;: Find vulnerable and breached IIS servers across all your customers: NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and CVE-2026-105519. Read-only PowerShell scanner, one result file per customer for the SOC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
-      <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-18T13:32:06.704210</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-18147 - CVE-2026-18147 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/sweetpotatohack/CVE-2026-18147'&gt;CVE-2026-18147&lt;/a&gt;: CVE-2026-18147 — FreeIPA Web UI DOM XSS on the password reset page (unescaped url parameter in redirect). Docker lab (FreeIPA 4.13.1) and browser-verified PoC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18147</link>
-      <guid isPermaLink="false">CVE-2026-18147</guid>
-      <pubDate>2026-12-18T13:32:06.704214</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-63077 - CVE-2026-63077 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/araizcorp/CVE-2026-63077-HADES-TC'&gt;CVE-2026-63077-HADES-TC&lt;/a&gt;: HADES-TC: TeamCity CVE-2026-63077 unauthenticated RCE exploitation harness via agent polling protocol</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-63077</link>
-      <guid isPermaLink="false">CVE-2026-63077</guid>
-      <pubDate>2026-12-18T13:32:06.704219</pubDate>
+      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Nancyk57/nancyk57.github.io'&gt;nancyk57.github.io&lt;/a&gt;: Detect PHP2Shell compromise with a read-only triage script checking indicators of compromise for CVE-2026-109618 and CVE-2026-109619 PHP RCE flaws.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>2026-12-19T01:49:01.081913</pubDate>
     </item>
   </channel>
 </rss>
