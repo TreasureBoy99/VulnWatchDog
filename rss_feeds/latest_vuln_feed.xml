@@ -4,42 +4,42 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-19安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sat, 19 Dec 2026 01:49:01 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:15:42 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Quaerendir/cve-2026-140097-vite-audit'&gt;cve-2026-140097-vite-audit&lt;/a&gt;: Read-only audit for CVE-2026-140097: Vite dev server virtual-module code injection (affected installs, exposed dev servers)</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
-      <guid isPermaLink="false">CVE-2026-140097</guid>
-      <pubDate>2026-12-19T01:49:01.081896</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/AlbertoJAMA/albertojama.github.io'&gt;albertojama.github.io&lt;/a&gt;: Detect PHP2Shell RCE exposure (CVE-2026-109618/109619) via URL, local host, or remote SSH scans without exploitation.&lt;br&gt;&lt;a href='https://github.com/Nancyk57/nancyk57.github.io'&gt;nancyk57.github.io&lt;/a&gt;: Detect PHP2Shell compromise with a read-only triage script checking indicators of compromise for CVE-2026-109618 and CVE-2026-109619 PHP RCE flaws.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
-      <guid isPermaLink="false">CVE-2026-109618</guid>
-      <pubDate>2026-12-19T01:49:01.081903</pubDate>
-    </item>
-    <item>
       <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mense/S24U-99491-RootTimer'&gt;S24U-99491-RootTimer&lt;/a&gt;: CVE-2026-99491 on SM-S9280 DZK2: exploit source, KernelSU Samsung adaptation, one-tap app shell and research notes. Source only, no binaries.</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
       <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-19T01:49:01.081907</pubDate>
+      <pubDate>2026-12-19T07:15:42.840744</pubDate>
     </item>
     <item>
-      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
-      <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-19T01:49:01.081910</pubDate>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-19T07:15:42.840753</pubDate>
     </item>
     <item>
-      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Nancyk57/nancyk57.github.io'&gt;nancyk57.github.io&lt;/a&gt;: Detect PHP2Shell compromise with a read-only triage script checking indicators of compromise for CVE-2026-109618 and CVE-2026-109619 PHP RCE flaws.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
-      <guid isPermaLink="false">CVE-2026-109619</guid>
-      <pubDate>2026-12-19T01:49:01.081913</pubDate>
+      <title>CVE-2026-95855 - CVE-2026-95855 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ManoelVictorD/mcp-sem-rebinding'&gt;mcp-sem-rebinding&lt;/a&gt;: Servidor MCP local endurecido contra DNS rebinding: stdio e HTTP somente loopback com Host e Origin conferidos, token do dono em tempo constante, CORS negado, teto de corpo e timeout (CVE-2026-95855, CircleCI MCP).</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-95855</link>
+      <guid isPermaLink="false">CVE-2026-95855</guid>
+      <pubDate>2026-12-19T07:15:42.840759</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/kknong/KernelSU-WLZ-AN00'&gt;KernelSU-WLZ-AN00&lt;/a&gt;: 利用CVE-2026-43499在WLZ-AN00上实现临时root</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-19T07:15:42.840764</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-131524 - CVE-2026-131524 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/MrMusaaa/cve-2026-131524-recon'&gt;cve-2026-131524-recon&lt;/a&gt;: Defensive version, config exposure, log-gap &amp; passive TLS/header auditor for Cisco Secure Firewall ASA &amp; FTD (CVE-2026-131524). Authorized defensive use only.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-131524</link>
+      <guid isPermaLink="false">CVE-2026-131524</guid>
+      <pubDate>2026-12-19T07:15:42.840769</pubDate>
     </item>
   </channel>
 </rss>
