@@ -2,30 +2,30 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-19安全漏洞信息</description>
+    <description>2026-12-20安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sat, 19 Dec 2026 13:44:26 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:55:48 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
-    <item>
-      <title>CVE-2026-114595 - CVE-2026-114595 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/carneirofc/epics-base-vulnerability-detection-study'&gt;epics-base-vulnerability-detection-study&lt;/a&gt;: Comparative study of static analysis tools (SonarQube, CodeQL, GCC, Clang) and LLMs for detecting STRIDE threats in the EPICS Base network protocols (Channel Access, pvAccess), using CVE-2026-114595..114598 as ground truth.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114595</link>
-      <guid isPermaLink="false">CVE-2026-114595</guid>
-      <pubDate>2026-12-19T13:44:26.033111</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
-      <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-19T13:44:26.033120</pubDate>
-    </item>
     <item>
       <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
       <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
       <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-19T13:44:26.033125</pubDate>
+      <pubDate>2026-12-20T02:55:48.594698</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration&lt;br&gt;&lt;a href='https://github.com/Cast131/uhidroot'&gt;uhidroot&lt;/a&gt;: Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.&lt;br&gt;&lt;a href='https://github.com/aeroheaven/cve-2026-99491-kernel-elevate'&gt;cve-2026-99491-kernel-elevate&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-20T02:55:48.594712</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-98499 - CVE-2026-98499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Cast131/uhidroot'&gt;uhidroot&lt;/a&gt;: Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98499</link>
+      <guid isPermaLink="false">CVE-2026-98499</guid>
+      <pubDate>2026-12-20T02:55:48.594718</pubDate>
     </item>
   </channel>
 </rss>
