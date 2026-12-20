@@ -4,28 +4,77 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-20安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sun, 20 Dec 2026 02:55:48 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:55:00 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
-      <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-20T02:55:48.594698</pubDate>
+      <title>CVE-2026-97631 - CVE-2026-97631 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-97631</link>
+      <guid isPermaLink="false">CVE-2026-97631</guid>
+      <pubDate>2026-12-20T08:55:00.620286</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-134815 - CVE-2026-134815 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-134815</link>
+      <guid isPermaLink="false">CVE-2026-134815</guid>
+      <pubDate>2026-12-20T08:55:00.620293</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143945 - CVE-2026-143945 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143945</link>
+      <guid isPermaLink="false">CVE-2026-143945</guid>
+      <pubDate>2026-12-20T08:55:00.620297</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-136716 - CVE-2026-136716 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-136716</link>
+      <guid isPermaLink="false">CVE-2026-136716</guid>
+      <pubDate>2026-12-20T08:55:00.620301</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-130526 - CVE-2026-130526 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-130526</link>
+      <guid isPermaLink="false">CVE-2026-130526</guid>
+      <pubDate>2026-12-20T08:55:00.620305</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120506 - CVE-2026-120506 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120506</link>
+      <guid isPermaLink="false">CVE-2026-120506</guid>
+      <pubDate>2026-12-20T08:55:00.620308</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-140097 - CVE-2026-140097 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
+      <guid isPermaLink="false">CVE-2026-140097</guid>
+      <pubDate>2026-12-20T08:55:00.620311</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-127507 - CVE-2026-127507 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/al4n4n/achilles-heel'&gt;achilles-heel&lt;/a&gt;: Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127507</link>
+      <guid isPermaLink="false">CVE-2026-127507</guid>
+      <pubDate>2026-12-20T08:55:00.620315</pubDate>
     </item>
     <item>
       <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration&lt;br&gt;&lt;a href='https://github.com/Cast131/uhidroot'&gt;uhidroot&lt;/a&gt;: Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.&lt;br&gt;&lt;a href='https://github.com/aeroheaven/cve-2026-99491-kernel-elevate'&gt;cve-2026-99491-kernel-elevate&lt;/a&gt;: None</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/shunyungwang/Root-My-Lenovo-TB375FC'&gt;Root-My-Lenovo-TB375FC&lt;/a&gt;: Root My Lenovo — one-tap root app for Lenovo Xiaoxin Pad Pro 12.7 (TB375FC) with CVE-2026-98260 and CVE-2026-99491</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
       <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2026-12-20T02:55:48.594712</pubDate>
+      <pubDate>2026-12-20T08:55:00.620318</pubDate>
     </item>
     <item>
-      <title>CVE-2026-98499 - CVE-2026-98499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Cast131/uhidroot'&gt;uhidroot&lt;/a&gt;: Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98499</link>
-      <guid isPermaLink="false">CVE-2026-98499</guid>
-      <pubDate>2026-12-20T02:55:48.594718</pubDate>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/shunyungwang/Root-My-Lenovo-TB375FC'&gt;Root-My-Lenovo-TB375FC&lt;/a&gt;: Root My Lenovo — one-tap root app for Lenovo Xiaoxin Pad Pro 12.7 (TB375FC) with CVE-2026-98260 and CVE-2026-99491</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-20T08:55:00.620322</pubDate>
     </item>
   </channel>
 </rss>
