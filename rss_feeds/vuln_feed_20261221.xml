@@ -4,42 +4,49 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-21安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Mon, 21 Dec 2026 01:49:20 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:08:43 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/yakeworld/php2shell'&gt;php2shell&lt;/a&gt;: CVE-2026-109619 HTTP-Only Self-Calibration Toolkit for PHP-FPM</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
-      <guid isPermaLink="false">CVE-2026-109619</guid>
-      <pubDate>2026-12-21T01:49:20.747957</pubDate>
-    </item>
-    <item>
-      <title>CVE-2025-32432 - CVE-2025-32432 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16'&gt;CVE-2025-32432-CraftCMS-5.6.16&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-32432</link>
-      <guid isPermaLink="false">CVE-2025-32432</guid>
-      <pubDate>2026-12-21T01:49:20.747964</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-146825 - CVE-2026-146825 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Try2Take/CVE-2026-146825'&gt;CVE-2026-146825&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-146825</link>
-      <guid isPermaLink="false">CVE-2026-146825</guid>
-      <pubDate>2026-12-21T01:49:20.747967</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-145930 - CVE-2026-145930 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/xiaoyi954/aln80-timerroot-bakasu'&gt;aln80-timerroot-bakasu&lt;/a&gt;: ALN-AL80 (HarmonyOS 4.2.0.226, kernel 5.10.43): TimerRoot -&gt; BakaSU LKM -&gt; root Shizuku server; DirtyWrap (CVE-2026-145930) -&gt; netd-domain uid 0 shell. Write-up, exploit sources, ko binary patches and logs.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145930</link>
-      <guid isPermaLink="false">CVE-2026-145930</guid>
-      <pubDate>2026-12-21T01:49:20.747970</pubDate>
-    </item>
-    <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/godylockz/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: NemesIIS (CVE-2026-142748) proof of concept for IIS and ASP.NET Framework</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.&lt;br&gt;&lt;a href='https://github.com/a1ohadance/nemesiis-scanner'&gt;nemesiis-scanner&lt;/a&gt;: PowerShell scanner for CVE-2026-142748 (NemesIIS) - checks IIS servers for vulnerability and active compromise indicators</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-21T01:49:20.747973</pubDate>
+      <pubDate>2026-12-21T08:08:43.408618</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-149801 - CVE-2026-149801 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/yuwkaaa/CVE-2026-149801'&gt;CVE-2026-149801&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-149801</link>
+      <guid isPermaLink="false">CVE-2026-149801</guid>
+      <pubDate>2026-12-21T08:08:43.408624</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-137307 - CVE-2026-137307 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/yuwkaaa/CVE-2026-137307'&gt;CVE-2026-137307&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-137307</link>
+      <guid isPermaLink="false">CVE-2026-137307</guid>
+      <pubDate>2026-12-21T08:08:43.408628</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-44578 - CVE-2026-44578 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/silver-zzZ/EchoLab'&gt;EchoLab&lt;/a&gt;: EchoLab — 可编程 Webhook 调试与 Mock 响应平台（含 CVE-2026-44578 隔离安全攻防靶场）</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-44578</link>
+      <guid isPermaLink="false">CVE-2026-44578</guid>
+      <pubDate>2026-12-21T08:08:43.408631</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-21T08:08:43.408634</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/touchscale/Oplus-Multi-Root'&gt;Oplus-Multi-Root&lt;/a&gt;: Oplus multi-model temporary root APK: CVE-2026-99491 / CVE-2026-98260 (Shark-en/Timer) with KernelSU manager integration</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-21T08:08:43.408637</pubDate>
     </item>
   </channel>
 </rss>
