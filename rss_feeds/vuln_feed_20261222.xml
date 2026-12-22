@@ -4,56 +4,56 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-22安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Tue, 22 Dec 2026 01:08:01 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:15:02 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-114015 - CVE-2026-114015 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/acheong08/CVE-2026-114015'&gt;CVE-2026-114015&lt;/a&gt;: IOS MITM exploit. Bypass certificate verification</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114015</link>
+      <guid isPermaLink="false">CVE-2026-114015</guid>
+      <pubDate>2026-12-22T08:15:02.972717</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-65015 - CVE-2025-65015 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/mahdirakizadeh/CVE-2025-65015'&gt;CVE-2025-65015&lt;/a&gt;: Proof of Concept for CVE-2025-65015 affecting joserfc.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-65015</link>
+      <guid isPermaLink="false">CVE-2025-65015</guid>
+      <pubDate>2026-12-22T08:15:02.972727</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-157032 - CVE-2026-157032 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/googlesky/CVE-2026-157032'&gt;CVE-2026-157032&lt;/a&gt;: OpenSign account takeover (CVE-2026-157032, CRITICAL): brute-forceable 4-digit OTP. Differential: vuln brute-forces, fixed locks. Includes lab, PoC, exploit.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157032</link>
+      <guid isPermaLink="false">CVE-2026-157032</guid>
+      <pubDate>2026-12-22T08:15:02.972733</pubDate>
+    </item>
     <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
       <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-22T01:08:01.970024</pubDate>
+      <pubDate>2026-12-22T08:15:02.972738</pubDate>
     </item>
     <item>
-      <title>CVE-2026-145705 - CVE-2026-145705 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/thiagosmith/CVE-2026-145705'&gt;CVE-2026-145705&lt;/a&gt;: IIS2Bleed: CVE-2026-145705</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-145705</link>
-      <guid isPermaLink="false">CVE-2026-145705</guid>
-      <pubDate>2026-12-22T01:08:01.970031</pubDate>
+      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/bee7813993/xampp-security-update'&gt;xampp-security-update&lt;/a&gt;: XAMPP for Windows の PHP を PHP2Shell（CVE-2026-109618 / CVE-2026-109619）修正版の PHP 8.2.35 に入れ替える非公式スクリプト</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>2026-12-22T08:15:02.972744</pubDate>
     </item>
     <item>
-      <title>CVE-2026-105519 - CVE-2026-105519 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/thiagosmith/CVE-2026-105519'&gt;CVE-2026-105519&lt;/a&gt;: IIS path equivalence:  CVE-2026-105519</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-105519</link>
-      <guid isPermaLink="false">CVE-2026-105519</guid>
-      <pubDate>2026-12-22T01:08:01.970035</pubDate>
+      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/bee7813993/xampp-security-update'&gt;xampp-security-update&lt;/a&gt;: XAMPP for Windows の PHP を PHP2Shell（CVE-2026-109618 / CVE-2026-109619）修正版の PHP 8.2.35 に入れ替える非公式スクリプト</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>2026-12-22T08:15:02.972748</pubDate>
     </item>
     <item>
-      <title>CVE-2026-155420 - CVE-2026-155420 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/begzaad/CVE-2026-155420-poc'&gt;CVE-2026-155420-poc&lt;/a&gt;: Proof of Concept for CVE-2026-155420</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-155420</link>
-      <guid isPermaLink="false">CVE-2026-155420</guid>
-      <pubDate>2026-12-22T01:08:01.970039</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-152920 - CVE-2026-152920 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/begzaad/CVE-2026-152920-poc'&gt;CVE-2026-152920-poc&lt;/a&gt;: Proof of Concept for CVE-2026-152920</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-152920</link>
-      <guid isPermaLink="false">CVE-2026-152920</guid>
-      <pubDate>2026-12-22T01:08:01.970043</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-150222 - CVE-2026-150222 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/begzaad/CVE-2026-150222-poc'&gt;CVE-2026-150222-poc&lt;/a&gt;: Proof of Concept for CVE-2026-150222</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-150222</link>
-      <guid isPermaLink="false">CVE-2026-150222</guid>
-      <pubDate>2026-12-22T01:08:01.970047</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-151977 - CVE-2026-151977 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/begzaad/CVE-2026-151977-poc'&gt;CVE-2026-151977-poc&lt;/a&gt;: Proof of Concept for CVE-2026-151977</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-151977</link>
-      <guid isPermaLink="false">CVE-2026-151977</guid>
-      <pubDate>2026-12-22T01:08:01.970050</pubDate>
+      <title>CVE-2026-51994 - CVE-2026-51994 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/playb0t/mcp-remote-oauth-security'&gt;mcp-remote-oauth-security&lt;/a&gt;: Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 77 of 84 stable releases, 0.1.32 to 0.19.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-51994</link>
+      <guid isPermaLink="false">CVE-2026-51994</guid>
+      <pubDate>2026-12-22T08:15:02.972754</pubDate>
     </item>
   </channel>
 </rss>
