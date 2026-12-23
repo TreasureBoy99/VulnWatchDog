@@ -1,0 +1,52 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-23安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Wed, 23 Dec 2026 01:53:34 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-143466 - CVE-2026-143466 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged'&gt;CVE-2026-143204-honor-6.6.139-unprivileged&lt;/a&gt;: CVE-2026-143204 + CVE-2026-143466 app-domain (unprivileged) hybrid chain for HONOR PTP-AN10 / Linux 6.6.139</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143466</link>
+      <guid isPermaLink="false">CVE-2026-143466</guid>
+      <pubDate>2026-12-23T01:53:34.267146</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-143204 - CVE-2026-143204 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged'&gt;CVE-2026-143204-honor-6.6.139-unprivileged&lt;/a&gt;: CVE-2026-143204 + CVE-2026-143466 app-domain (unprivileged) hybrid chain for HONOR PTP-AN10 / Linux 6.6.139</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143204</link>
+      <guid isPermaLink="false">CVE-2026-143204</guid>
+      <pubDate>2026-12-23T01:53:34.267154</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-114015 - CVE-2026-114015 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ice21415/WebKitShield'&gt;WebKitShield&lt;/a&gt;: iOS 16+ jailbreak defensive tweak against WebKit RCE/DarkSword/Coruna, ImageIO (CVE-2025-43300), and BoringSSL MITM (CVE-2026-114015) for RootHide &amp; Rootless</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114015</link>
+      <guid isPermaLink="false">CVE-2026-114015</guid>
+      <pubDate>2026-12-23T01:53:34.267158</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-43300 - CVE-2025-43300 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ice21415/WebKitShield'&gt;WebKitShield&lt;/a&gt;: iOS 16+ jailbreak defensive tweak against WebKit RCE/DarkSword/Coruna, ImageIO (CVE-2025-43300), and BoringSSL MITM (CVE-2026-114015) for RootHide &amp; Rootless</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-43300</link>
+      <guid isPermaLink="false">CVE-2025-43300</guid>
+      <pubDate>2026-12-23T01:53:34.267162</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-156799 - CVE-2026-156799 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/t3rm1nal666/CVE-2026-156799'&gt;CVE-2026-156799&lt;/a&gt;: a vague CVE-2026-156799 inspired proof of concept...</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156799</link>
+      <guid isPermaLink="false">CVE-2026-156799</guid>
+      <pubDate>2026-12-23T01:53:34.267166</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-23T01:53:34.267170</pubDate>
+    </item>
+  </channel>
+</rss>
