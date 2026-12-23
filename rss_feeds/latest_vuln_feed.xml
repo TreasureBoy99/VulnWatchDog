@@ -4,49 +4,133 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-23安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Wed, 23 Dec 2026 01:53:34 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:05:50 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-143466 - CVE-2026-143466 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged'&gt;CVE-2026-143204-honor-6.6.139-unprivileged&lt;/a&gt;: CVE-2026-143204 + CVE-2026-143466 app-domain (unprivileged) hybrid chain for HONOR PTP-AN10 / Linux 6.6.139</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143466</link>
-      <guid isPermaLink="false">CVE-2026-143466</guid>
-      <pubDate>2026-12-23T01:53:34.267146</pubDate>
+      <title>CVE-2026-64561 - CVE-2026-64561 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/zapscape'&gt;zapscape&lt;/a&gt;: Tracking Zapscape (CVE-2026-64561), the KVM/x86 shadow-MMU guest-to-host escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-64561</link>
+      <guid isPermaLink="false">CVE-2026-64561</guid>
+      <pubDate>2026-12-23T08:05:50.089107</pubDate>
     </item>
     <item>
-      <title>CVE-2026-143204 - CVE-2026-143204 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged'&gt;CVE-2026-143204-honor-6.6.139-unprivileged&lt;/a&gt;: CVE-2026-143204 + CVE-2026-143466 app-domain (unprivileged) hybrid chain for HONOR PTP-AN10 / Linux 6.6.139</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143204</link>
-      <guid isPermaLink="false">CVE-2026-143204</guid>
-      <pubDate>2026-12-23T01:53:34.267154</pubDate>
+      <title>CVE-2026-81000 - CVE-2026-81000 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/tunderflow'&gt;tunderflow&lt;/a&gt;: Tracking TUNderflow (CVE-2026-81000), the Linux kernel TUN/TAP receive-headroom underflow</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-81000</link>
+      <guid isPermaLink="false">CVE-2026-81000</guid>
+      <pubDate>2026-12-23T08:05:50.089116</pubDate>
     </item>
     <item>
-      <title>CVE-2026-114015 - CVE-2026-114015 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ice21415/WebKitShield'&gt;WebKitShield&lt;/a&gt;: iOS 16+ jailbreak defensive tweak against WebKit RCE/DarkSword/Coruna, ImageIO (CVE-2025-43300), and BoringSSL MITM (CVE-2026-114015) for RootHide &amp; Rootless</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-114015</link>
-      <guid isPermaLink="false">CVE-2026-114015</guid>
-      <pubDate>2026-12-23T01:53:34.267158</pubDate>
+      <title>CVE-2026-64564 - CVE-2026-64564 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/sctphantom'&gt;sctphantom&lt;/a&gt;: Tracking SCTPhantom (CVE-2026-64564), the Linux kernel SCTP ASCONF transport use-after-free</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-64564</link>
+      <guid isPermaLink="false">CVE-2026-64564</guid>
+      <pubDate>2026-12-23T08:05:50.089122</pubDate>
     </item>
     <item>
-      <title>CVE-2025-43300 - CVE-2025-43300 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ice21415/WebKitShield'&gt;WebKitShield&lt;/a&gt;: iOS 16+ jailbreak defensive tweak against WebKit RCE/DarkSword/Coruna, ImageIO (CVE-2025-43300), and BoringSSL MITM (CVE-2026-114015) for RootHide &amp; Rootless</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-43300</link>
-      <guid isPermaLink="false">CVE-2025-43300</guid>
-      <pubDate>2026-12-23T01:53:34.267162</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-156799 - CVE-2026-156799 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/t3rm1nal666/CVE-2026-156799'&gt;CVE-2026-156799&lt;/a&gt;: a vague CVE-2026-156799 inspired proof of concept...</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-156799</link>
-      <guid isPermaLink="false">CVE-2026-156799</guid>
-      <pubDate>2026-12-23T01:53:34.267166</pubDate>
+      <title>CVE-2026-68121 - CVE-2026-68121 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/pppoeject'&gt;pppoeject&lt;/a&gt;: Tracking PPPoEject (CVE-2026-68121), the Linux kernel PPPoE sendmsg use-after-free</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-68121</link>
+      <guid isPermaLink="false">CVE-2026-68121</guid>
+      <pubDate>2026-12-23T08:05:50.089127</pubDate>
     </item>
     <item>
       <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.&lt;br&gt;&lt;a href='https://github.com/DustyStudy/cs-iis-bouncer'&gt;cs-iis-bouncer&lt;/a&gt;: Free WAF for IIS: a native module that blocks exploits such as NemesIIS (CVE-2026-142748) using CrowdSec AppSec virtual patching.</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
       <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-23T01:53:34.267170</pubDate>
+      <pubDate>2026-12-23T08:05:50.089132</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43494 - CVE-2026-43494 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/pintheft'&gt;pintheft&lt;/a&gt;: Tracking PinTheft (CVE-2026-43494, CVE-2026-43502), the RDS zerocopy double-free privilege escalation</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43494</link>
+      <guid isPermaLink="false">CVE-2026-43494</guid>
+      <pubDate>2026-12-23T08:05:50.089137</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43502 - CVE-2026-43502 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/pintheft'&gt;pintheft&lt;/a&gt;: Tracking PinTheft (CVE-2026-43494, CVE-2026-43502), the RDS zerocopy double-free privilege escalation</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43502</link>
+      <guid isPermaLink="false">CVE-2026-43502</guid>
+      <pubDate>2026-12-23T08:05:50.089141</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-64531 - CVE-2026-64531 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/ovswrap'&gt;ovswrap&lt;/a&gt;: Tracking OVSwrap (CVE-2026-64531), the Open vSwitch datapath netlink overflow</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-64531</link>
+      <guid isPermaLink="false">CVE-2026-64531</guid>
+      <pubDate>2026-12-23T08:05:50.089145</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-53359 - CVE-2026-53359 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/januscape'&gt;januscape&lt;/a&gt;: Tracking Januscape (CVE-2026-53359), the KVM/x86 guest-to-host escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-53359</link>
+      <guid isPermaLink="false">CVE-2026-53359</guid>
+      <pubDate>2026-12-23T08:05:50.089150</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-46316 - CVE-2026-46316 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/itscape'&gt;itscape&lt;/a&gt;: Tracking ITScape (CVE-2026-46316), the KVM/arm64 guest-to-host escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-46316</link>
+      <guid isPermaLink="false">CVE-2026-46316</guid>
+      <pubDate>2026-12-23T08:05:50.089154</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-53366 - CVE-2026-53366 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/ipv6_frag_escape'&gt;ipv6_frag_escape&lt;/a&gt;: Tracking IPV6_FRAG_ESCAPE (CVE-2026-53362, CVE-2026-53366), the IPv6 fragmentation container escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-53366</link>
+      <guid isPermaLink="false">CVE-2026-53366</guid>
+      <pubDate>2026-12-23T08:05:50.089159</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-53362 - CVE-2026-53362 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/ipv6_frag_escape'&gt;ipv6_frag_escape&lt;/a&gt;: Tracking IPV6_FRAG_ESCAPE (CVE-2026-53362, CVE-2026-53366), the IPv6 fragmentation container escape</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-53362</link>
+      <guid isPermaLink="false">CVE-2026-53362</guid>
+      <pubDate>2026-12-23T08:05:50.089163</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/ghostlock'&gt;ghostlock&lt;/a&gt;: Tracking GhostLock (CVE-2026-43499), the rtmutex/futex stack use-after-free</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-23T08:05:50.089167</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-80844 - CVE-2026-80844 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/dirtyah6'&gt;dirtyah6&lt;/a&gt;: Tracking DirtyAH6 (CVE-2026-80844), the Linux kernel IPv6 AH routing-header out-of-bounds write</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-80844</link>
+      <guid isPermaLink="false">CVE-2026-80844</guid>
+      <pubDate>2026-12-23T08:05:50.089172</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-74469 - CVE-2026-74469 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/diagspill'&gt;diagspill&lt;/a&gt;: Tracking DiagSpill (CVE-2026-74469), the Linux kernel SCTP sock_diag heap overflow</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-74469</link>
+      <guid isPermaLink="false">CVE-2026-74469</guid>
+      <pubDate>2026-12-23T08:05:50.089176</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-46243 - CVE-2026-46243 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/cifswitch'&gt;cifswitch&lt;/a&gt;: Tracking CIFSwitch (CVE-2026-46243), the CIFS cifs.spnego key-origin privilege escalation</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-46243</link>
+      <guid isPermaLink="false">CVE-2026-46243</guid>
+      <pubDate>2026-12-23T08:05:50.089181</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/php-20261021'&gt;php-20261021&lt;/a&gt;: Tracking PHP2Shell (CVE-2026-109618, CVE-2026-109619), the unauthenticated PHP remote code execution</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>2026-12-23T08:05:50.089185</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/suominen/php-20261021'&gt;php-20261021&lt;/a&gt;: Tracking PHP2Shell (CVE-2026-109618, CVE-2026-109619), the unauthenticated PHP remote code execution</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>2026-12-23T08:05:50.089189</pubDate>
     </item>
   </channel>
 </rss>
