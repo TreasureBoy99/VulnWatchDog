@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+  <channel>
+    <title>VulnWatchdog每日漏洞订阅</title>
+    <description>2026-12-24安全漏洞信息</description>
+    <link>http://vulnwatchdog.local</link>
+    <lastBuildDate>Thu, 24 Dec 2026 02:05:15 +0800</lastBuildDate>
+    <generator>VulnWatchdog</generator>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-24T02:05:15.436972</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-39983 - CVE-2026-39983 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zebbernCVE/CVE-2026-39983'&gt;CVE-2026-39983&lt;/a&gt;: Advisory for basic-ftp ⌯⌲ 20 mill weekly downloads</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-39983</link>
+      <guid isPermaLink="false">CVE-2026-39983</guid>
+      <pubDate>2026-12-24T02:05:15.436981</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/cat-huahua/honor30pro-dehuawei'&gt;honor30pro-dehuawei&lt;/a&gt;: HONOR 30 Pro+ (EBG-AN10) 去华为 / CVE-2026-43499 临时 root / Kali NetHunter 笔记与脚本（脱敏）</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-24T02:05:15.436987</pubDate>
+    </item>
+    <item>
+      <title>CVE-2025-10890 - CVE-2025-10890 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/SpiralBL0CK/CVE-2025-10890-lab'&gt;CVE-2025-10890-lab&lt;/a&gt;: CVE-2025-10890 lab</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2025-10890</link>
+      <guid isPermaLink="false">CVE-2025-10890</guid>
+      <pubDate>2026-12-24T02:05:15.436992</pubDate>
+    </item>
+  </channel>
+</rss>
