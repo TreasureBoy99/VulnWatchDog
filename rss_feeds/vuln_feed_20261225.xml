@@ -4,21 +4,35 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-25安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 25 Dec 2026 02:00:18 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:45:03 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/zz1231me/ghostlock-a54x-CVE-2026-43499'&gt;ghostlock-a54x-CVE-2026-43499&lt;/a&gt;: GhostLock (CVE-2026-43499) kernel LPE — SM-A546S / a54x port writeup and runner (no exploit source/binaries)&lt;br&gt;&lt;a href='https://github.com/cat-huahua/honor30pro-dehuawei'&gt;honor30pro-dehuawei&lt;/a&gt;: HONOR 30 Pro+ (EBG-AN10) 去华为 / CVE-2026-43499 临时 root / Kali NetHunter 笔记与脚本（脱敏）</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
-      <guid isPermaLink="false">CVE-2026-43499</guid>
-      <pubDate>2026-12-25T02:00:18.095844</pubDate>
+      <title>CVE-2026-99235 - CVE-2026-99235 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197'&gt;CVE-2026-99235-vivo-5.15.197&lt;/a&gt;: CVE-2026-99235 tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell → KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99235</link>
+      <guid isPermaLink="false">CVE-2026-99235</guid>
+      <pubDate>2026-12-25T08:45:03.466907</pubDate>
     </item>
     <item>
-      <title>CVE-2026-138269 - CVE-2026-138269 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/DesignMaster-Solutions/whmcs-audit-queries'&gt;whmcs-audit-queries&lt;/a&gt;: Read-only SQL billing audit for WHMCS: MRR and churn by month, what fills a huge database, client e-mails that never became a ticket, products missing from the order form, paid but invoice still unpaid, skipped billing periods, signs of CVE-2026-138269, duplicate payments, unbilled services, promo codes, fraud. One paste runs 258 checks.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-138269</link>
-      <guid isPermaLink="false">CVE-2026-138269</guid>
-      <pubDate>2026-12-25T02:00:18.095852</pubDate>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/offseq/nemesiis-check'&gt;nemesiis-check&lt;/a&gt;: NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-25T08:45:03.466915</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-98432 - CVE-2026-98432 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jamlee/oppo_r17pro_su'&gt;oppo_r17pro_su&lt;/a&gt;: OPPO R17 Pro (PBDM00) root toolkit for Android 10 / kernel 4.9.186-perf+, using public CVE-2026-98432 and CVE-2026-43499.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98432</link>
+      <guid isPermaLink="false">CVE-2026-98432</guid>
+      <pubDate>2026-12-25T08:45:03.466920</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jamlee/oppo_r17pro_su'&gt;oppo_r17pro_su&lt;/a&gt;: OPPO R17 Pro (PBDM00) root toolkit for Android 10 / kernel 4.9.186-perf+, using public CVE-2026-98432 and CVE-2026-43499.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-25T08:45:03.466925</pubDate>
     </item>
   </channel>
 </rss>
