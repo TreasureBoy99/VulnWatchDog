@@ -2,37 +2,37 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-25安全漏洞信息</description>
+    <description>2026-12-26安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 25 Dec 2026 08:45:03 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:56:25 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-99235 - CVE-2026-99235 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197'&gt;CVE-2026-99235-vivo-5.15.197&lt;/a&gt;: CVE-2026-99235 tracefs hist field-var UAF port to vivo V2338A / 5.15.197 (Android 17, arm64): shell → KernelSU, with a per-CPU hold-and-capture kmalloc-2048 reclaim</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99235</link>
-      <guid isPermaLink="false">CVE-2026-99235</guid>
-      <pubDate>2026-12-25T08:45:03.466907</pubDate>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/GetLogBy/HNMTN-Q-Jailbreak'&gt;HNMTN-Q-Jailbreak&lt;/a&gt;: HONOR X70 (HNMTN-Q) 专用 APK：Shizuku 无线配对 + CVE-2026-98260 + KernelSU late-load</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-26T01:56:25.615206</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/offseq/nemesiis-check'&gt;nemesiis-check&lt;/a&gt;: NemesIIS (CVE-2026-142748) exposure and detection toolkit: host patch check, external ASP.NET Framework scanner, IIS/HTTPERR log hunter, Sentinel and Splunk queries.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
-      <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-25T08:45:03.466915</pubDate>
-    </item>
-    <item>
-      <title>CVE-2026-98432 - CVE-2026-98432 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jamlee/oppo_r17pro_su'&gt;oppo_r17pro_su&lt;/a&gt;: OPPO R17 Pro (PBDM00) root toolkit for Android 10 / kernel 4.9.186-perf+, using public CVE-2026-98432 and CVE-2026-43499.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98432</link>
-      <guid isPermaLink="false">CVE-2026-98432</guid>
-      <pubDate>2026-12-25T08:45:03.466920</pubDate>
+      <title>CVE-2026-63077 - CVE-2026-63077 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/estebanzarate/CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC'&gt;CVE-2026-63077-JetBrains-TeamCity-Unauthenticated-RCE-PoC&lt;/a&gt;: Unauthenticated remote code execution vulnerability in JetBrains TeamCity.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-63077</link>
+      <guid isPermaLink="false">CVE-2026-63077</guid>
+      <pubDate>2026-12-26T01:56:25.615236</pubDate>
     </item>
     <item>
       <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Jamlee/oppo_r17pro_su'&gt;oppo_r17pro_su&lt;/a&gt;: OPPO R17 Pro (PBDM00) root toolkit for Android 10 / kernel 4.9.186-perf+, using public CVE-2026-98432 and CVE-2026-43499.</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/xiaquwan1001/P40pro-ghostlock'&gt;P40pro-ghostlock&lt;/a&gt;: GhostLock (CVE-2026-43499) on Huawei P40 Pro / Kirin 990 5G (ELS-AN00): HarmonyOS 2.0.0.280 (4.14.116) 实机非持久 uid-0 root、fork/exec、setcon 与干净重启；4.2 (5.10.43) 窗口全局 permissive + 假 fops 任意内核读；脱敏复盘 + 证据索引</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
       <guid isPermaLink="false">CVE-2026-43499</guid>
-      <pubDate>2026-12-25T08:45:03.466925</pubDate>
+      <pubDate>2026-12-26T01:56:25.615242</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Keller-EC/CVE-2026-142748'&gt;CVE-2026-142748&lt;/a&gt;: Go PoC for CVE-2026-142748 - NemesIIS: unauthenticated RCE in IIS + ASP.NET Framework (.NET Framework runtime compilation). Supports check and exploit modes, multi-target scanning, WAF-bypass variants, command/file/webshell/reverse-shell/assembly actions, and JSON output.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-26T01:56:25.615248</pubDate>
     </item>
   </channel>
 </rss>
