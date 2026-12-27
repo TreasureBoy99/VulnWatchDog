@@ -2,23 +2,30 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-26安全漏洞信息</description>
+    <description>2026-12-27安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Sat, 26 Dec 2026 14:46:05 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:34:20 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/MocLG/Time-My-Galaxy'&gt;Time-My-Galaxy&lt;/a&gt;: CVE-2026-98260 timerfd exploit with DirtyFrag support for the Samsung</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
-      <guid isPermaLink="false">CVE-2026-98260</guid>
-      <pubDate>2026-12-26T14:46:05.312745</pubDate>
+      <title>CVE-2026-115547 - CVE-2026-115547 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/CyberProjects341/enterprise-identity-perimeter-defense-oag-capstone'&gt;enterprise-identity-perimeter-defense-oag-capstone&lt;/a&gt;: Full-stack Flask lab, Sigma detection rule, patch auditor, and CI suite modeling Okta Access Gateway CVE-2026-115547 (CVSS 9.1) defenses.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-115547</link>
+      <guid isPermaLink="false">CVE-2026-115547</guid>
+      <pubDate>2026-12-27T03:34:20.147658</pubDate>
     </item>
     <item>
-      <title>CVE-2026-15459 - CVE-2026-15459 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/SomratChandraRoy/CVE-2026-15459-shell-zip'&gt;CVE-2026-15459-shell-zip&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-15459</link>
-      <guid isPermaLink="false">CVE-2026-15459</guid>
-      <pubDate>2026-12-26T14:46:05.312756</pubDate>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ZhengWill/GhostLock-HonorFne'&gt;GhostLock-HonorFne&lt;/a&gt;: 荣耀 70/60 (FNE-AN00 / LSA-AN00) 临时 ROOT：GhostLock (CVE-2026-43499) + 自定义 KernelSU 晚加载。含 MagicOS 8.0 桌面 &amp; SystemUI LSPosed 模块。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-27T03:34:20.147664</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>2026-12-27T03:34:20.147668</pubDate>
     </item>
   </channel>
 </rss>
