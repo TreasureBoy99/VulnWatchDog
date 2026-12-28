@@ -4,21 +4,28 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-28安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Mon, 28 Dec 2026 01:51:05 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:03:41 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-127584 - CVE-2026-127584 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/gatekeeperrr/CVE-2026-127584'&gt;CVE-2026-127584&lt;/a&gt;: PoC for CVE-2026-127584</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-127584</link>
-      <guid isPermaLink="false">CVE-2026-127584</guid>
-      <pubDate>2026-12-28T01:51:05.444050</pubDate>
+      <title>CVE-2026-160591 - CVE-2026-160591 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/evenomn/CVE-2026-160591'&gt;CVE-2026-160591&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-160591</link>
+      <guid isPermaLink="false">CVE-2026-160591</guid>
+      <pubDate>2026-12-28T09:03:41.328117</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
-      <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-28T01:51:05.444059</pubDate>
+      <title>CVE-2026-98260 - CVE-2026-98260 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/sofa7320/CVE-2026-98260-for-nova6'&gt;CVE-2026-98260-for-nova6&lt;/a&gt;: None</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-98260</link>
+      <guid isPermaLink="false">CVE-2026-98260</guid>
+      <pubDate>2026-12-28T09:03:41.328122</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-89746 - CVE-2026-89746 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/AwesomeHyper/CVE-2026-89746'&gt;CVE-2026-89746&lt;/a&gt;: CVE-2026-89746 tracefs same-name named trigger hist_vars UAF: on-device verification (arbitrary 8-byte read + 1-byte zero write)</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-89746</link>
+      <guid isPermaLink="false">CVE-2026-89746</guid>
+      <pubDate>2026-12-28T09:03:41.328126</pubDate>
     </item>
   </channel>
 </rss>
