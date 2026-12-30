@@ -2,30 +2,37 @@
 <rss version="2.0">
   <channel>
     <title>VulnWatchdog每日漏洞订阅</title>
-    <description>2026-12-29安全漏洞信息</description>
+    <description>2026-12-30安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Tue, 29 Dec 2026 11:52:10 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:02:00 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-111182 - CVE-2026-111182 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Kirill89/orjson-cve-2026-111182-lab'&gt;orjson-cve-2026-111182-lab&lt;/a&gt;: None</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-111182</link>
-      <guid isPermaLink="false">CVE-2026-111182</guid>
-      <pubDate>2026-12-29T11:52:10.532964</pubDate>
+      <title>CVE-2026-143204 - CVE-2026-143204 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/wzjwzjsd/cve-2026-143204-tcp-uaf'&gt;cve-2026-143204-tcp-uaf&lt;/a&gt;: Technical notes and a sanitized Linux 4.19 arm64 verification record for CVE-2026-143204 (TCP ehash/lhash2 state-transition bug).</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143204</link>
+      <guid isPermaLink="false">CVE-2026-143204</guid>
+      <pubDate>2026-12-30T01:02:00.959141</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-120028 - CVE-2026-120028 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/superslop/CVE-2026-120028'&gt;CVE-2026-120028&lt;/a&gt;: CVE-2026-120028 (CVSS 7.0, CWE-367, CWE-787) — zephyr: eSPI syscall verifiers validate the live user packet instead of the kernel copy, allowing user-mode kernel memory writes</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-120028</link>
+      <guid isPermaLink="false">CVE-2026-120028</guid>
+      <pubDate>2026-12-30T01:02:00.959150</pubDate>
     </item>
     <item>
       <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/moepr/ghostlock-n981u'&gt;ghostlock-n981u&lt;/a&gt;: GhostLock CVE-2026-43499 research for SM-N981U (c1q, kernel 4.19.113)</description>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9'&gt;GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9&lt;/a&gt;: GhostLock (CVE-2026-43499) temporary root for Huawei Mate 40 Pro (NOH-NX9), firmware 103.0.0.275C432</description>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
       <guid isPermaLink="false">CVE-2026-43499</guid>
-      <pubDate>2026-12-29T11:52:10.532971</pubDate>
+      <pubDate>2026-12-30T01:02:00.959156</pubDate>
     </item>
     <item>
-      <title>CVE-2026-25302 - CVE-2026-25302 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/InformatiquePro/Unlock_Samsung'&gt;Unlock_Samsung&lt;/a&gt;: Repository based on another project, designed to make the CVE-2026-25302 vulnerability exploitable on any unpatched Samsung phone with a Qualcomm SoC.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-25302</link>
-      <guid isPermaLink="false">CVE-2026-25302</guid>
-      <pubDate>2026-12-29T11:52:10.532976</pubDate>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-30T01:02:00.959162</pubDate>
     </item>
   </channel>
 </rss>
