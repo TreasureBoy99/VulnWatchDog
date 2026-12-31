@@ -4,21 +4,70 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2026-12-31安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Thu, 31 Dec 2026 03:16:30 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:47:00 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-18963 - CVE-2026-18963 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/Boybelajar/CVE-2026-18963_-_consentchain'&gt;CVE-2026-18963_-_consentchain&lt;/a&gt;: CVE-2026-18963_+_consentchain</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-18963</link>
-      <guid isPermaLink="false">CVE-2026-18963</guid>
-      <pubDate>2026-12-31T03:16:30.586448</pubDate>
+      <title>CVE-2026-43499 - CVE-2026-43499 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/PRTS168/nubia-Z40Pro-temproot'&gt;nubia-Z40Pro-temproot&lt;/a&gt;: 适用于努比亚 Z40 Pro（NX701J）的 CVE-2026-43499 临时 Root 套件与授权管理器（内核 5.10.198 / 5.10.226）。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-43499</link>
+      <guid isPermaLink="false">CVE-2026-43499</guid>
+      <pubDate>2026-12-31T11:47:00.306476</pubDate>
     </item>
     <item>
-      <title>CVE-2026-142748 - CVE-2026-142748 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/pseudosu/nemesiis-iocs'&gt;nemesiis-iocs&lt;/a&gt;: Indicators of compromise for NemesIIS (CVE-2026-142748) from a low-interaction IIS honeypot. Auto-updated.</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
-      <guid isPermaLink="false">CVE-2026-142748</guid>
-      <pubDate>2026-12-31T03:16:30.586455</pubDate>
+      <title>CVE-2026-76886 - CVE-2026-76886 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/jesusfriasmar/Laboratorio-de-gesti-n-de-vulnerabilidades'&gt;Laboratorio-de-gesti-n-de-vulnerabilidades&lt;/a&gt;: Laboratorio de gestión de vulnerabilidades: detección, análisis y remediación de CVE-2026-76886 con Wazuh en Windows 11</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-76886</link>
+      <guid isPermaLink="false">CVE-2026-76886</guid>
+      <pubDate>2026-12-31T11:47:00.306486</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162808 - CVE-2026-162808 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/superslop/CVE-2026-162808'&gt;CVE-2026-162808&lt;/a&gt;: CVE-2026-162808 (CVSS 9.2, CWE-307) — BaaRai ARTEX from 0.5.1 before 0.7.3 Login Rate Limit Bypass via IPv6 Rotation</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162808</link>
+      <guid isPermaLink="false">CVE-2026-162808</guid>
+      <pubDate>2026-12-31T11:47:00.306492</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/SanketKokate712/php2shell-fix'&gt;php2shell-fix&lt;/a&gt;: Claude Code skill + scripts to find, patch and verify PHP2Shell (CVE-2026-109618, CVE-2026-109619) on any PHP server</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>2026-12-31T11:47:00.306498</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/SanketKokate712/php2shell-fix'&gt;php2shell-fix&lt;/a&gt;: Claude Code skill + scripts to find, patch and verify PHP2Shell (CVE-2026-109618, CVE-2026-109619) on any PHP server</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>2026-12-31T11:47:00.306504</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-25302 - CVE-2026-25302 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/NoNameBuilder/oneunlock'&gt;oneunlock&lt;/a&gt;: One UI Android app that walks Qualcomm Samsung Galaxy S23-S26 through the toolsfv bootloader unlock (CVE-2026-25302) with hard safety gates. **App is not ready for usage yet.**</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-25302</link>
+      <guid isPermaLink="false">CVE-2026-25302</guid>
+      <pubDate>2026-12-31T11:47:00.306508</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-157642 - CVE-2026-157642 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/safebyte-sbc/nfreasm6-check'&gt;nfreasm6-check&lt;/a&gt;: CVE-2026-157642 — read-only remote check for the Linux netfilter nf_conntrack_reasm IPv6 reassembly bug (BunkerBuster): 8 ICMPv6 packets, no exploitation</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-157642</link>
+      <guid isPermaLink="false">CVE-2026-157642</guid>
+      <pubDate>2026-12-31T11:47:00.306513</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/kollakek1/onetap-root'&gt;onetap-root&lt;/a&gt;: OneTap Root - Material 3 Android app + CVE-2026-99491 temporary per-boot root (KernelSU LKM) for iQOO Neo10 PD2425</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
+      <guid isPermaLink="false">CVE-2026-99491</guid>
+      <pubDate>2026-12-31T11:47:00.306517</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-162896 - CVE-2026-162896 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/sbani/CVE-2026-162896-PoC'&gt;CVE-2026-162896-PoC&lt;/a&gt;: Proof of Concept for CVE-2026-162896 in oauth2-proxy</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-162896</link>
+      <guid isPermaLink="false">CVE-2026-162896</guid>
+      <pubDate>2026-12-31T11:47:00.306522</pubDate>
     </item>
   </channel>
 </rss>
