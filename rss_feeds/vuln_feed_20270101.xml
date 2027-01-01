@@ -4,14 +4,35 @@
     <title>VulnWatchdog每日漏洞订阅</title>
     <description>2027-01-01安全漏洞信息</description>
     <link>http://vulnwatchdog.local</link>
-    <lastBuildDate>Fri, 01 Jan 2027 01:01:57 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:02:40 +0800</lastBuildDate>
     <generator>VulnWatchdog</generator>
     <item>
-      <title>CVE-2026-99491 - CVE-2026-99491 - 未命名漏洞</title>
-      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/LJ6776/HonorTempRoot'&gt;HonorTempRoot&lt;/a&gt;: 荣耀手机临时 root 研究工具（CVE-2026-99491 / 98260 / 53361）</description>
-      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-99491</link>
-      <guid isPermaLink="false">CVE-2026-99491</guid>
-      <pubDate>2027-01-01T01:01:57.994770</pubDate>
+      <title>CVE-2026-143204 - CVE-2026-143204 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/ChaYeWuu/XRING-CVE-2026-143204'&gt;XRING-CVE-2026-143204&lt;/a&gt;: CVE-2026-143204 一键 root | 玄戒 O1 家族：Xiaomi Pad 7S Pro 12.5 (violin) / Pad 7 Ultra (jinghu) / 15S Pro (dijun)，内核 6.18.21 | 可选加载 KernelSU / SukiSU Nova/ KernelSU Next / 7kimisu</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-143204</link>
+      <guid isPermaLink="false">CVE-2026-143204</guid>
+      <pubDate>2027-01-01T09:02:40.722593</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109618 - CVE-2026-109618 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/minasemengesha/php2shell-analysis'&gt;php2shell-analysis&lt;/a&gt;: A security analysis of PHP2Shell, examining the exploitation of critical PHP interpreter vulnerabilities (CVE-2026-109618 and CVE-2026-109619), their technical causes, security impacts, and mitigation strategies.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>2027-01-01T09:02:40.722599</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-109619 - CVE-2026-109619 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/minasemengesha/php2shell-analysis'&gt;php2shell-analysis&lt;/a&gt;: A security analysis of PHP2Shell, examining the exploitation of critical PHP interpreter vulnerabilities (CVE-2026-109618 and CVE-2026-109619), their technical causes, security impacts, and mitigation strategies.</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>2027-01-01T09:02:40.722603</pubDate>
+    </item>
+    <item>
+      <title>CVE-2026-25302 - CVE-2026-25302 - 未命名漏洞</title>
+      <description>&lt;strong&gt;严重程度:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;发布日期:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;来源:&lt;/strong&gt; Unknown&lt;br&gt;&lt;strong&gt;描述:&lt;/strong&gt; 暂无详细描述&lt;br&gt;&lt;strong&gt;相关PoC:&lt;/strong&gt;&lt;br&gt;&lt;a href='https://github.com/hackyangwen-lgtm/s9180-chc-tgy-unlock'&gt;s9180-chc-tgy-unlock&lt;/a&gt;: SM-S9180 (CHC hardware) + TGY firmware OEM bootloader unlock on CVE-2026-25302 — bilingual steps, adapted TGY CXG2 images and tools (branch tgy). 国行硬件+港版固件解锁记录与镜像。</description>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-25302</link>
+      <guid isPermaLink="false">CVE-2026-25302</guid>
+      <pubDate>2027-01-01T09:02:40.722606</pubDate>
     </item>
   </channel>
 </rss>
